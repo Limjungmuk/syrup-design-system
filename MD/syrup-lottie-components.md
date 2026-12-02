@@ -6,7 +6,7 @@
 | Page / Section | `Lottie` 페이지 → [Lottie 섹션 `9112:17174`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=9112-17174) |
 | 섹션 크기 | 1440 × 3505 |
 | 컴포넌트 수 | **16개** (Component Set 14 · Component 2) |
-| 기준일 | 2026-12-02 (Usage A~L·실제 JSON 재생 기준 갱신, 기존 마스터 집계는 과거 기록) |
+| 기준일 | 2026-12-02 (Usage A~M·실제 JSON 재생 기준 갱신, 기존 마스터 집계는 과거 기록) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > 기능과 콘텐츠에 맞는 기존 Lottie 모션을 사용해요.
@@ -37,7 +37,7 @@
 | --- | --- | --- |
 | y 434 | Master Component | 애니메이션 **11종** |
 | y 2579 | Child Items | primitive **5종** |
-| 별도 섹션 | [Usage](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1613) | 사용처별 예제 A~L **11개** |
+| 별도 섹션 | [Usage](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1613) | 사용처별 예제 A~M **11개** |
 
 ### 전체 목록
 
@@ -103,7 +103,7 @@
 | `Lottie / Thunderbolt1` · `Thunderbolt2` | [Card](syrup-card-components.md) ▸ `Card / Thunderbolt` ▸ `Type=Title` |
 | `Lottie / Quiz` | [List Row](syrup-list-row-components.md) ▸ `List Row / Quiz` |
 
-위 표는 기존 재사용 컴포넌트의 연결을 정리한 내용이에요. 현재 화면에서 확인한 사용 맥락은 아래 Usage A~L를 기준으로 확인해요.
+위 표는 기존 재사용 컴포넌트의 연결을 정리한 내용이에요. 현재 화면에서 확인한 사용 맥락은 아래 Usage A~M를 기준으로 확인해요.
 
 ---
 
@@ -131,31 +131,49 @@
 
 ## Usage — 사용처별 예제
 
-[Usage 섹션](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1613)에 A~L 예제를 구성해요. 같은 JSON도 사용 목적이 다르면 별도 Usage로 보여주고, 새로운 마스터 유형으로 중복 등록하지 않아요.
+[Usage 섹션](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1613)에 A~M 예제를 구성해요. 같은 JSON도 사용 목적이 다르면 별도 Usage로 보여주고, 새로운 마스터 유형으로 중복 등록하지 않아요.
 
 | 예제 | Figma | 사용 목적 |
 | --- | --- | --- |
-| A. 금한돈 타이머 참여 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12637-2677) | 금한돈 타이머 진입 버튼에 사용해요. 타이머 아이콘의 모션으로 참여할 수 있는 기능을 알려줘요. |
-| B. 금한돈 이벤트 보상 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12679-341) | 이벤트 소개 영역에서 금한돈 보상을 강조해요. 제목 아래에 금 회전 모션을 배치하고, 제목·안내 문구와 겹치지 않도록 해요. |
-| C. 친구 초대 이벤트 히어로 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12682-361) | 이벤트 첫 화면에서 제목·캐릭터·반짝임으로 초대 혜택을 강조해요. 4개 로띠는 등장 구간을 한 번 재생한 뒤 각각의 지정 구간을 반복해요. 캐릭터는 아래 콘텐츠와 일부 겹쳐 배치하되, 주요 문구를 가리지 않도록 해요. |
-| D. 금주머니 적립·수령 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12602-2) | 10분마다 2금씩 쌓여요. 50분 후 최대 10금이 쌓이면 “가득 찼어요!” 버블과 받기 버튼을 보여줘요. |
-| E. 알림 기능 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1614) | 알림 받기 기능 옆에 Alarm 모션을 배치해요. 기능을 설명하는 문구와 함께 사용해요. |
-| F. 출석 영역 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1637) | 출석 날짜에 Checkin 모션을 사용해요. 날짜와 모션이 함께 보이도록 배치해요. |
-| G. 이벤트 콘텐츠 연출 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1660) | 이벤트 카드에 Thunderbolt 모션을 사용해요. 카드의 이미지와 문구를 함께 구성해요. |
-| H. 플로팅 광고 참여 유도 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12691-405) | 두더지 모션으로 광고 참여를 유도해요. 두더지만 로띠로 재생하고, 하단 참여 문구와 닫기 버튼은 기존 광고 UI를 유지해요. |
-| I. 퀴즈 참여 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1690) | 퀴즈 목록에서 Quiz 모션을 사용해요. 마감 안내와 참여 버튼을 함께 배치해요. |
-| J. AI 분석 중 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1721) | AI 분석을 기다리는 동안 Meal 모션을 사용해요. 진행 상태를 설명하는 문구를 함께 표시해요. |
-| K. 콘텐츠 혜택 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1787) | 콘텐츠 혜택을 안내하는 문구 옆에 Shopping 모션을 사용해요. |
-| L. 페이지 이동 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11626-1736) | 외부 페이지로 이동하는 동안 Dot 모션을 사용해요. 이동할 대상을 안내하는 문구와 함께 표시해요. |
+| A. 모으기 상단 저금통 참여 유도 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12722-480) | 모으기 화면 상단에서 저금통 모션으로 두드리기 참여를 유도해요. 누르면 두드리기 모션 후 다시 대기 모션을 반복해요. |
+| B. 금한돈 타이머 참여 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12637-2677) | 금한돈 타이머 진입 버튼에 사용해요. 타이머 아이콘의 모션으로 참여할 수 있는 기능을 알려줘요. |
+| C. 금한돈 이벤트 보상 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12679-341) | 이벤트 소개 영역에서 금한돈 보상을 강조해요. 제목 아래에 금 회전 모션을 배치하고, 제목·안내 문구와 겹치지 않도록 해요. |
+| D. 친구 초대 이벤트 히어로 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12682-361) | 이벤트 첫 화면에서 제목·캐릭터·반짝임으로 초대 혜택을 강조해요. 4개 로띠는 등장 구간을 한 번 재생한 뒤 각각의 지정 구간을 반복해요. 캐릭터는 아래 콘텐츠와 일부 겹쳐 배치하되, 주요 문구를 가리지 않도록 해요. |
+| E. 금주머니 적립·수령 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12602-2) | 10분마다 2금씩 쌓여요. 50분 후 최대 10금이 쌓이면 “가득 찼어요!” 버블과 받기 버튼을 보여줘요. |
+| F. 알림 기능 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1614) | 알림 받기 기능 옆에 Alarm 모션을 배치해요. 기능을 설명하는 문구와 함께 사용해요. |
+| G. 출석 영역 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1637) | 출석 날짜에 Checkin 모션을 사용해요. 날짜와 모션이 함께 보이도록 배치해요. |
+| H. 이벤트 콘텐츠 연출 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1660) | 이벤트 카드에 Thunderbolt 모션을 사용해요. 카드의 이미지와 문구를 함께 구성해요. |
+| I. 플로팅 광고 참여 유도 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12691-405) | 두더지 모션으로 광고 참여를 유도해요. 두더지만 로띠로 재생하고, 하단 참여 문구와 닫기 버튼은 기존 광고 UI를 유지해요. |
+| J. 퀴즈 참여 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1690) | 퀴즈 목록에서 Quiz 모션을 사용해요. 마감 안내와 참여 버튼을 함께 배치해요. |
+| K. AI 분석 중 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1721) | AI 분석을 기다리는 동안 Meal 모션을 사용해요. 진행 상태를 설명하는 문구를 함께 표시해요. |
+| L. 콘텐츠 혜택 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1787) | 콘텐츠 혜택을 안내하는 문구 옆에 Shopping 모션을 사용해요. |
+| M. 페이지 이동 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11626-1736) | 외부 페이지로 이동하는 동안 Dot 모션을 사용해요. 이동할 대상을 안내하는 문구와 함께 표시해요. |
+
+### 모으기 상단 저금통 — 영상 기준 재생
+
+A는 모으기 화면 상단의 기존 UI를 사용하고, ‘Lottie’ 레이어만 제공된 원본 JSON으로 교체해요. 예제 화면 360×200, 모션 영역 x92·y6·176×176을 유지해요. 원본 `01-02-merge_gold_원본.json`(420×420·30fps·op=158)을 웹에서는 `piggy-gold.json`으로 보존해 사용해요.
+아래 구간은 영상과 원본 레이어 경계를 확인한 **0부터 시작·끝 프레임 제외** 기준이에요. 이전 1–48/49–90/91–107 등 표기에서 시작 프레임이 빠지는 문제를 보정했어요.
+
+| 상태 | 원본 프레임 | 동작 |
+| --- | --- | --- |
+| 최초 대기 | [0,90) | 하트와 눈 깜빡임 반복 |
+| 두드린 후 대기 | [47,90) | 눈 깜빡임 반복 |
+| 두드리기 ① | [90,107) | 1회 재생 |
+| 두드리기 ② | [107,123) | 1회 재생 |
+| 두드리기 ③ | [123,139) | 1회 재생 |
+| 두드리기 ④ | [139,158) | 1회 재생 |
+
+누를 때마다 ①→②→③→④→① 순서로 재생해요. 빠르게 누르면 순서대로 대기열에 넣고 누락 없이 재생한 뒤 눈 깜빡임으로 돌아와요. 버블 숫자는 누를 때마다 10→9→…→0으로 감소해요. 마지막 두드리기까지 끝나면 대기열과 순서를 초기화하고 10번·최초 대기로 복귀해요. 이는 예제용 반복이며, 실제 앱 영상의 당첨·수령 팝업이나 지급은 실행하지 않아요.
+숫자가 바뀌는 주황 버블은 이미지로 중복 표시하지 않아요. x217·y40, 높이32, 좌우 패딩10, 손 아이콘16·문구 간격0, 문구13 Bold/18이며 문구 길이에 맞춰 너비가 바뀌어요. 원본 손 아이콘·꼬리·다른 UI를 유지하고 정적 이미지는 최소2배 PNG로 표시해요. 화면 밖·백그라운드 일시정지, 재생 제어와 모션 줄이기를 지원해요. 재생 구간 안내 문단은 Figma 예제와 웹 예제 화면에 표시하지 않아요.
 
 ### 금한돈 타이머와 이벤트 소개 — 같은 소스, 다른 배치
 
-A의 진입 아이콘은 56×80, 내부 금 회전 슬롯은 31×31이에요. B는 원본 소개 화면 360×359 안에서 x90·y151의 180×180 슬롯을 사용해요. 두 예제 모두 `goldbar_rotation.json`(600×600, 15fps, [0,30), 2초)을 반복해요. 제목·배경·레이어 위치는 원본을 유지해요.
+B의 진입 아이콘은 56×80, 내부 금 회전 슬롯은 31×31이에요. C는 원본 소개 화면 360×359 안에서 x90·y151의 180×180 슬롯을 사용해요. 두 예제 모두 `goldbar_rotation.json`(600×600, 15fps, [0,30), 2초)을 반복해요. 제목·배경·레이어 위치는 원본을 유지해요.
 Figma의 ‘금한돈’은 원본 폰트 텍스트를 유지하고, 웹에서만 제공된 SVG를 사용해요.
 
 ### 친구 초대 이벤트 히어로 — Make의 등장 후 구간 반복
 
-C는 [MGM Make](https://www.figma.com/make/VmNSjIPu3K7RGGvACsrPQP/MGM)의 실제 JSON과 Hero 소스를 사용해요. 예제 프레임은 Figma `12677:5500` 기준 360×294를 유지해요. 실제 화면에서는 캐릭터를 아래 콘텐츠와 일부 겹쳐 배치하되 주요 문구를 가리지 않아요. 프레임 높이를 콘텐츠 사이의 필수 여백으로 해석하지 않아요. 배경은 흰색에서 #F1F6FF로 이어져요.
+D는 [MGM Make](https://www.figma.com/make/VmNSjIPu3K7RGGvACsrPQP/MGM)의 실제 JSON과 Hero 소스를 사용해요. 예제 프레임은 Figma `12677:5500` 기준 360×294를 유지해요. 실제 화면에서는 캐릭터를 아래 콘텐츠와 일부 겹쳐 배치하되 주요 문구를 가리지 않아요. 프레임 높이를 콘텐츠 사이의 필수 여백으로 해석하지 않아요. 배경은 흰색에서 #F1F6FF로 이어져요.
 아래 프레임 구간은 끝 프레임을 포함하지 않아요. 최초 구간은 한 번, 이후 구간만 무한 반복하고 전체 처음으로 되돌리지 않아요.
 
 | 요소 | 파일 / fps | 최초 1회 | 반복 구간 | 배속 |
@@ -169,7 +187,7 @@ C는 [MGM Make](https://www.figma.com/make/VmNSjIPu3K7RGGvACsrPQP/MGM)의 실제
 
 ### 금주머니 적립과 수령
 
-D는 왼쪽 ‘적립 중’, 오른쪽 ‘가득 참’을 비교해요. 원본 배치: 각 열 74, 열 간격 40, 전체 폭 188이에요. 버블·팝업은 사용자가 정리한 배치를 유지해요.
+E는 왼쪽 ‘적립 중’, 오른쪽 ‘가득 참’을 비교해요. 원본 배치: 각 열 74, 열 간격 40, 전체 폭 188이에요. 버블·팝업은 사용자가 정리한 배치를 유지해요.
 적립 중은 ‘10분에 2금’ 2초와 금주머니 5초를 0.2초 Ease In Out으로 전환해요. 금주머니는 `syrup_goldbag_0to4.json`(70×70, 60fps)을 반복하며 흰색 ‘2금’(Pretendard Black 10/13·자간 0)을 x28·y22.692에 올려요.
 타이머는 전환과 분리해 10:00부터 실제 경과 시간으로 감소해요. 00:00을 1초 표시한 뒤 10:00으로 재시작해요. 타이머를 재마운트하거나 문구 전환 때 초기화하지 않아요. 타이머 배경은 42×20, x14·y49예요.
 웹용 JSON에서는 중복 원형 배경·타이머 배경·화면 밖 프레임을 제거하고 금주머니 모션만 사용해요. 웹의 원형 배경과 타이머는 각각 한 번만 렌더링해요. 제공된 원본 JSON 파일은 보존해요. ‘10분에 2금’은 제공된 웹용 SVG로 표시해요.
@@ -177,13 +195,13 @@ D는 왼쪽 ‘적립 중’, 오른쪽 ‘가득 참’을 비교해요. 원본
 
 ### 플로팅 광고 참여 유도
 
-H는 [AD의 ETMS / Type=Mole](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8592-4081) 인스턴스를 그대로 사용해요. 전체 142×140 안에서 두더지만 로띠로 재생하고, ‘두드리고 포인트 받기’ 문구와 닫기 아이콘은 일반 UI로 유지해요. 예제 설명에는 파일명을 표시하지 않아요.
+I는 [AD의 ETMS / Type=Mole](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8592-4081) 인스턴스를 그대로 사용해요. 전체 142×140 안에서 두더지만 로띠로 재생하고, ‘두드리고 포인트 받기’ 문구와 닫기 아이콘은 일반 UI로 유지해요. 예제 설명에는 파일명을 표시하지 않아요.
 웹에서는 제공된 원본 모션(432×402, 25fps, [0,99), 약 3.96초)을 144×134로 축소해 반복해요. 로띠 영역 x−1·y−19, 참여 문구 x10·y115·122×25, 닫기 영역 x102·y0·40×40을 유지해요. 일시정지·재생, 화면 밖 일시정지와 모션 줄이기를 지원해요. 광고 배치·닫기 정책은 AD 기준을 따르며, 예제는 실제 광고 호출이나 포인트 지급을 수행하지 않아요.
 
 ### 나머지 기존 예제
 
-E Alarm, F `checkIn.json`(68×68), G `thunderbolt_sub01.json`(96×96)·`thunderbolt_sub02.json`(44×44), I `quiz.json`(42×42), J `mealplan.json`(110×110)·`mealplan_ai.json`(32×32), K `motion_scroll_down.json`(20×20), L `loading_dot.json`(24×12)을 사용해요.
-Quiz_Coachmark의 퀴즈 보상 안내는 개발 모션이어서 Lottie Usage에서 제외해요. J의 ‘5초 정도 걸릴 수 있어요’는 안내 문구이며 공통 재생 시간 기준이 아니에요. L의 Dot은 외부 페이지 이동, Loader는 콘텐츠 로딩으로 구분해요. 과거 마스터 목록은 보존해요.
+F Alarm, G `checkIn.json`(68×68), H `thunderbolt_sub01.json`(96×96)·`thunderbolt_sub02.json`(44×44), J `quiz.json`(42×42), K `mealplan.json`(110×110)·`mealplan_ai.json`(32×32), L `motion_scroll_down.json`(20×20), M `loading_dot.json`(24×12)을 사용해요.
+Quiz_Coachmark의 퀴즈 보상 안내는 개발 모션이어서 Lottie Usage에서 제외해요. K의 ‘5초 정도 걸릴 수 있어요’는 안내 문구이며 공통 재생 시간 기준이 아니에요. M의 Dot은 외부 페이지 이동, Loader는 콘텐츠 로딩으로 구분해요. 과거 마스터 목록은 보존해요.
 
 ---
 
