@@ -137,7 +137,7 @@
 | --- | --- | --- |
 | A. 금한돈 타이머 참여 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12637-2677) | 금한돈 타이머 진입 버튼에 사용해요. 타이머 아이콘의 모션으로 참여할 수 있는 기능을 알려줘요. |
 | B. 금한돈 이벤트 보상 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12679-341) | 이벤트 소개 영역에서 금한돈 보상을 강조해요. 제목 아래에 금 회전 모션을 배치하고, 제목·안내 문구와 겹치지 않도록 해요. |
-| C. 친구 초대 이벤트 히어로 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12682-361) | 이벤트 첫 화면에서 제목·캐릭터·반짝임으로 초대 혜택을 강조해요. 4개 로띠는 등장 구간을 한 번 재생한 뒤 각각의 지정 구간을 반복해요. 하단 여백을 확보해 다음 콘텐츠와 겹치지 않도록 해요. |
+| C. 친구 초대 이벤트 히어로 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12682-361) | 이벤트 첫 화면에서 제목·캐릭터·반짝임으로 초대 혜택을 강조해요. 4개 로띠는 등장 구간을 한 번 재생한 뒤 각각의 지정 구간을 반복해요. 캐릭터는 아래 콘텐츠와 일부 겹쳐 배치하되, 주요 문구를 가리지 않도록 해요. |
 | D. 금주머니 적립·수령 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12602-2) | 10분마다 2금씩 쌓여요. 50분 후 최대 10금이 쌓이면 “가득 찼어요!” 버블과 받기 버튼을 보여줘요. |
 | E. 알림 기능 안내 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1614) | 알림 받기 기능 옆에 Alarm 모션을 배치해요. 기능을 설명하는 문구와 함께 사용해요. |
 | F. 출석 영역 강조 | [원본](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11623-1637) | 출석 날짜에 Checkin 모션을 사용해요. 날짜와 모션이 함께 보이도록 배치해요. |
@@ -155,7 +155,7 @@ Figma의 ‘금한돈’은 원본 폰트 텍스트를 유지하고, 웹에서�
 
 ### 친구 초대 이벤트 히어로 — Make의 등장 후 구간 반복
 
-C는 [MGM Make](https://www.figma.com/make/VmNSjIPu3K7RGGvACsrPQP/MGM)의 실제 JSON과 Hero 소스를 사용해요. Figma `12677:5500` 기준 360×294로 하단 여백을 확보해요. Make의 270 높이보다 24 높고, 배경은 흰색에서 #F1F6FF로 이어져요.
+C는 [MGM Make](https://www.figma.com/make/VmNSjIPu3K7RGGvACsrPQP/MGM)의 실제 JSON과 Hero 소스를 사용해요. 예제 프레임은 Figma `12677:5500` 기준 360×294를 유지해요. 실제 화면에서는 캐릭터를 아래 콘텐츠와 일부 겹쳐 배치하되 주요 문구를 가리지 않아요. 프레임 높이를 콘텐츠 사이의 필수 여백으로 해석하지 않아요. 배경은 흰색에서 #F1F6FF로 이어져요.
 아래 프레임 구간은 끝 프레임을 포함하지 않아요. 최초 구간은 한 번, 이후 구간만 무한 반복하고 전체 처음으로 되돌리지 않아요.
 
 | 요소 | 파일 / fps | 최초 1회 | 반복 구간 | 배속 |
