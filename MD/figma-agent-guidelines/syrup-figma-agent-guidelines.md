@@ -1088,11 +1088,12 @@ Figma U:11623-1613
 - B 금한돈 이벤트 소개:12679:341, 360×359·금 x90/y151/180×180. A/B는 goldbar_rotation.json(15fps·0–30·2초) 반복.
 - C 친구 초대 히어로:12682:361, 원본12677:5500·360×294(하단 여백), MGM Make 소스 사용.
 - D 금주머니 적립·수령:12602:2. 열74·Gap40·전체188. 적립 문구2초/주머니5초·전환0.2초 Ease In Out. syrup_goldbag_0to4.json 반복·2금 흰색10 Black/13·x28/y22.692. 중복 원형/타이머 배경은 웹 JSON에서 제거, 배경·타이머 각각1개. 10:00부터 실제 감소·00:00을1초 표시 후10:00 반복하며 문구 전환에도 유지. 가득 참은 syrup_goldbag_10.json 반복·버블·받기. 실제 적립은 별도 연결(10분2금·50분최대10금).
-- E Alarm, F Checkin68×68, G Thunderbolt96/44, H Quiz42, I Meal110/AI32, J Shopping20, K Dot24×12. Dot=외부 이동, Loader=콘텐츠 로딩. Quiz_Coachmark 개발 모션은 제외.
+- E Alarm, F Checkin68×68, G Thunderbolt96/44, H 플로팅 광고:12691:405(ETMS Mole), I Quiz42, J Meal110/AI32, K Shopping20, L Dot24×12. Dot=외부 이동, Loader=콘텐츠 로딩. Quiz_Coachmark 개발 모션은 제외.
+- H는 두더지만 로띠 반복. 하단 참여 문구·닫기는 기존 UI 유지. 전체142×140·로띠144×134(x−1/y−19), 문구122×25(x10/y115), 닫기40(x102/y0). 25fps·0–99(3.96초). 광고 배치는 AD 기준.
 ### 히어로 재생 구간
-C는 각 등장1회 후 지정 구간만 반복(끝 제외). invite_title.json 24fps:0–96→96–144·1.5배속; invite_sparkles.json24fps:0–96→96–384; invite_duby.json24fps:0–72→72–96; invite_luby.json30fps:0–30→30–65. 제목/반짝임360×270·x0/y0, 두비106×106·x247/y11, 러비116×128·x−1/y174·제목 위. 파일은 웹/assets/lottie/. 기존 E~K는 각각 alarm.json/checkIn.json/thunderbolt_sub01,02.json/quiz.json/mealplan,mealplan_ai.json/motion_scroll_down.json/loading_dot.json 사용.
+C는 각 등장1회 후 지정 구간만 반복(끝 제외). invite_title.json 24fps:0–96→96–144·1.5배속; invite_sparkles.json24fps:0–96→96–384; invite_duby.json24fps:0–72→72–96; invite_luby.json30fps:0–30→30–65. 제목/반짝임360×270·x0/y0, 두비106×106·x247/y11, 러비116×128·x−1/y174·제목 위. 파일은 웹/assets/lottie/.
 ### 규격과 속성
-에셋·사용처별 규격 유지. C는 Make의270 높이 대신 Figma294를 사용해요. I의5초는 안내 문구예요.
+에셋·사용처별 규격 유지. C는 Make의270 높이 대신 Figma294를 사용해요. J의5초는 안내 문구예요.
 ## Product Grid
 Figma G:11636-3839, U:11636-3838
 ### 사용 기준
