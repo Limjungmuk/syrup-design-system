@@ -28,7 +28,7 @@
 1. [구성 한눈에 보기](#구성-한눈에-보기)
 2. [Result — Master Component](#1-result--master-component)
 3. [`.primitive / Result / Icon / Empty`](#2-primitive--result--icon--empty)
-4. [`Result / Icon / Image`](#3-primitive--result--icon--image)
+4. [`Result / Icon / Image`](#3-result--icon--image)
 5. [가이드라인](#가이드라인)
 6. [Usage — 사용 예제](#usage--사용-예제)
 7. [예제 레이아웃과 AI 사용 기준](#예제-레이아웃과-ai-사용-기준)

@@ -31,8 +31,8 @@
 
 1. [구성 한눈에 보기](#구성-한눈에-보기)
 2. [Stepper — Master Component](#1-stepper--master-component)
-3. [`StepperRow / NumberIcon / Thumbnail`](#2-primitive--stepperrow--numbericon--thumbnail)
-4. [`StepperRow / NumberIcon`](#3-primitive--stepperrow--numbericon)
+3. [`StepperRow / NumberIcon / Thumbnail`](#2-stepperrow--numbericon--thumbnail)
+4. [`StepperRow / NumberIcon`](#3-stepperrow--numbericon)
 5. [`.primitive / Stepper / NumberIcon`](#4-primitive--stepper--numbericon)
 6. [가이드라인](#가이드라인)
 7. [Usage — 사용 예제](#usage--사용-예제)
@@ -211,7 +211,7 @@ S·M·L 모두 Description=False에서 `2 Line`의 False·True 조합을 제공�
 
 단계 번호를 담은 **주황 원** 하나입니다. 이 파일에서 **가장 많이 쓰이는 primitive(46건)**입니다.
 
-`Icon Size` 드롭다운 순서는 `L` → `M` → `S`로 [3번](#3-primitive--stepperrow--numbericon)과 반대지만, **기본 Variant는 `S`로 맞췄어요** → [점검 6](#6-icon-size-옵션-순서가-반대---부분-완료)
+`Icon Size` 드롭다운 순서는 `L` → `M` → `S`로 [3번](#3-stepperrow--numbericon)과 반대지만, **기본 Variant는 `S`로 맞췄어요** → [점검 6](#6-icon-size-옵션-순서가-반대---부분-완료)
 
 ---
 
@@ -431,7 +431,7 @@ Gap 14는 `Spacing/300`(12)과 `Spacing/400`(16) 사이입니다. Padding 3은 �
 
 ### 5. Variant 매트릭스 불완전
 
-`StepperRow / NumberIcon`은 **24조합 중 14개**만 있습니다 → [3번 표](#3-primitive--stepperrow--numbericon)
+`StepperRow / NumberIcon`은 **24조합 중 14개**만 있습니다 → [3번 표](#3-stepperrow--numbericon)
 
 | 빠진 조합 | 영향 |
 | --- | --- |

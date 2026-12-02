@@ -27,7 +27,7 @@
 
 1. [구성 한눈에 보기](#구성-한눈에-보기)
 2. [Toast — Master Component](#1-toast--master-component)
-3. [`Toast / Icon / Image`](#2-primitive--toast--icon--image)
+3. [`Toast / Icon / Image`](#2-toast--icon--image)
 4. [가이드라인](#가이드라인)
 5. [Usage — 사용 예제](#usage--사용-예제)
 6. [예제 레이아웃과 AI 사용 기준](#예제-레이아웃과-ai-사용-기준)
