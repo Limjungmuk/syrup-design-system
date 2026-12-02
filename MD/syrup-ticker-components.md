@@ -5,9 +5,9 @@
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Ticker` 페이지 → [`Ticker` 섹션 `10664:5817`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=10664-5817) |
 | 섹션 크기 | 1440 × 1218 |
-| 컴포넌트 수 | **3개** |
-| Variant 총수 | **4개** (1 · 2 · 1) |
-| 기준일 | 2026-11-10 (가이드라인 2개·Usage A~C 반영) |
+| 컴포넌트 수 | **4개** (Roll 포함) |
+| Variant 총수 | **7개** (1 · 2 · 1 · 3) |
+| 기준일 | 2026-12-02 (Roll·가이드라인 4·예제 E 갱신, 과거 집계는 기존 기록) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **짧은 정보를 한정된 영역에서 순차적으로 보여주는 컴포넌트에요.**
@@ -39,21 +39,23 @@
 | --- | --- | --- |
 | y 0 | Title Bar | 페이지 제목 |
 | y 434 | Section Header | Master Component |
-| y 574 | (높이 580) | 컴포넌트 3종 |
+| y 574 | (높이 580) | 기존 컴포넌트 3종·추가 Roll |
 
 | # | 이름 | 타입 | Variant 축 | 크기 | 인스턴스 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | `Ticker / Flip` | Component | — | 360 × 36 | **0** |
 | 2 | `Ticker / Marquee / Inline` | Set 2 | **`Property 1`** | 360 × 50 | **0** |
 | 3 | `Ticker / Marquee / Card` | Component | — | 806 × 142 | **0** |
+| 4 | `Ticker / Marquee / Roll` | Set 3 | `Property 1` | 174 × 34 | 과거 집계 제외 |
 
-### 세 가지 노출 방식
+### 네 가지 노출 방식
 
 | 컴포넌트 | 방식 | 생김새 |
 | --- | --- | --- |
 | `Flip` | 위아래로 넘김 | 한 줄 · 높이 36 · 연보라 배경 |
 | `Marquee / Inline` | 가로로 흐름 | 한 줄 내용과 반복 연결용 Row 2 · 높이 50 · 파스텔 블루 배경 |
 | `Marquee / Card` | 카드가 가로로 흐름 | M 카드 4장 · 높이 142 고정 |
+| `Marquee / Roll` | 당첨 소식을 세로로 전환 | 닉네임·보상 한 줄 · 174×34 |
 
 섹션명이 `Tiker` 오타였고 `Ticker`로 수정됐습니다 ✅ → [점검 1](#1-섹션명-tiker-오타---완료)
 
@@ -143,6 +145,19 @@
 
 Inline·Card는 자동으로 흐르다가 마우스·터치·펜 드래그 시 현재 위치에서 정지하고, 손의 이동에 따라 실제 콘텐츠 위치가 바뀌어요. 드래그를 놓은 뒤 2초 후 해당 위치에서 자동 흐름을 이어가요. 일시정지 버튼·모션 줄이기·비활성 탭에서는 자동 재생하지 않아요. Flip에는 드래그를 적용하지 않아요. 이는 웹/React 예제의 동작이며 Figma 이미지가 직접 재생되는 것은 아니에요. React 다운로드의 useMarqueeDrag.ts·marquee-drag.js·타입 선언을 함께 사용해요.
 
+## 4. Ticker / Marquee / Roll
+
+[Roll 컴포넌트](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12637-4767)는 짧은 당첨 소식을 한 건씩 보여줘요. 닉네임은 #464646, 보상은 #FF6315, 배경은 #FAFAFB, 보더는 #EDEDED예요. 금괴 25×14, 텍스트 15 Bold/19, 요소 간격 2, 좌우 패딩 10·상하 6.5를 유지해요.
+Figma Design의 프로토타입은 1.5초 후 0.3초 Ease Out으로 위로 44 이동하고 34 높이에서 클리핑해요. 마지막 복제 항목에서 첫 항목으로 즉시 돌아가 연결해요.
+
+웹 예제 E는 [금한돈 받기 Make](https://www.figma.com/make/rlLDjIsV7fjTjHaVk0u7vL/금한돈-받기)의 React·CSS·금괴 원본을 사용해요. Design 프로토타입과 웹의 수치를 혼용하지 않아요.
+
+- 항목 진입부터 1500ms 후 퇴장을 시작하고, 300ms 뒤 다음 항목으로 바꿔요.
+- 등장: 아래 10px·opacity 0 → 제자리·opacity 1, 200ms Ease Out.
+- 퇴장: 제자리·opacity 1 → 위 10px·opacity 0, 300ms Ease In.
+- 마지막 이후 첫 항목으로 반복해요. Make의 항목·공백·색상·패딩은 유지해요.
+- 문서 예제의 360px 외부 래퍼를 제거하고 컴포넌트 자체 너비를 사용해요. 캡슐 내부 좌우 10px 패딩은 유지해요.
+
 ## 가이드라인
 
 [Figma Guidelines](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11784-2005)
@@ -174,6 +189,14 @@ Inline·Card는 자동으로 흐르다가 마우스·터치·펜 드래그 시 �
 - [Figma 가이드라인](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12478-514)
 - [D. 후기 크기 비교 · S / M](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12478-563)
 
+### 4. 당첨 소식은 하단 CTA 위에 배치해요
+
+티커는 하단 CTA 위 중앙에 배치하고, 본문·버튼과 겹치지 않도록 별도 영역을 확보해요.
+티커 높이 34와 버튼까지의 간격 36을 유지해요. 하단 광고가 있다면 CTA 아래에 배치해요.
+기존 Bottom CTA·Roll 컴포넌트로 ‘CTA 위 중앙 배치’와 ‘버튼을 가리는 배치’를 비교해요. 모션 수치는 예제의 구현 설명에서 확인해요.
+
+- [Figma 가이드라인](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12661-196)
+
 ## Usage — 사용 예제
 
 [Figma Usage](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11784-2006)
@@ -183,10 +206,12 @@ Inline·Card는 자동으로 흐르다가 마우스·터치·펜 드래그 시 �
 | A. 당첨 소식 요약 | 닉네임과 당첨 소식, 후기 일부를 짧게 보여줘요. Flip을 사용해 한 항목을 한 줄로 구성해요. | `Ticker / Flip` · 360 × 36 | [A](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11784-2106) |
 | B. 한 줄 후기 흐름 | 닉네임·당첨 정보·후기를 한 줄로 이어 보여줘요. Marquee / Inline으로 표시 영역 안에서 내용이 가로로 흐르게 해요. | `Ticker / Marquee / Inline` · Default · 360 × 50 | [B](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11784-2124) |
 | C. 카드형 후기 흐름 | 닉네임과 당첨일, 여러 줄 후기를 카드에 담아 보여줘요. Marquee / Card로 여러 후기를 가로로 이어 구성해요. | `Ticker / Marquee / Card` · Size=M · 높이 142 고정 | [C](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11784-2149) |
+| D. 후기 크기 비교 · S / M | 짧은 요약과 금한돈 당첨 후기의 크기를 비교해요. | S142×110 · M194×142 | [D](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12478-563) |
+| E. 하단 CTA 위 당첨 소식 | 하단 CTA 위에서 당첨자 닉네임·보상을 순환해요. 웹은 Make 원본 소스를 사용해요. | `Ticker / Marquee / Roll` | [E](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12661-207) |
 
 ## 예제 레이아웃과 AI 사용 기준
 
-- Guidelines 섹션은 960 × 748, Usage 섹션은 1360 × 426이에요. 기존 섹션과 동일한 흰 배경·모서리 24를 사용해요.
+- 현재 Guidelines 4개·Usage A~E를 사용해요. 문서용 섹션 크기는 콘텐츠에 맞추며 서비스 화면의 규격으로 적용하지 않아요.
 - Slot은 폭 360, 패딩 0, 좌측·상단 정렬, 높이 Hug로 구성했어요. 별도 ‘화면’ 래퍼 없이 Ticker 인스턴스를 직접 배치해요.
 - 제목·설명 영역 끝과 Slot 사이는 50이에요. Usage의 설명 높이를 맞춰 세 예제가 같은 높이에서 시작해요.
 - Flip과 Inline은 폭 360을 유지해요. Card 예제는 Section 1의 표시 폭 312를 유지하고 인스턴스에 Clip content를 적용했어요.
