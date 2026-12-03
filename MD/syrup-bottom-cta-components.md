@@ -4,8 +4,8 @@
 | --- | --- |
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Bottom CTA` 페이지 → [Bottom CTA 섹션 `8633:6089`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8633-6089) |
-| 섹션 구성 | `Bottom CTA` 1440×2319 → `Usage` 3760×660 → `Guidelines` 960×2400 (가로 일렬) |
-| 기준일 | 2026-12-03 (컷을 컴포넌트 인스턴스로 교체 · Usage 9패턴 · Guidelines 6규칙) |
+| 섹션 구성 | `Bottom CTA` 1440×2319 → `Usage` 4560×660 → `Guidelines` 960×2400 (가로 일렬) |
+| 기준일 | 2026-12-03 (컷을 컴포넌트 인스턴스로 교체 · Usage 11패턴 · Guidelines 6규칙) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **화면 하단에 고정되어 있는 주요 행동 버튼 영역이에요.**
@@ -168,8 +168,8 @@ Banner처럼 **본체에는 variant가 없고** 표시 요소를 BOOLEAN으로 �
 
 | 항목 | 값 |
 | --- | --- |
-| 섹션 | [`Usage` `11105:9486`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11105-9486) · 3760 × 660 |
-| 구성 | 9패턴 · 폭 360 · 높이는 내용에 맞춰 228~460 |
+| 섹션 | [`Usage` `11105:9486`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11105-9486) · 4560 × 660 |
+| 구성 | 11패턴 · 폭 360 · 높이는 내용에 맞춰 228~460 |
 | 템플릿 | `Usage` 컴포넌트 [`11237:46733`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11237-46733) (`❖System Components` 페이지) |
 
 > **컷은 화면 캡처가 아니라 실제 컴포넌트 인스턴스입니다.**
@@ -187,11 +187,15 @@ Banner처럼 **본체에는 variant가 없고** 표시 요소를 BOOLEAN으로 �
 | **E** | 설명 + 강조 없음 | 주요 행동 전에 추가 안내가 필요하지만 강조하지 않아도 되는 경우 사용해요. | `Bottom CTA` | 154 |
 | **F** | 텍스트 버튼 + 주요 행동 | 추가 기능은 상단에 텍스트 버튼으로, 주요 행동은 하단에 배치해요. | `Bottom CTA` | 155 |
 | **F-2** | 주요 행동 + 텍스트 버튼 | 주요 행동은 상단에, 미루기·닫기 같은 보조 선택은 하단에 텍스트 버튼으로 배치해요. | `Bottom CTA` (`Upper Item=False`, `Button + Text Button`) | 176 |
+| **F-3** | 신청 · 조건 충족 전 | 전송 목적·항목의 선택 조건을 충족하기 전에는 다음을 Weak + Disabled=True로 표시해요. 신청 취소하기는 계속 사용할 수 있어요. | `Bottom CTA` (`Button + Text Button`) | 176 |
+| **F-4** | 신청 · 조건 충족 후 | 전송 목적·항목의 선택 조건을 충족하면 다음을 Fill + Disabled=False로 전환해요. 신청 취소하기는 하단 Text Button으로 유지해요. | `Bottom CTA` (`Button + Text Button`) | 176 |
 | **G** | 그라디언트 없음 | 키보드가 올라온 상태에서는 하단 그라데이션을 제거하고 버튼을 배치해요. | `Bottom CTA` + `Keypad` | 344 |
 
-맥락 요소를 함께 넣은 건 **C-2**와 **G** 둘뿐입니다. C-2는 "진행 조건"이 입력창이라 입력창이 없으면 왜 비활성인지 알 수 없고, G는 키보드가 올라온 상태 자체가 패턴의 전제입니다. 나머지 일곱은 `Bottom CTA` 하나로 충분합니다.
+맥락 요소를 함께 넣은 건 **C-2**와 **G** 둘뿐입니다. C-2는 "진행 조건"이 입력창이라 입력창이 없으면 왜 비활성인지 알 수 없고, G는 키보드가 올라온 상태 자체가 패턴의 전제입니다. 나머지 아홉은 `Bottom CTA` 하나로 충분합니다.
 
 **F는 Upper Item을 `Type=Text Button`으로 쓰는 패턴입니다.** B · E가 쓰는 `Type=Description`이 **읽는 내용**이라면, F의 `Text Button`은 **누르는 보조 행동**입니다 (「친구에게도 알려주기」 + 「도전하기」). 둘 다 Upper Item 영역을 쓰지만 성격이 달라 패턴을 나눴습니다.
+
+신청 절차에서는 ‘다음’을 주요 행동으로, ‘신청 취소하기’를 아래 보조 Text Button으로 배치해요. 선택 조건 충족 전에는 `Variant=Weak, Disabled=True`, 충족 후에는 `Variant=Fill, Disabled=False`로 전환해요. 취소는 두 상태 모두 활성으로 유지해요. 구체적인 선택 조건은 해당 신청 화면의 요구사항을 따르며, 모든 항목 필수 선택으로 단정하지 않아요.
 
 ---
 

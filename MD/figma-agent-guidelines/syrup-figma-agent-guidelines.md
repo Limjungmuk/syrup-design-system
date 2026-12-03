@@ -380,11 +380,11 @@ Figma G:11135-24, U:11105-9486
 3. 비활성은 Weak + Disabled로 만드세요
 비활성 버튼은 색상을 직접 변경하지 않고, `Variant=Weak`와 `Disabled=True`를 적용.
 4. 행동의 관계에 따라 버튼 배치를 구분해요
-단계 이동은 가로, 조건별 선택은 세로. 텍스트 추가 기능은 주요 버튼 위, 미루기·닫기는 아래.
+단계 이동 가로·조건별 선택 세로. 추가 기능 위·미루기/닫기 아래.
 5. 주요 행동은 하나만 강조해요
-주요 버튼은 Fill, 추가 기능·미루기·닫기는 Text Button. Do: Fill+Text Button. Don’t: 둘 다 Fill.
+주요 Fill·보조 Text Button. Do: Fill+Text. Don’t: 모두 Fill.
 6. 텍스트 버튼은 행동을 구체적으로 써요
-누른 뒤 행동이 드러나는 문구 사용. Do: 다음에 할게요. Don’t: 확인.
+행동을 명시. Do: 다음에 할게요. Don’t: 확인.
 ### 예제 유형
 - A 단일 버튼：`Bottom CTA`
 - B 설명 + 강조：`Bottom CTA`
@@ -392,7 +392,8 @@ Figma G:11135-24, U:11105-9486
 - D 2 버튼 (세로)：`Bottom CTA`
 - E 설명 + 강조 없음：`Bottom CTA`
 - F 텍스트 버튼 + 주요 행동：추가 기능 위·주요 행동 아래
-- F-2 주요 행동 + 텍스트 버튼：주요 행동 위·미루기/닫기 아래. `Button + Text Button`, Upper Item=False.
+- F-2 주요 행동+텍스트：미루기·닫기 아래. `Button + Text Button`, Upper Item=False.
+- F-3/F-4 신청：다음은 조건 전 Weak+Disabled=True, 충족 후 Fill+Disabled=False. 신청 취소하기는 하단 Text Button·항상 활성.
 - G 그라디언트 없음：`Bottom CTA` + `Keypad`
 ### 규격과 속성
 360폭·좌우16·하단20·페이드36. 버튼56·radius10·t800_17_bold.
