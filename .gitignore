@@ -1,8 +1,6 @@
 # Only share design-system MD; web implementation stays local.
 /*
 !/.gitignore
-!/README.md
-!/AGENTS.md
 !/MD/
 
 # Local files and tooling.
@@ -38,3 +36,7 @@ venv/
 # Do not publish the website or its production specification.
 /Design System/
 /MD/Design System Web/
+
+# Local management documents, moved out of the repository root.
+/MD/AGENTS.md
+/MD/README.md
