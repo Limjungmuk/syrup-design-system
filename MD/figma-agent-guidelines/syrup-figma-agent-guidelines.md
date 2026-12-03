@@ -376,30 +376,26 @@ Figma G:11135-24, U:11105-9486
 1. Upper Item을 켰으면 내용을 채우세요
 버튼 위에 추가 안내나 보조 행동이 필요한 경우 Upper Item을 사용. 사용하지 않을 때는 Upper Item을 숨겨주세요.
 2. 2버튼은 왼쪽이 보조, 오른쪽이 주 행동
-버튼을 가로로 두 개 배치할 때는 왼쪽 보조 행동에 `Weak`, 오른쪽 주요 행동에 `Fill`을 사용.
+가로: 왼쪽 Weak·오른쪽 Fill.
 3. 비활성은 Weak + Disabled로 만드세요
 비활성 버튼은 색상을 직접 변경하지 않고, `Variant=Weak`와 `Disabled=True`를 적용.
 4. 행동의 관계에 따라 버튼 배치를 구분해요
-이전/다음처럼 서로 연결된 단계 이동은 가로로, 이용 조건에 따라 선택하는 서로 다른 행동은 세로로 배치.
+단계 이동은 가로, 조건별 선택은 세로. 텍스트 추가 기능은 주요 버튼 위, 미루기·닫기는 아래.
+5. 주요 행동은 하나만 강조해요
+주요 버튼은 Fill, 추가 기능·미루기·닫기는 Text Button. Do: Fill+Text Button. Don’t: 둘 다 Fill.
+6. 텍스트 버튼은 행동을 구체적으로 써요
+누른 뒤 행동이 드러나는 문구 사용. Do: 다음에 할게요. Don’t: 확인.
 ### 예제 유형
 - A 단일 버튼：`Bottom CTA`
 - B 설명 + 강조：`Bottom CTA`
 - C 2 버튼 (가로)：`Bottom CTA`
 - D 2 버튼 (세로)：`Bottom CTA`
 - E 설명 + 강조 없음：`Bottom CTA`
-- F 텍스트 버튼 + 주요 행동：`Bottom CTA`
+- F 텍스트 버튼 + 주요 행동：추가 기능 위·주요 행동 아래
+- F-2 주요 행동 + 텍스트 버튼：주요 행동 위·미루기/닫기 아래. `Button + Text Button`, Upper Item=False.
 - G 그라디언트 없음：`Bottom CTA` + `Keypad`
 ### 규격과 속성
-- 폭 / 360 고정
-- 기본 높이 / 154 (Upper Item + 버튼 1개 기준)
-- 배경 / `Color/Gray_White`
-- 상단 페이드 / 36px 흰색 그라데이션
-- 하단 여백 / `Spacing/500` (20)
-- 버튼 영역 좌우 여백 / `Spacing/400` (16)
-- Upper Item 여백 / `Spacing/600` (24)
-- 버튼 높이·모서리 / 56·`Corner radius/250` (10)
-- 버튼 라벨 / `t800_17_bold`
-- 주 액션 / `Color/Primary_Orange` + `Color/Gray_White`
+360폭·좌우16·하단20·페이드36. 버튼56·radius10·t800_17_bold.
 ## Bottom Info
 Figma G:11343-1336, U:11343-1337
 ### 사용 기준
