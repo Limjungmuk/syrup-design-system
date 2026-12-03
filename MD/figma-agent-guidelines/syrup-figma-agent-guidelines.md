@@ -276,21 +276,23 @@ Naver_AD Corner=False/True,360×338;폭w의높이w×338/360를 별도 지정. Co
 Naver DA=360×256(media210+CTA46),미디어 약1.71:1(360:210);1.91:1 아님.
 pocket Active=On/Off,88×85.
 ## Alert
-Figma M:8928-34476, G:11187-22, U:11241-48322. 2026-11-18 확인.
+Figma M:8928-34476, G:11187-22, U:11241-48322. 2026-12-03 갱신.
 ### 사용 기준
 1. 카드 안에서는 폭을 채워요
-단독328; 카드 안 Alert=FILL(328 카드·좌우16→296). 내부 패딩·radius16 유지.
+단독328·카드 안FILL(296). 패딩·radius16 유지.
+2. 안내의 중요도에 따라 제목을 사용해요
+행동+이유 Info_Center_Title·짧은 정보 Info_Center. 중복 금지.
 ### 적용 시 주의
 - Link·Link2·Action·Info 본문: 한 줄 말줄임(ENDING/maxLines=1), 높이40 유지. Link류 내부 높이 고정·루트Clip이므로 제한을 해제해 여러 줄로 바꾸지 않아요.
 - B(Link2) 타이틀: “출석 리워드가 올랐어요” 기준 공백 포함 최대12자(본문은 별도). 제목HUG·말줄임 없음; 좁으면 더 짧게. 자동 입력 제한은 아니에요.
 - Multi-line Action: 본문FILL+HEIGHT·DISABLED/maxLines=null·상단 정렬·15 Medium. 아래 버튼1~2개 세로 배치. 1개면 두 번째 중첩 Text Button을 숨기고 간격8·하단20 유지(빈 문구/삭제/분리 금지).
 - Info_Center: 본문FILL+HEIGHT·DISABLED/null·가운데 정렬, 줄 수에 따라 높이 확장. Info 라벨은 HUG·1줄(ENDING/1); 짧게 써요.
-- 공개 속성은 Variant만. 하위 TEXT 편집: Link류 Title/Text, Info 레이블/Text, 나머지 본문 Text; 버튼 내부 text. Text 프레임과 구분. 제목·버튼HUG가 본문 폭을 줄여요.
-- Link 직접색#6E5033, Info pill 흰 배경·글자/1.2px 테두리 Secondary_Red, 원본 스타일·아이콘 유지. 여러 줄 유형의 오래된 1줄/고정높이 오버라이드는 현재 원본과 대조해 복원해요.
+- 속성 Variant만. TEXT 편집: Link·제목형 Title/Text, Info 레이블/Text, 나머지 Text. 버튼 text. 프레임과 구분.
+- Link #6E5033·Info pill 흰 배경/Secondary_Red 글자·1.2px 선 유지. 오래된 줄·높이 override는 원본 대조.
 ### 예제 유형
-A Link / B Link2 / C Action / D Multi-line Action / E Info / F Info_Center.
+A Link / B Link2 / C Action / D Multi-line Action / E Info / F Info_Center / G Info_Center_Title.
 ### 규격과 속성
-Variant=위6종. 폭328·radius16·루트HUG/minHeight40. Multi 기본107은 고정값이 아니며 줄·버튼 수에 따라 달라요.
+Variant=위7종. 제목형 패딩16·gap8·Hug·t800_17_bold/본문13. 제목 Boolean 없음. 폭328·radius16·루트HUG/minHeight40. Multi 기본107은 고정값이 아니며 줄·버튼 수에 따라 달라요.
 ## Badge
 Figma G:11224-35, U:11224-22
 ### 사용 기준

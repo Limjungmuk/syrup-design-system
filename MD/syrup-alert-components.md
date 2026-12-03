@@ -4,8 +4,8 @@
 | --- | --- |
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Alert` 페이지 → [Alert 섹션 `8928:30872`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8928-30872) |
-| 섹션 구성 | `Alert` 1440×1285 → `Guidelines` 960×548 → `Usage` 2560×494 (가로 일렬) |
-| 기준일 | 2026-11-18 (현재 원본의 말줄임·줄바꿈 및 MD 테스트 확인) |
+| 섹션 구성 | `Alert` 1440×1385 → `Guidelines` 960×1100 → `Usage` 2960×494 (가로 일렬) |
+| 기준일 | 2026-12-03 (제목형 중앙 안내와 사용 기준 추가) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **사용자에게 중요한 정보나 상태를 안내하는 컴포넌트예요.**
@@ -17,7 +17,7 @@ Master Component Set: `8928:34476` · 6 variants. 기존 마스터 인스턴스�
 
 | Property | Type | Default | Options |
 | --- | --- | --- | --- |
-| `Variant` | VARIANT | `Link` | `Link` · `Link2` · `Action` · `Multi-line Action` · `Info` · `Info_Center` |
+| `Variant` | VARIANT | `Link` | `Link` · `Link2` · `Action` · `Multi-line Action` · `Info` · `Info_Center` · `Info_Center_Title` |
 
 공개 속성은 `Variant`뿐이에요. 제목·본문·라벨·버튼 문구와 액션 개수는 별도 공개 속성이 아니므로 아래 수정 경로에서 해당 인스턴스의 하위 레이어를 편집해요. 원본 마스터를 편집하거나 인스턴스를 분리하지 않아요.
 
@@ -112,10 +112,17 @@ Multi-line Action의 버튼이 1개면 원본 순서의 첫 번째 Text Button�
 4. **실제 폭에서 확인해요.** 단독 328px과 카드 안 296px을 각각 확인해요. 줄바꿈 시 아이콘 첫 줄 정렬, 버튼 1~2개, 가운데 안내의 가로·세로 배치와 상하 여백을 확인해요. 정보가 반드시 모두 보여야 하면 한 줄 말줄임으로 핵심 내용이 사라지지 않도록 문구와 유형을 재검토해요.
 5. **라벨과 버튼은 짧게 써요.** HUG 요소는 가용 본문 폭을 잠식할 수 있어요. 예제 B 타이틀 최대 12자도 모든 폭·글리프에서 공간을 보장하는 수치가 아니에요.
 
+## 제목 유무에 따른 중앙 안내
+
+- `Info_Center`: 짧은 일반 정보는 본문만 안내해요. 예: 파일을 열 때 신청 시 설정한 암호 6자리 입력 안내.
+- `Info_Center_Title`: 지켜야 할 행동을 제목으로 강조하고 이유·조건을 본문에 설명해요. 같은 문장을 제목과 본문에 반복하지 않아요.
+- 제목형은 `Variant`로 전환하며 별도 제목 Boolean을 사용하지 않아요. 기존 Alert 인스턴스와 토큰을 재사용해요.
+- 제목형 규격: 폭328, 상하·좌우 패딩16(`Spacing/400`), 제목–본문8(`Spacing/200`), 세로 Hug. 제목 `t800_17_bold`, 본문 `b500_13_regular`, 배경 `Gray_1000`. 본문만 유형의 상하 패딩10은 유지해요.
+
 ## Usage와 Guidelines
 
-- [Usage `11241:48322`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11241-48322): A Link / B Link2 / C Action / D Multi-line Action / E Info / F Info_Center.
-- [Guidelines `11187:22`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11187-22): 카드 안에서는 폭을 Fill로 설정해요.
+- [Usage `11241:48322`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11241-48322): A Link / B Link2 / C Action / D Multi-line Action / E Info / F Info_Center / G Info_Center_Title.
+- [Guidelines `11187:22`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11187-22): 카드 안에서는 폭을 Fill로 설정해요. 제목형은 행동 지침과 이유, 본문형은 짧은 일반 정보에 사용해요.
 - Usage 컷의 360px 폭과 주변 Header는 문서 설명용 맥락이에요. Alert 자체의 기본 폭 328px이나 모든 실제 화면의 고정 규격으로 확대하지 않아요.
 
 ## 확인 범위
