@@ -1281,11 +1281,11 @@ Figma G:11698-2545, U:11698-2544
 Figma G:11719-1469, U:11719-1468
 ### 사용 기준
 1. 안내할 정보에 맞게 설명을 구성해요
-순서대로 할 일을 짧게 안내할 때는 Number Icon을 사용. 단계별 조건이나 주의 사항을 덧붙일 때는 Number Icon Description으로 제목과 보조 설명을 나눠요.
+짧은 순서는 Number Icon, 조건·주의 사항은 Number Icon Description으로 제목·설명을 구분.
 2. 시각 자료가 필요한 단계에는 Thumbnail을 사용해요
-버튼이나 배너의 위치를 설명해야 할 때는 Thumbnail 구성에 필요한 UI 요소를 함께 넣어요. 문구만으로 설명할 수 있으면 Thumbnail=False로 숨겨요. 추가 설명은 필요한 행에만 표시.
+위치 안내는 Thumbnail에 UI를 함께 배치. 문구만으로 충분하면 Thumbnail=False. 추가 설명은 필요한 행만 표시.
 3. 주변 구성에 맞는 번호 크기를 사용해요
-번호 아이콘은 S(16), M(20), L(24) 중 주변 문구와 배치 공간에 맞게 선택. 같은 안내 묶음에서는 번호 크기를 일관되게 사용하고, 문구가 길면 줄 수에 맞는 행 구성을 선택.
+번호 S16·M20·L24는 주변 문구·공간에 맞춰 묶음 내 통일. 긴 문구는 줄 수에 맞는 행 선택.
 4. 번호 순서를 맞추고 마지막 행을 구분해요
 번호는 안내 순서대로 연속해서 표시. 중간 행은 Last Item=False, 마지막 행은 Last Item=True로 사용. 행 사이 간격은 컴포넌트의 아래 여백을 활용하고, 추가 간격을 중복해서 넣지 않아요.
 ### 예제 유형
@@ -1296,6 +1296,8 @@ Figma G:11719-1469, U:11719-1468
 - E. UI 요소를 함께 보여주는 절차
 - F. 이미지 없이 제목을 강조한 안내
 ### 규격과 속성
+- Thumbnail 행 세로 HUG: 기본127·마지막107. Number·Line은 세로 FILL. 마지막 행도 연결선은 남고 짧아짐. NumberIcon 행은 연결선 없음.
+- Last Item=True는 아래 패딩0. 인스턴스 높이·paddingBottom override로 막지 않음. 리셋 전 문구·속성 보존.
 - `… / Thumbnail` / 8 / `Spacing/200`
 - `… / NumberIcon` / 20 / `Spacing/500`
 - 배경 / `Color/Primary_Orange`·`Color/Gray_White`

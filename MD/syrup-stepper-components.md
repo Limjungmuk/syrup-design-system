@@ -10,7 +10,7 @@
 | 섹션 크기 | 1440 × 3164 |
 | 컴포넌트 수 | **4개** (Master 1 · Child Item 3) |
 | Variant 총수 | **42개** (3 · 4 · 14 · 21) |
-| 기준일 | 2026-11-10 (가이드라인·Usage 갱신, 기존 점검 기록 유지) |
+| 기준일 | 2026-12-03 (Thumbnail 행 세로 크기 FIXED → HUG · NumberIcon 행 Padding override 해제) · 2026-11-10 (가이드라인·Usage 갱신, 기존 점검 기록 유지) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **단계나 순서를 안내해 사용자가 할 일을 이해할 수 있도록 돕는 컴포넌트예요.**
@@ -73,7 +73,7 @@ Stepper                                    ← 목록 전체
 | # | 이름 | 타입 | Variant 축 | 대표 크기 | 인스턴스(기존 집계) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | `Stepper` | Set 3 | `Left` | 272 × 610 | **2** ([Card](syrup-card-components.md)) |
-| 2 | `StepperRow / NumberIcon / Thumbnail` | Set 4 | `Title Bold` · `Last Item` + SLOT 6 · BOOLEAN 2 | 272 × 111 | **7** |
+| 2 | `StepperRow / NumberIcon / Thumbnail` | Set 4 | `Title Bold` · `Last Item` + SLOT 6 · BOOLEAN 2 | 272 × **127 / 107** (세로 HUG) | **7** |
 | 3 | `StepperRow / NumberIcon` | Set 14 | `Icon Size` · `2 Line` · `Description` · `Last Item` | 272 × 59 | **20** |
 | 4 | `.primitive / Stepper / NumberIcon` | Set 21 | `Num` · `Icon Size` | 24 × 24 | **46** |
 
@@ -105,7 +105,9 @@ Stepper                                    ← 목록 전체
 | `Number Icon Description` | 272 × 393 | `… / NumberIcon` ×7 (59 ×6 + 39) |
 | `Number Icon` | 272 × 260 | `… / NumberIcon` ×7 (40 ×6 + 20) |
 
-마지막 행만 높이가 낮은 것은 **`Last Item=True`에서 연결선과 아래 여백이 빠지기** 때문입니다.
+마지막 행만 높이가 낮은 것은 **`Last Item=True`에서 아래 여백이 0이 되기** 때문입니다. 행의 아래 Padding과 `Supporting text`의 아래 Padding이 함께 빠집니다.
+
+**연결선은 사라지지 않습니다.** `Thumbnail` 행의 `Line`은 마지막 행에서도 그대로 있고 길이만 짧아집니다. `NumberIcon` 행에는 애초에 연결선 레이어가 없습니다 → [점검 11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)
 
 세 값 모두 표기가 어긋나 있었고 바로잡았습니다 ✅ → [점검 1](#1-left-값-표기-3건---완료)
 
@@ -113,7 +115,9 @@ Stepper                                    ← 목록 전체
 
 ## 2. `StepperRow / NumberIcon / Thumbnail`
 
-**Node** `8444:7749` · Component Set · **4 variants** · 272 × 111
+**Node** `8444:7749` · Component Set · **4 variants** · 272 × **127** (`Last Item=False`) · **107** (`True`)
+
+세로 크기는 **HUG**입니다. 2026-12-03에 `FIXED` 111에서 바꿨습니다 → [점검 11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)
 
 | Property | Type | Default | Options |
 | --- | --- | --- | --- |
@@ -134,9 +138,9 @@ Stepper                                    ← 목록 전체
 
 | 레이어 | 타입 | 크기 | 내용 |
 | --- | --- | --- | --- |
-| `Number` | Frame | 24 × 103 | Gap 4 |
+| `Number` | Frame | 24 × 119 | Gap 4 · 세로 FILL |
 | └ `.primitive / Stepper / NumberIcon` | Instance | 24 × 24 | `Color/Primary_Orange` |
-| └ `Line` | Frame | **1.5** × 75 | `Color/Gray_800` — 단계 연결선 |
+| └ `Line` | Frame | **1.5** × 91 | `Color/Gray_800` — 단계 연결선 · 세로 FILL |
 | `Supporting text` | Frame | 240 × 119 | Padding 하 12 · **Gap 14** |
 | └ `thumbnail` | **SLOT** | 240 × 48 | `Color/Gray_White` · Gap 14 |
 | &nbsp;&nbsp;└ `🟧syrup_img` | Frame | 240 × 48 | 이미지 자리 |
@@ -304,7 +308,9 @@ S·M·L 모두 Description=False에서 `2 Line`의 False·True 조합을 제공�
 | `… / Thumbnail` | 8 | `Spacing/200` ✅ |
 | `… / NumberIcon` | 20 | `Spacing/500` ✅ |
 
-`Last Item=True`에서 이 Padding과 연결선이 함께 빠집니다. 목록 끝에 여백이 남지 않는 방식입니다.
+`Last Item=True`에서 이 Padding이 0이 됩니다. 목록 끝에 여백이 남지 않는 방식입니다.
+
+`Thumbnail`은 행의 아래 Padding 8과 함께 `Supporting text`의 아래 Padding 12도 0이 되므로, 마지막 행은 **20 낮아집니다** (127 → 107). 연결선은 남고 길이만 줄어듭니다.
 
 ### 토큰 적용 상태
 
@@ -534,6 +540,77 @@ Figma가 막지는 않지만, **숫자로 시작하는 속성명은 이 파일�
 
 **10~11px은 토큰화하지 않는다는 기존 방침**에 따라 제외합니다. [Progress Stepper](syrup-progress-stepper-components.md) 48건 · [Product Grid](syrup-product-grid-components.md) 등과 같은 처리입니다.
 
+### 11. `Thumbnail` 행의 세로 크기가 FIXED였습니다 — ✅ 완료 (2026-12-03)
+
+`StepperRow / NumberIcon / Thumbnail`의 네 variant가 모두 **세로 `FIXED` 111**로 잠겨 있었습니다. `Last Item=True`에서 아래 Padding을 0으로 바꿔 놓았는데도 **높이가 줄지 않았습니다.**
+
+| | 변경 전 | 변경 후 |
+| --- | --- | --- |
+| 세로 크기 | `FIXED` | **`HUG`** |
+| `Last Item=False` | 111 | **127** |
+| `Last Item=True` | 111 | **107** |
+
+**마스터가 내용보다 작았습니다.** `Last Item=False`의 `Supporting text`는 119인데 행이 111로 잠겨 있어, 마스터 자체가 8 넘치고 있었습니다. HUG로 풀면서 127로 정상화됐습니다.
+
+**연결선은 영향이 없습니다.** `Number`와 그 안의 `Line`이 세로 `FILL`이라 행 높이를 따라갑니다. HUG로 바꾼 뒤에도 `FILL`을 유지하며 길이만 다시 계산됩니다 (91 ↔ 79).
+
+### 인스턴스 7건 정리
+
+마스터가 FIXED였기 때문에 인스턴스마다 **높이를 손으로 맞춰** 쓰고 있었습니다. 이 height override를 모두 해제했습니다.
+
+| 위치 | 노드 | 높이 |
+| --- | --- | --- |
+| `Stepper` / `Left=Thumbnail` | `8444:7667` · `8444:7670` · `9552:23581` · `8444:7673` | 101 · 166 · 166 · 177 |
+| `Bottom Sheet` / `Stepper` | `8687:9121` · `8687:9122` · `8689:4975` | 127 · 127 · 107 |
+
+**높이는 하나도 움직이지 않았습니다.** 손으로 넣은 값이 HUG 계산값과 정확히 일치했습니다 — FIXED 마스터를 보정하려고 넣은 수치였다는 뜻입니다. 보드 레이아웃도 그대로입니다.
+
+이제 7건 모두 `Last Item` 토글에 높이가 따라옵니다 (127 ↔ 107 · 101 ↔ 81 · 166 ↔ 146 · 177 ↔ 197).
+
+### `NumberIcon` 행은 Padding override가 원인이었습니다 — ✅ 완료 (2026-12-03)
+
+`Thumbnail`과 달리 `NumberIcon` 행은 세로 크기가 처음부터 `HUG`였습니다. 그런데도 `Last Item`을 켜고 꺼도 높이가 그대로인 행이 남아 있었습니다. **원인은 행에 걸린 `paddingBottom` override**입니다.
+
+`StepperRow / NumberIcon` variant는 `Last Item=False`일 때만 아래 Padding을 바인딩합니다 — `Icon Size`에 따라 `Spacing/500` 20 · `Spacing/200` 8 · `Spacing/300` 12입니다. `Last Item=True` variant에는 **바인딩 자체가 없고 값이 0**입니다. 그래서 **인스턴스가 `Last Item=True`인데도 `paddingBottom` 바인딩을 갖고 있으면 그건 override**이고, variant를 바꿔도 20이 그대로 남습니다.
+
+| 대상 | 건수 | 처리 |
+| --- | --- | --- |
+| 마스터 `8444:7674` · `8444:7682` 안의 행 | **14건** | `setBoundVariable('paddingBottom', null)` |
+| Guidelines · Usage 안의 중첩 행 | **3건** | `resetOverrides()` → variant 재적용 → 텍스트 복원 |
+
+**`setBoundVariable(…, null)`만으로 끝나지 않는 경우가 있습니다.** 바인딩은 지워지지만 **해석된 숫자 20은 그대로 남습니다.** 중첩 행 3건이 그랬고, `Last Item`을 False ↔ True로 왕복시켜도 20이 유지됐습니다. 결국 `resetOverrides()`로 전부 지운 뒤 `Icon Size` · `2 Line` · `Description` · `Last Item` 값을 다시 넣고 텍스트를 되돌렸습니다.
+
+| 노드 | 위치 | 높이 |
+| --- | --- | --- |
+| `I11719:1469;11239:296;11719:1514;8444:7684` | Guidelines 「1. 안내할 정보에 맞게 설명을 구성해요」 | 39 → **19** |
+| `I11719:1469;11239:323;11719:1542;8444:7676` | 같은 보드 | 58 → **38** |
+| `I11719:1905;11239:22;11719:1939;8444:7676` | Usage 「D. 조건과 보조 설명」 | 58 → **38** |
+
+보드 높이는 241 · 213으로 줄었고, 넘치는 요소는 없습니다.
+
+**전수 검증.** `Stepper` 세트 인스턴스 **23건 · 그 안의 행 57건**을 전부 사본에서 하나씩 `Last Item` 토글해 높이 변화를 측정했습니다 — **실패 0건**입니다. (이 검증은 `Stepper` 세트 인스턴스 기준이라 `Thumbnail` 행 단독 인스턴스는 포함되지 않습니다. 그쪽은 위 7건 정리에서 확인했습니다.)
+
+**특이 사항 10건.** `Design System Web` 페이지의 `Last Item=True` 행은 `paddingBottom`이 `Spacing/0`에 **명시적으로** 바인딩돼 있습니다. 값이 0이라 결과는 맞고 토글도 정상 동작해서 건드리지 않았습니다.
+
+### `Thumbnail` 중첩 인스턴스 10건 — 현행 유지
+
+| 위치 | 건수 |
+| --- | --- |
+| Guidelines [`11719:1553`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11719-1553) 「2. 시각 자료가 필요한 단계에는 Thumbnail을 사용해요」 | 4 |
+| Guidelines [`11719:1753`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11719-1753) 「4. 번호 순서를 맞추고 마지막 행을 구분해요」 | 2 |
+| Usage [`11719:1950`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11719-1950) 「E. UI 요소를 함께 보여주는 절차」 | 2 |
+| Usage [`11719:2007`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11719-2007) 「F. 이미지 없이 제목을 강조한 안내」 | 2 |
+
+템플릿 인스턴스 **안에 중첩**되어 있습니다. 중첩 행도 `resetOverrides()`로 되돌릴 수는 있지만 — 위 `NumberIcon` 3건이 그 방식입니다 — variant 값과 텍스트를 손으로 다시 넣어야 합니다. 네 건은 `counterAxisSizingMode`까지 override되어 높이가 완전히 고정입니다.
+
+**다만 현재 상태가 틀린 것은 아닙니다.** `Last Item` 값과 Padding이 이미 짝이 맞아 보이는 결과는 정상이고, 토글할 일이 없는 완성된 예제라 그대로 두었습니다.
+
+### 인스턴스 override를 읽을 때 주의할 점
+
+이 작업에서 **Figma의 `instance.overrides`가 중첩 인스턴스 안의 텍스트 변경을 보고하지 않는** 경우를 확인했습니다. 번호 텍스트가 override 목록에 없는데도 리셋하자 기본값으로 돌아갔습니다. **리셋 전에는 override 목록만 믿지 말고 화면에 보이는 값을 따로 기록해 두어야 합니다.**
+
+---
+
 ---
 
 ## 정리 우선순위
@@ -555,6 +632,17 @@ Figma가 막지는 않지만, **숫자로 시작하는 속성명은 이 파일�
 > **알아둘 점 — VARIANT 옵션 순서는 개명으로만 다시 계산됩니다.**
 >
 > `Left` 값을 개명했더니 옵션 순서가 레이어 순서대로 재계산됐지만, `Icon Size`는 레이어를 재정렬해도 `L` · `M` · `S` 그대로였습니다. 플러그인 API에 옵션 순서를 직접 바꾸는 수단이 없습니다. 자세한 내용은 [점검 6](#6-icon-size-옵션-순서가-반대---부분-완료)에 적었습니다.
+
+### ✅ 완료 (2026-12-03)
+
+| # | 항목 | 결과 |
+| --- | --- | --- |
+| 1 | `… / Thumbnail` 세로 크기 `FIXED` → `HUG` ([11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)) | variant **4건** |
+| 2 | 인스턴스 height override 해제 ([11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)) | **7건** · 높이 변화 없음 |
+| 3 | `NumberIcon` 행 `paddingBottom` 바인딩 해제 ([11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)) | 마스터 **14건** |
+| 4 | 중첩 행 `Last Item=True` + Padding 20 override 해제 ([11](#11-thumbnail-행의-세로-크기가-fixed였습니다---완료-2026-12-03)) | **3건** · 39→19 · 58→38 · 58→38 |
+
+`Last Item` 토글이 모든 행에서 높이에 반영됩니다. 전수 검증에서 실패 0건입니다. `Thumbnail` 중첩 인스턴스 10건만 현행 유지입니다.
 
 ### 남은 과제
 
