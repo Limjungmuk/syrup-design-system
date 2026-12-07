@@ -6,7 +6,7 @@
 | Page / Section | `Radio` 페이지 → [Radio 섹션 `12703:44`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12703-44) |
 | 섹션 구성 | Radio 1440×1014 · [Guidelines `13027:208`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-208) 960×2300 · [Usage `13022:73`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-73) 2160×608 |
 | 컴포넌트 수 | **1개** (Component Set) |
-| 기준일 | 2026-12-07 (Guidelines · Usage 보드 신설) |
+| 기준일 | 2026-12-07 (Figma 원본 확인 · 웹 문서 반영) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **목록에서 하나만 고를 때 사용하는 단일 선택 컴포넌트예요.**
@@ -111,7 +111,7 @@
 - 미선택일 때 `Dot` 레이어 자체가 존재하지 않습니다 — [Checkbox `Variant=Circle`](syrup-checkbox-components.md#2-variantcircle)과 같은 방식입니다.
 - 선택된 점은 항상 `Color/Gray_White`입니다. 비활성이어도 점 색은 바뀌지 않고, **바깥 원만** 주황에서 `Color/Gray_850`으로 갑니다.
 
-**투명도를 쓰는 예외가 없습니다.** Checkbox는 `Line` + `Checked=True` + `Disabled=True`에서만 오렌지를 유지한 채 opacity 30퍼센트를 쓰지만, Radio는 네 조합 모두 **색상 토큰으로만** 상태를 표현합니다. 배경색이 있는 자리에 놓아도 비치지 않습니다.
+**투명도를 쓰는 예외가 없습니다.** Checkbox는 `Line` + `Checked=True` + `Disabled=True`에서만 오렌지를 유지한 채 opacity 30퍼센트를 쓰지만, Radio는 네 조합 모두 **색상 토큰으로만** 상태를 표현합니다. 미선택 원의 내부는 투명하며, 비활성 상태도 별도의 opacity 없이 토큰 색상으로 표시합니다.
 
 ---
 
@@ -338,11 +338,11 @@ B·C·E는 **쓰임이 생기면 실제 화면으로 교체해야 합니다.** �
 
 ### 2. 사이즈 램프와 비활성 상태는 사용 근거가 없습니다
 
-16종을 다 만들었지만 제품이 쓰는 것은 `M` / `Checked` 두 값 조합 **2종**뿐입니다.
+16종을 다 만들었지만 제품이 쓰는 것은 `S` / `Checked` 두 값 조합 **2종**뿐입니다.
 
 | 축 | 상태 |
 | --- | --- |
-| `Size` | `M`만 사용 · `XS` · `S` · `L`은 **0건** |
+| `Size` | `S`만 사용 · `XS` · `M` · `L`은 **0건** |
 | `Disabled` | **0건** |
 
 Checkbox는 네 사이즈를 모두 쓰지만, 그것은 **담는 컴포넌트가 15종**으로 다양하기 때문입니다. Radio는 아직 담기는 자리가 한 종류뿐입니다. 쓰임이 늘기 전까지 사이즈 램프의 적정성은 판단하지 않습니다.
@@ -356,3 +356,10 @@ Checkbox는 네 사이즈를 모두 쓰지만, 그것은 **담는 컴포넌트�
 ### 4. Checkbox에는 사각 형태가 없습니다 (참고)
 
 `MR02_1`의 「전송 항목」은 기획서상 사각 체크박스지만, Checkbox의 `Variant`는 `Circle` · `Line` 둘뿐이라 `Line`(체크마크만)으로 적용했습니다. Radio의 범위는 아니지만 **같은 화면에서 함께 쓰이는 짝**이라 여기에 적어 둡니다.
+
+## 웹 문서와 상단 시연
+
+- [Radio 상세 페이지](https://syrup-flow-design-system.vertical-ux-9590.chatgpt.site/components/radio)에 Properties, Guidelines 5개, Usage 5개와 원본 MD 다운로드를 제공합니다.
+- 컴포넌트 목록 커버는 Figma `13023:34850`의 `Web / Preview / Radio` 원본을 사용합니다.
+- 상단은 `Size=L` 원본 SVG로 선택·미선택 상태를 2초마다 전환합니다. 직접 클릭하거나 키보드로 조작하면 자동 전환을 멈춥니다. 일시정지·재생과 모션 줄이기를 지원하며, 화면 밖이나 숨겨진 탭에서는 전환하지 않습니다.
+- 시연의 상태 전환 버튼은 모양을 비교하는 도구입니다. 실제 폼은 같은 `name`을 가진 네이티브 `input type="radio"`로 구성하며, 라벨을 눌러도 선택되고 한 그룹에서 하나만 선택되게 합니다.

@@ -290,7 +290,7 @@ Figma M:8928-34476, G:11187-22, U:11241-48322. 2026-12-03 갱신.
 - 속성 Variant만. TEXT 편집: Link·제목형 Title/Text, Info 레이블/Text, 나머지 Text. 버튼 text. 프레임과 구분.
 - Link #6E5033·Info pill 흰 배경/Secondary_Red 글자·1.2px 선 유지. 오래된 줄·높이 override는 원본 대조.
 ### 예제 유형
-A Link / B Link2 / C Action / D Multi-line Action / E Info / F Info_Center / G Info_Center_Title.
+A Link/B Link2/C Action/D Multi-line Action/E Info/F Info_Center/G Info_Center_Title.
 ### 규격과 속성
 Variant=위7종. 제목형 패딩16·gap8·Hug·t800_17_bold/본문13. 제목 Boolean 없음. 폭328·radius16·루트HUG/minHeight40. Multi 기본107은 고정값이 아니며 줄·버튼 수에 따라 달라요.
 ## Badge
@@ -302,9 +302,9 @@ Figma G:11224-35, U:11224-22
 좁은 2열 카드에는 Size=S로 이미지 가림을 줄여요.
 3. 쇼핑몰에 맞는 리워드 배지를 사용해요
 쇼핑은 Rounded, 쿠팡 Stamp·그 외 Gold예요. 외부 Product Grid와 내부 List Item의 Variant를 모두 Shopping으로 설정해요.
-Gold는 `Color/Primary_Orange`, Stamp는 원본 보라색이에요. Stamp 전환 시 주황 배경 오버라이드를 해제해요. 비활성 글자색은 아래 확정 기준을 따라요.
+Gold는 Color/Primary_Orange, Stamp는 원본 보라색이에요. Stamp 전환 시 주황 배경 오버라이드를 해제해요. 비활성 글자색은 아래 확정 기준을 따라요.
 4. 지금 탭의 콘텐츠 카드에는 Flag 배지를 사용해요
-지금 탭 Card / Now는 Flag, 다른 영역은 해당 배지 기준을 따라요.
+지금 탭 Card/Now는 Flag, 다른 영역은 해당 배지 기준을 따라요.
 ### 적용 시 주의
 상위 기본 인스턴스 내부의 Badge를 변경하고 별도로 겹쳐 추가하지 않아요. 뉴스 M·Pill은 카드 상단·우측8px, 쇼핑 S·Rounded는 썸네일 왼쪽·위10px, 지금 탭 S·Flag는 썸네일(0,0)이에요. 문구·완료 전환에도 높이와 앵커 여백을 유지하고 너비만 HUG로 바뀌어요.
 ### 지원 조합·완료 범위
@@ -312,22 +312,22 @@ Gold는 `Color/Primary_Orange`, Stamp는 원본 보라색이에요. Stamp 전환
 - 체크 완료는 Gold·Pill·활성의 M/S만 지원. 금액 대신 체크 원형이 되며 M 30×30/S 20×20이에요. 높이만 유지하고 폭은 줄어요. Stamp·Rounded·Flag·체크+비활성 조합을 임의 생성하지 않아요. 상위 컴포넌트의 완료 규칙이 없으면 확인.
 - 과거 직접 배치 0건은 금지 규칙이 아니에요.
 ### 예제 유형
-- A 기본·완료：`Card / News` × 2 (360 × 291.3·간격 16)
-- B 비활성：`Product Grid`·`Shopping`—내부 `Grid List Item`·`Live` 2칸
-- C 작은 크기：`img_contents` × 2 (156 × 127·간격 8)
-- D 쇼핑 리스트：`Product Grid`·`Shopping` 4칸 (158 × 248·가로 12·세로 24)
-- E 지금 탭 콘텐츠 카드：`Card / Now`·`Type=Action` (328 × 156)
+- A 기본·완료:Card/News × 2 (360 × 291.3·간격 16)
+- B 비활성:Product Grid·Shopping—내부 Grid List Item·Live 2칸
+- C 작은 크기:img_contents × 2 (156 × 127·간격 8)
+- D 쇼핑 리스트:Product Grid·Shopping 4칸 (158 × 248·가로 12·세로 24)
+- E 지금 탭 콘텐츠 카드:Card/Now·Type=Action (328 × 156)
 ### 규격과 속성
-- 높이 / M = 30, S = 20 (폭은 라벨 길이에 따라 HUG)
-- 활성 배경 / Gold: `Color/Primary_Orange`·Stamp: 원본 보라색. 배경 오버라이드 없이 variant 원본을 따라요.
-- 기본 텍스트 / `Color/Gray_White`
-- 비활성 배경 / M `Color/Gray_500`·S `Color/Opacity_Black_200`
-- 비활성 텍스트 / M `Color/Gray_White`, S `Color/Gray_800`. M 배경 Gray_500·흰 글자는 의도된 원본이며 보정하지 않아요.
-- 아이콘 / M 20×20·S 15×15 (원본 포함), 라벨 좌측
-- 모서리 / Pill = 알약형 (M 20·S 원형)·Rounded = 라운드 사각형 (4)·Flag 우하단만 6·Check 원형
-- 패딩 (M) / 상하 5 / 좌우 10 (비활성 4 / 8)
-- 패딩 (S) / 상하 1 / 좌우 5 (Stamp 좌 `Spacing/50` 2·`Pill` 좌우 `Spacing/150` 6)
-- 간격 / M 4·S 1 (Stamp 0)
+- 높이/M = 30, S = 20 (폭은 라벨 길이에 따라 HUG)
+- 활성 배경/Gold: Color/Primary_Orange·Stamp: 원본 보라색. 배경 오버라이드 없이 variant 원본을 따라요.
+- 기본 텍스트/Color/Gray_White
+- 비활성 배경/M Color/Gray_500·S Color/Opacity_Black_200
+- 비활성 텍스트/M Color/Gray_White, S Color/Gray_800. M 배경 Gray_500·흰 글자는 의도된 원본이며 보정하지 않아요.
+- 아이콘/M 20×20·S 15×15 (원본 포함), 라벨 좌측
+- 모서리/Pill = 알약형 (M 20·S 원형)·Rounded = 라운드 사각형 (4)·Flag 우하단만 6·Check 원형
+- 패딩 (M)/상하 5/좌우 10 (비활성 4/8)
+- 패딩 (S)/상하 1/좌우 5 (Stamp 좌 Spacing/50 2·Pill 좌우 Spacing/150 6)
+- 간격/M 4·S 1 (Stamp 0)
 ## Banner
 Figma G:11204-31, U:11204-22
 ### 사용 기준
@@ -341,21 +341,21 @@ Figma G:11204-31, U:11204-22
 프로모션이나 이벤트의 주목도를 높일 때는 배경색과 텍스트 색상을 변경할 수 있어요.
 텍스트와 화살표가 배경에서 명확히 보이도록 색상을 함께 조정.
 ### 예제 유형
-- A 단독：`Banner` × 1·`Indicator=false`
-- B 세로 나열：`Banner` × 2·슬롯 간격 12
-- C 캐러셀：`Banner` × 1·`Indicator=true` 「1 / 2」
-- D 색상 강조형：`Banner` × 1·배경 `#ABC436`·흰 텍스트
+- A 단독:Banner × 1·Indicator=false
+- B 세로 나열:Banner × 2·슬롯 간격 12
+- C 캐러셀:Banner × 1·Indicator=true 「1/2」
+- D 색상 강조형:Banner × 1·배경 #ABC436·흰 텍스트
 ### 규격과 속성
-- 크기 / 328 × 86 고정
-- 모서리 / `Corner radius/400` (16)
-- 배경 / `Color/Gray_White`
-- 패딩 / 8 / 12 / 8 / 16
-- 이미지 영역 / 70 × 70 (SLOT)
-- 이미지–텍스트 간격 / `Spacing/100` (4)
-- 타이틀 / `t900_16_bold` / `Color/Gray_100`
-- 본문 / `b500_13_regular` / `Color/Gray_250`
-- 1. Banner—Master Component—`Image`: SLOT / 좌측 70 × 70 이미지 영역
-- 1. Banner—Master Component—`Arrow`: BOOLEAN / `true` / 우측 이동 화살표 노출
+- 크기/328 × 86 고정
+- 모서리/Corner radius/400 (16)
+- 배경/Color/Gray_White
+- 패딩/8/12/8/16
+- 이미지 영역/70 × 70 (SLOT)
+- 이미지–텍스트 간격/Spacing/100 (4)
+- 타이틀/t900_16_bold/Color/Gray_100
+- 본문/b500_13_regular/Color/Gray_250
+- 1. Banner—Master Component—Image: SLOT/좌측 70 × 70 이미지 영역
+- 1. Banner—Master Component—Arrow: BOOLEAN/true/우측 이동 화살표 노출
 ## Border
 Figma G:11194-29, U:11194-22
 ### 사용 기준
@@ -368,10 +368,10 @@ Figma G:11194-29, U:11194-22
 ### 적용 시 주의
 Thick은 높이10의 영역 구분, Thin은1px 구분선이에요. 항목 사이 구분은 Border 컴포넌트나 컴포넌트 자체 하단 Stroke로 구현할 수 있어요. 둘을 중복 적용하지 않아요.
 ### 예제 유형
-- A 새 영역의 시작：`Border` + 묶음 1개
-- B 묶음 사이：묶음 + `Border` + 묶음
+- A 새 영역의 시작:Border + 묶음 1개
+- B 묶음 사이:묶음 + Border + 묶음
 ### 규격과 속성
-- 1. Border—Master Component—`Height`: VARIANT / `Thick` / `Thin`·`Thick`
+- 1. Border—Master Component—Height: VARIANT/Thick/Thin·Thick
 ## Bottom CTA
 Figma G:11135-24, U:11105-9486
 ### 사용 기준
@@ -380,7 +380,7 @@ Figma G:11135-24, U:11105-9486
 2. 2버튼은 왼쪽이 보조, 오른쪽이 주 행동
 가로: 왼쪽 Weak·오른쪽 Fill.
 3. 비활성은 Weak + Disabled로 만드세요
-비활성 버튼은 색상을 직접 변경하지 않고, `Variant=Weak`와 `Disabled=True`를 적용.
+비활성 버튼은 색상을 직접 변경하지 않고, Variant=Weak와 Disabled=True를 적용.
 4. 행동의 관계에 따라 버튼 배치를 구분해요
 단계 이동 가로·조건별 선택 세로. 추가 기능 위·미루기/닫기 아래.
 5. 주요 행동은 하나만 강조해요
@@ -388,15 +388,15 @@ Figma G:11135-24, U:11105-9486
 6. 텍스트 버튼은 행동을 구체적으로 써요
 행동을 명시. Do: 다음에 할게요. Don’t: 확인.
 ### 예제 유형
-- A 단일 버튼：`Bottom CTA`
-- B 설명 + 강조：`Bottom CTA`
-- C 2 버튼 (가로)：`Bottom CTA`
-- D 2 버튼 (세로)：`Bottom CTA`
-- E 설명 + 강조 없음：`Bottom CTA`
-- F 텍스트 버튼 + 주요 행동：추가 기능 위·주요 행동 아래
-- F-2 주요 행동+텍스트：미루기·닫기 아래. `Button + Text Button`, Upper Item=False.
-- F-3/F-4 신청：다음은 조건 전 Weak+Disabled=True, 충족 후 Fill+Disabled=False. 신청 취소하기는 하단 Text Button·항상 활성.
-- G 그라디언트 없음：`Bottom CTA` + `Keypad`
+- A 단일 버튼:Bottom CTA
+- B 설명 + 강조:Bottom CTA
+- C 2 버튼 (가로):Bottom CTA
+- D 2 버튼 (세로):Bottom CTA
+- E 설명 + 강조 없음:Bottom CTA
+- F 텍스트 버튼 + 주요 행동:추가 기능 위·주요 행동 아래
+- F-2 주요 행동+텍스트:미루기·닫기 아래. Button + Text Button, Upper Item=False.
+- F-3/F-4 신청:다음은 조건 전 Weak+Disabled=True, 충족 후 Fill+Disabled=False. 신청 취소하기는 하단 Text Button·항상 활성.
+- G 그라디언트 없음:Bottom CTA + Keypad
 ### 규격과 속성
 360폭·좌우16·하단20·페이드36. 버튼56·radius10·t800_17_bold.
 ## Bottom Info
@@ -408,7 +408,7 @@ Bottom CTA처럼 화면 하단에 고정된 버튼이 있으면 본문이 가려
 2. 플로팅 요소에 맞춰 하단 영역을 조정할 수 있어요
 플로팅 요소의 크기와 위치, 본문의 마지막 글줄을 고려해 하단 영역의 높이와 여백을 조정할 수 있어요.
 여러 요소를 함께 사용할 때는 본문과 각 요소가 서로 가려지지 않도록 배치.
-하단 고정·플로팅 요소를 피하기 위한 추가 여백은 Bottom Info 내부의 `paddingBottom`으로 확보. 바깥 스크롤 콘텐츠의 하단 패딩, 고정 높이 확대, 빈 프레임으로 대체하거나 여백을 중복 적용하지 않아요. Bottom Info의 높이는 내용과 패딩에 맞춰 늘어나고, 배경색이 추가 여백까지 이어지도록 해요. 필요한 여백은 마지막 글줄과 고정·플로팅 요소의 실제 위치를 기준으로 정해요.
+하단 고정·플로팅 요소를 피하기 위한 추가 여백은 Bottom Info 내부의 paddingBottom으로 확보. 바깥 스크롤 콘텐츠의 하단 패딩, 고정 높이 확대, 빈 프레임으로 대체하거나 여백을 중복 적용하지 않아요. Bottom Info의 높이는 내용과 패딩에 맞춰 늘어나고, 배경색이 추가 여백까지 이어지도록 해요. 필요한 여백은 마지막 글줄과 고정·플로팅 요소의 실제 위치를 기준으로 정해요.
 3. 닫기 버튼이 있어도 본문을 가리지 않아요
 ETMS가 표시된 상태에서도 안내 내용을 모두 읽을 수 있도록 하단 여백을 확보.
 닫은 뒤에는 기본 패딩으로 돌아가거나, 화면의 안정적인 배치를 위해 확보한 여백을 유지할 수 있어요.
@@ -428,23 +428,23 @@ ETMS가 표시된 상태에서도 안내 내용을 모두 읽을 수 있도록 �
 - A 단순 나열
 - B 소제목으로 묶기
 - C 한 단계 더 들여쓰기
-- D 링크 넣기：묶음 안 `Link` 1개 + 슬롯 직계 `Link` 1개
+- D 링크 넣기:묶음 안 Link 1개 + 슬롯 직계 Link 1개
 - E 소제목 강조하기
-- F 제목과 여백 없이 쓰기：`List Header` + `Text Field / Text Area` + `Padding=False`
-- G 흰 배경으로 쓰기：`상단 콘텐츠 (배경색 있음)` 블록(360 × 72) + 흰 배경 `Bottom Info`
-- H 닫을 수 있는 ETMS와 함께 쓰기：`Bottom Info`(하단 여백 120) + `ETMS`·`Type=Gold` (142 × 140)
-- I 복수 플로팅과 함께 쓰기：`Bottom Info`(하단 여백 160) + `ETMS`·`Type=Egg` (108 × 108) + `btn_timer` (194 × 40)
+- F 제목과 여백 없이 쓰기:List Header + Text Field/Text Area + Padding=False
+- G 흰 배경으로 쓰기:상단 콘텐츠 (배경색 있음) 블록(360 × 72) + 흰 배경 Bottom Info
+- H 닫을 수 있는 ETMS와 함께 쓰기:Bottom Info(하단 여백 120) + ETMS·Type=Gold (142 × 140)
+- I 복수 플로팅과 함께 쓰기:Bottom Info(하단 여백 160) + ETMS·Type=Egg (108 × 108) + btn_timer (194 × 40)
 ### 규격과 속성
-- 폭 / 360 (Padding=True는 내부 콘텐츠 312)
-- 배경 / `Color/Gray_950` (#F6F6F7)—`Padding=True`만
-- 여백 / 상·좌·우 24 / 하 40
-- 제목 / `t800_17_bold` / `Color/Gray_200`
-- 본문 / `b500_13_regular` / `Color/Gray_400`
-- 불릿 / 3 × 3 원 / `Color/Gray_400`
-- 그룹 내부 간격 / `Spacing/200` (8)
-- 그룹 간 간격 / `Spacing/500` (20)
-- 제목 ↔ 본문 / `Spacing/400` (16)
-- 1. Bottom Info—Master Component—`Padding`: VARIANT / `True` / 배경·여백 포함 여부
+- 폭/360 (Padding=True는 내부 콘텐츠 312)
+- 배경/Color/Gray_950 (#F6F6F7)—Padding=True만
+- 여백/상·좌·우 24/하 40
+- 제목/t800_17_bold/Color/Gray_200
+- 본문/b500_13_regular/Color/Gray_400
+- 불릿/3 × 3 원/Color/Gray_400
+- 그룹 내부 간격/Spacing/200 (8)
+- 그룹 간 간격/Spacing/500 (20)
+- 제목 ↔ 본문/Spacing/400 (16)
+- 1. Bottom Info—Master Component—Padding: VARIANT/True/배경·여백 포함 여부
 ## Bottom Sheet
 Figma G:11392-544, U:11392-545
 ### 사용 기준
@@ -458,15 +458,15 @@ Figma G:11392-544, U:11392-545
 버튼 없이 본문으로 끝나는 시트는 마지막 항목 아래에 내부 여백 16을 둬요.
 항목이 둥근 모서리에 닿지 않도록 시트 안쪽 여백을 유지.
 4. 하나만 고르는 목록은 Selection으로 만들어요
-정렬이나 필터처럼 하나만 고르는 목록에는 `Bottom Sheet / Body / Selection`을 사용.
-각 행은 `Bottom Sheet / Body / Selector / Select Item`으로 구성하고, 선택한 항목만 `Checked=True`, 나머지는 `Checked=False`로 설정해요.
-선택 표시는 행 내부의 `Checkbox` (`Variant=Line`, `Size=M`, `Checked=True`, `Disabled=False`, 24×24)를 그대로 사용. 선택된 문구는 주황색으로 강조하고 오른쪽에 선형 체크를 표시. 원형 체크박스나 완료용 Badge를 별도로 덧붙이지 않아요.
+정렬이나 필터처럼 하나만 고르는 목록에는 Bottom Sheet/Body/Selection을 사용.
+각 행은 Bottom Sheet/Body/Selector/Select Item으로 구성하고, 선택한 항목만 Checked=True, 나머지는 Checked=False로 설정해요.
+선택 표시는 행 내부의 Checkbox (Variant=Line, Size=M, Checked=True, Disabled=False, 24×24)를 그대로 사용. 선택된 문구는 주황색으로 강조하고 오른쪽에 선형 체크를 표시. 원형 체크박스나 완료용 Badge를 별도로 덧붙이지 않아요.
 선택형 컴포넌트 참조:
-- Body 전체 이름: `Bottom Sheet / Body / Selection`·노드 `8689:5852`·컴포넌트 키 `07ecdabfe99197e7decb0f49910360520f3cfadf`
-- 행 전체 이름: `Bottom Sheet / Body / Selector / Select Item`·세트 `8689:5842`·선택 `8689:5840` / 미선택 `8689:5841`
-- `Body / Selection`은 위 전체 이름의 약칭이에요. `Selection`과 행 경로의 `Selector`는 실제 이름이 다르므로 같은 이름으로 정규화하지 않아요.
+- Body 전체 이름: Bottom Sheet/Body/Selection·노드 8689:5852·컴포넌트 키 07ecdabfe99197e7decb0f49910360520f3cfadf
+- 행 전체 이름: Bottom Sheet/Body/Selector/Select Item·세트 8689:5842·선택 8689:5840/미선택 8689:5841
+- Body/Selection은 위 전체 이름의 약칭이에요. Selection과 행 경로의 Selector는 실제 이름이 다르므로 같은 이름으로 정규화하지 않아요.
 - Body의 행 개수와 문구는 내용에 맞춰 구성. ‘추천순·최신순·적립금 높은순·가격 낮은순’ 예제에서는 추천순만 선택.
-- 찾지 못했을 때 `Body / List`와 별도 Badge로 대체하지 말고, 전체 이름·노드·키를 기준으로 원본을 다시 확인.
+- 찾지 못했을 때 Body/List와 별도 Badge로 대체하지 말고, 전체 이름·노드·키를 기준으로 원본을 다시 확인.
 5. 버튼을 가로로 두 개 배치할 때는 주요 행동을 오른쪽에 둬요
 버튼을 가로로 두 개 배치할 때는 되돌리는 행동을 왼쪽에, 진행하는 주요 행동을 오른쪽에 둬요.
 주요 행동에는 채워진 버튼을 사용해 두 행동의 우선순위를 명확하게 구분.
@@ -474,27 +474,27 @@ Figma G:11392-544, U:11392-545
 제목은 내용에 따라 여러 줄로 사용할 수 있어요.
 부가 설명을 별도로 안내하고 싶을 때는 제목 아래 보조 설명을 활용해요.
 ### 적용 시 주의
-상황에 맞는 Body를 선택하고 제공된 구성으로 담기 어려운 내용은 Body / Slot에 자유롭게 구성. 시트 구조와 본문 좌우24를 유지. 문서 화면360×580, Dim은 전체 영역에 절대 배치.
+상황에 맞는 Body를 선택하고 제공된 구성으로 담기 어려운 내용은 Body/Slot에 자유롭게 구성. 시트 구조와 본문 좌우24를 유지. 문서 화면360×580, Dim은 전체 영역에 절대 배치.
 ### 예제 유형
-- A 약관 목록 보여주기：`Body / List`·3줄
-- B 항목 하나 고르기：`Bottom Sheet / Body / Selection`·행 수는 내용에 맞춤
-- C 순서대로 안내하기：`Body / Stepper`·2단계
-- D 여러 장으로 넘겨 보기：`Body / Page`
-- E 전용 콘텐츠 구성하기：`Body / Slot`
-- F 제휴 로고 보여주기：`Body / List`의 `Logo=true` (116 × 116)
-- G 보조 설명 더하기：`Sub title=true` (39)
-- H 되돌리는 행동과 함께 두기：`2 Buttons` (146 + 146)
+- A 약관 목록 보여주기:Body/List·3줄
+- B 항목 하나 고르기:Bottom Sheet/Body/Selection·행 수는 내용에 맞춤
+- C 순서대로 안내하기:Body/Stepper·2단계
+- D 여러 장으로 넘겨 보기:Body/Page
+- E 전용 콘텐츠 구성하기:Body/Slot
+- F 제휴 로고 보여주기:Body/List의 Logo=true (116 × 116)
+- G 보조 설명 더하기:Sub title=true (39)
+- H 되돌리는 행동과 함께 두기:2 Buttons (146 + 146)
 ### 규격과 속성
-- 폭 / 340 고정
-- 모서리 / `Corner radius/600` (24)—네 모서리 전체
-- 배경 / `Color/Gray_White`
-- 좌우 여백 / `Spacing/600` (24)·버튼 영역만 `Spacing/500` (20)
-- 타이틀 / `t600_21_bold` / `Color/Gray_100`
-- 보조 설명 / `b300_15_regular` / `Color/Gray_400`
-- 본문 목록 / `b200_16_regular`
-- 버튼 / 높이 56·`Corner radius/250`(10)·`t800_17_bold`
-- 주 액션 / `Color/Primary_Orange` + `Color/Gray_White`
-- 보조 액션 / `Color/Gray_900` + `Color/Gray_200`
+- 폭/340 고정
+- 모서리/Corner radius/600 (24)—네 모서리 전체
+- 배경/Color/Gray_White
+- 좌우 여백/Spacing/600 (24)·버튼 영역만 Spacing/500 (20)
+- 타이틀/t600_21_bold/Color/Gray_100
+- 보조 설명/b300_15_regular/Color/Gray_400
+- 본문 목록/b200_16_regular
+- 버튼/높이 56·Corner radius/250(10)·t800_17_bold
+- 주 액션/Color/Primary_Orange + Color/Gray_White
+- 보조 액션/Color/Gray_900 + Color/Gray_200
 ## Bubble
 Figma G:11438-3695, U:11438-3694
 ### 사용 기준
@@ -510,21 +510,21 @@ Top은 꼬리가 위쪽, Bottom은 아래쪽에 있으며, Align은 꼬리의 �
 ### 적용 시 주의
 금 받기 전에는 Gold=True·Checkbox=False, 수령 완료 후에는 Gold=False·Checkbox=True로 바꿔요.
 ### 예제 유형
-- A 행동 유도：`Switch`·`Check=On`
-- B 실행 전 조건 안내：`Button` (`Icon=true` 「2배 받기」)
-- C 리워드 안내·적립 완료：`Button` 296 (「시럽 쿠팡가기」) 2단
-- D 상태와 횟수 안내：`Button` (`Variant=Weak`·`Disabled=True` 「정답」)
-- E 변화 안내：금 시세 수치 묶음 (`3.223원 (+0.2%)`)
+- A 행동 유도:Switch·Check=On
+- B 실행 전 조건 안내:Button (Icon=true 「2배 받기」)
+- C 리워드 안내·적립 완료:Button 296 (「시럽 쿠팡가기」) 2단
+- D 상태와 횟수 안내:Button (Variant=Weak·Disabled=True 「정답」)
+- E 변화 안내:금 시세 수치 묶음 (3.223원 (+0.2%))
 ### 규격과 속성
-- 폭 / 라벨 길이에 따라 HUG
-- 높이 / S 31(1줄)·41(2줄) / M 38(1줄)·56(2줄)
-- 배경·꼬리 / `Color/Gray_200` (#464646)
-- 텍스트 / `Color/Gray_White`
-- 모서리 / S `Corner radius/250`(10)·M `Corner radius/300`(12)
-- 여백 / S 6 / 10·M 8 / 12
-- 꼬리 들여쓰기 / `Spacing/400` (16)—전 variant 공통
-- 1. Bubble—Master Component—`Placement`: VARIANT / `Top` / `Top`·`Bottom` / 꼬리가 위/아래 중 어디에 붙는지
-- 1. Bubble—Master Component—`Align`: VARIANT / `Left` / `Left`·`Center`·`Right` / 꼬리의 수평 위치
+- 폭/라벨 길이에 따라 HUG
+- 높이/S 31(1줄)·41(2줄)/M 38(1줄)·56(2줄)
+- 배경·꼬리/Color/Gray_200 (#464646)
+- 텍스트/Color/Gray_White
+- 모서리/S Corner radius/250(10)·M Corner radius/300(12)
+- 여백/S 6/10·M 8/12
+- 꼬리 들여쓰기/Spacing/400 (16)—전 variant 공통
+- 1. Bubble—Master Component—Placement: VARIANT/Top/Top·Bottom/꼬리가 위/아래 중 어디에 붙는지
+- 1. Bubble—Master Component—Align: VARIANT/Left/Left·Center·Right/꼬리의 수평 위치
 ## Button
 Figma G:11830-7493, U:11830-7494
 ### 사용 기준
@@ -542,7 +542,7 @@ Figma G:11830-7493, U:11830-7494
 현재 실행할 수 없는 행동은 Disabled=True로 표시하고, 보상 처리 후의 표현에는 Checked=True를 사용.
 두 속성의 의미를 구분하고, 문구와 컬러가 실제 상태에 맞도록 사용.
 5. 필요한 보조 정보는 버튼 아래에 배치해요
-행동의 조건이나 처리 안내가 필요하면 Button / Description의 하단 설명을 사용.
+행동의 조건이나 처리 안내가 필요하면 Button/Description의 하단 설명을 사용.
 별도의 보조 행동은 하단 링크로 구분하고, 설명이 필요하지 않으면 Lower Item을 꺼서 버튼만 사용.
 6. 전용 버튼의 진행 상태를 맞춰 사용해요
 뉴스 보상 버튼은 읽기 진행·받기 가능·수령 완료를 구분. 조건을 충족한 상태를 수령 완료로 표시하지 않아요.
@@ -560,15 +560,15 @@ Figma G:11830-7493, U:11830-7494
 - J. 읽기 진행과 보상 수령
 - K. 알림 설정 상태
 ### 규격과 속성
-- 높이 / XS 26·S 30·M 38·L 48·XL 56
-- 상하 Padding / `Spacing/50` (2)—전 사이즈 공통
-- 모서리 / XS·S·M `Corner radius/150`(6)·L·XL `Corner radius/250`(10)
-- 테두리 / 1
-- 주 액션 / `Color/Primary_Orange` + `Color/Gray_White`
-- 보조 액션 / `Color/Gray_900` + `Color/Gray_200`
-- 비활성 (Fill) / `Color/Gray_600` 배경
-- 비활성 (Weak·Outline) / 배경 유지 + 라벨 `Color/Gray_600`
-- Checked=True·처리 후 / `Color/Gray_White` 배경 + `Color/Primary_Orange` 라벨
+- 높이/XS 26·S 30·M 38·L 48·XL 56
+- 상하 Padding/Spacing/50 (2)—전 사이즈 공통
+- 모서리/XS·S·M Corner radius/150(6)·L·XL Corner radius/250(10)
+- 테두리/1
+- 주 액션/Color/Primary_Orange + Color/Gray_White
+- 보조 액션/Color/Gray_900 + Color/Gray_200
+- 비활성 (Fill)/Color/Gray_600 배경
+- 비활성 (Weak·Outline)/배경 유지 + 라벨 Color/Gray_600
+- Checked=True·처리 후/Color/Gray_White 배경 + Color/Primary_Orange 라벨
 ## Card
 Figma G:11849-7548, U:11849-7549
 ### 사용 기준
@@ -590,32 +590,32 @@ Image=False는 배경색 등을 확인하기 위한 옵션으로, 실제 화면�
 ### 적용 시 주의
 Summary SG02=적립 예정·완료 요약, OPS03_01=만료 예정. My의 State BOOLEAN은 Disabled의 추가 안내용이며 선택 상태가 아니에요.
 ### 예제 유형
-- A. 콘텐츠와 리워드 안내：`Card / News`
-- B. 순위가 있는 콘텐츠：`Card / Now·Ranking`
-- C. 단계별 참여 안내：`Card / Todo / Step`
-- D. 수치 요약：`Card / Summary·SG02`
-- E. 만료 예정 안내：`Card / Summary·OPS03_01`
-- F. 순위와 추가 행동：`Card / Invite / Ranking`
-- G. 초대 코드와 내역：`Card / Invite / Code·Default`
-- H. 정보 입력과 완료 상태：`Card / Tax`
-- I. 결과와 참여 방법：`Card / Thunderbolt·Default / Step`
-- J. 금과 스탬프 현황：`Card / Shopping·Gold / Stamp`
-- K. 두 상품 비교：`Card / Stamp·Grid`
-- L. 여러 상품 비교：`Card / Stamp·Compare`
-- M. 혜택 조건과 받기：`Card / Shopping / Naver`
-- N. 차트로 수치 비교：`Card / Chart`
-- O. 표로 수치 비교：`Card / Table`
-- P. 선택과 이용 조건：`Card / My·Selected / Default / Disabled`
+- A. 콘텐츠와 리워드 안내:Card/News
+- B. 순위가 있는 콘텐츠:Card/Now·Ranking
+- C. 단계별 참여 안내:Card/Todo/Step
+- D. 수치 요약:Card/Summary·SG02
+- E. 만료 예정 안내:Card/Summary·OPS03_01
+- F. 순위와 추가 행동:Card/Invite/Ranking
+- G. 초대 코드와 내역:Card/Invite/Code·Default
+- H. 정보 입력과 완료 상태:Card/Tax
+- I. 결과와 참여 방법:Card/Thunderbolt·Default/Step
+- J. 금과 스탬프 현황:Card/Shopping·Gold/Stamp
+- K. 두 상품 비교:Card/Stamp·Grid
+- L. 여러 상품 비교:Card/Stamp·Compare
+- M. 혜택 조건과 받기:Card/Shopping/Naver
+- N. 차트로 수치 비교:Card/Chart
+- O. 표로 수치 비교:Card/Table
+- P. 선택과 이용 조건:Card/My·Selected/Default/Disabled
 ### 규격과 속성
-- 카드 폭 / 326 / 328이 표준·312(Invite·Tax)·320(News·AD·Naver)·360(SA)
-- 라운드 / `Corner radius/400`(16) 가 기본·`r300`(12)·`r250`(10)·`r200`(8)
-- 테두리 / `Color/Gray_850` 1px이 기본·`Gray_900`·`Gray_800`·선택 시 `Primary_Orange`
-- 배경 / `Color/Gray_White`·비활성 `Color/Gray_950`
-- 패딩 / `Spacing/500`(20) 또는 `Spacing/600`(24)이 가장 흔함·좌우 `Spacing/400`(16)도 사용
-- 간격 / `Spacing/500`(20)·`Spacing/400`(16)·`Spacing/300`(12)
-- 레이아웃 / 대부분 세로 오토레이아웃, 요약형은 가로
-- `b400_14_regular` / 본문 (가장 많음)
-- `t1000_15_bold`·`t800_17_bold` / 카드 제목
+- 카드 폭/326/328이 표준·312(Invite·Tax)·320(News·AD·Naver)·360(SA)
+- 라운드/Corner radius/400(16) 가 기본·r300(12)·r250(10)·r200(8)
+- 테두리/Color/Gray_850 1px이 기본·Gray_900·Gray_800·선택 시 Primary_Orange
+- 배경/Color/Gray_White·비활성 Color/Gray_950
+- 패딩/Spacing/500(20) 또는 Spacing/600(24)이 가장 흔함·좌우 Spacing/400(16)도 사용
+- 간격/Spacing/500(20)·Spacing/400(16)·Spacing/300(12)
+- 레이아웃/대부분 세로 오토레이아웃, 요약형은 가로
+- b400_14_regular/본문 (가장 많음)
+- t1000_15_bold·t800_17_bold/카드 제목
 ## Checkbox
 Figma G:11452-3525, U:11452-3240
 ### 사용 기준
@@ -628,27 +628,27 @@ Checked는 사용 맥락에 따라 선택 또는 완료를 뜻해요.
 ### 적용 시 주의
 Circle과 Line을 제공해요. Line은 미선택에도 흐린 체크가 남아요. 라벨·동의 문구는 주변 구성과 함께 사용.
 ### 예제 유형
-- A 항목 선택：`List Row / Todo / Selection` × 2
-- B 약관 동의：`Bottom Sheet / Body / List / List Item` × 2
-- C 카드형 선택：`Card / My` × 2 (`Selected` ↔ `Default`)
-- D 간결한 선택 목록：`Bottom Sheet / Body / Selector / Select Item` × 2
-- E 할 일 상태：`List Row / Todo / Task` × 3
-- F 완료 표시：`Badge`·`Check=True` / `Bubble`·`Checkbox=true`
+- A 항목 선택:List Row/Todo/Selection × 2
+- B 약관 동의:Bottom Sheet/Body/List/List Item × 2
+- C 카드형 선택:Card/My × 2 (Selected ↔ Default)
+- D 간결한 선택 목록:Bottom Sheet/Body/Selector/Select Item × 2
+- E 할 일 상태:List Row/Todo/Task × 3
+- F 완료 표시:Badge·Check=True/Bubble·Checkbox=true
 ### 규격과 속성
-- 크기 / XS 16·S 20·M 24·L 30 (정사각)
-- 테두리 두께 / 1 (전 사이즈 고정, `Circle`+미선택만)
-- 선택 / `Color/Primary_Orange`
-- 미선택 / `Color/Gray_700`
-- 비활성 / `Color/Gray_850` (`Line`+`Checked=True`만 opacity 30%, 의도된 예외)
-- 체크마크 (Circle) / `Color/Gray_White`
-- 레이아웃 / 오토레이아웃 없음, 고정 크기
-- 1. Checkbox—Master Component—`Variant`: VARIANT / `Circle` / `Line`·`Circle`
-- 1. Checkbox—Master Component—`Size`: VARIANT / `XS` / `XS`·`S`·`M`·`L`
+- 크기/XS 16·S 20·M 24·L 30 (정사각)
+- 테두리 두께/1 (전 사이즈 고정, Circle+미선택만)
+- 선택/Color/Primary_Orange
+- 미선택/Color/Gray_700
+- 비활성/Color/Gray_850 (Line+Checked=True만 opacity 30%, 의도된 예외)
+- 체크마크 (Circle)/Color/Gray_White
+- 레이아웃/오토레이아웃 없음, 고정 크기
+- 1. Checkbox—Master Component—Variant: VARIANT/Circle/Line·Circle
+- 1. Checkbox—Master Component—Size: VARIANT/XS/XS·S·M·L
 ## Chip
 Figma G:11499-2170, U:11499-1889
 ### 사용 기준
 1. 용도에 맞는 Chip 컴포넌트를 사용해요
-콘텐츠 탐색이나 검색·입력 실행에는 Chip / Action을 사용. 목록의 카테고리·조건·요일을 간결하게 선택할 때는 Chip / Filter를 사용.
+콘텐츠 탐색이나 검색·입력 실행에는 Chip/Action을 사용. 목록의 카테고리·조건·요일을 간결하게 선택할 때는 Chip/Filter를 사용.
 기존 화면에서는 해당 영역에 적용된 컴포넌트를 따라요.
 2. 선택형과 실행형을 구분해요
 분류나 조건을 선택하는 칩은 Selected로 현재 선택 상태를 표시.
@@ -663,22 +663,22 @@ Figma G:11499-2170, U:11499-1889
 현재 탭 안의 콘텐츠를 바꾸는 경우에는 이동 아이콘을 표시하지 않아요.
 별도 페이지로 이동하는 칩에는 Icon=True를 적용해 이동 방식을 구분.
 ### 예제 유형
-- A 콘텐츠 분류 선택：`Chip / Action` `Kind=Select`·`Wrap=False`
-- B 추천 검색어 실행：`Chip / Action` `Kind=Action`·`Wrap=True`
-- C 배경 위의 추천 검색어：`Chip / Action` `Kind=Action2`·`Wrap=True`
-- D 카테고리·조건 선택：`Chip / Filter` `Type=Category` 2행
-- E 요일 선택：`Chip / Filter` `Type=Day`
-- F 빠른 값 입력：`Chip / Action` `Kind=Action3`·`Wrap=False`
+- A 콘텐츠 분류 선택:Chip/Action Kind=Select·Wrap=False
+- B 추천 검색어 실행:Chip/Action Kind=Action·Wrap=True
+- C 배경 위의 추천 검색어:Chip/Action Kind=Action2·Wrap=True
+- D 카테고리·조건 선택:Chip/Filter Type=Category 2행
+- E 요일 선택:Chip/Filter Type=Day
+- F 빠른 값 입력:Chip/Action Kind=Action3·Wrap=False
 ### 규격과 속성
-- 칩 높이 / 40 (`minHeight`) / 32 (`minHeight` + FIXED)
-- 좌우 패딩 / `Spacing/300` (12) / `Spacing/300` (12)
-- 상하 패딩 / `Spacing/50` (2) / `Spacing/50` (2)
-- 아이콘 간격 / `Spacing/50` (2) / —
-- 칩 사이 간격 / `Spacing/200` (8) / `Spacing/100` (4)
-- 라운드 / `Corner radius/circle` (100) / `Corner radius/circle` (100)
-- 레이블 (선택) / `t1060_13_bold` 13px / `t1050_14_bold` 14px
-- 레이블 (미선택) / `b500_13_regular` 13px / `b400_14_regular` 14px
-- 선택 표현 / 배경 채우기 / 테두리 + 글자색
+- 칩 높이/40 (minHeight)/32 (minHeight + FIXED)
+- 좌우 패딩/Spacing/300 (12)/Spacing/300 (12)
+- 상하 패딩/Spacing/50 (2)/Spacing/50 (2)
+- 아이콘 간격/Spacing/50 (2)/—
+- 칩 사이 간격/Spacing/200 (8)/Spacing/100 (4)
+- 라운드/Corner radius/circle (100)/Corner radius/circle (100)
+- 레이블 (선택)/t1060_13_bold 13px/t1050_14_bold 14px
+- 레이블 (미선택)/b500_13_regular 13px/b400_14_regular 14px
+- 선택 표현/배경 채우기/테두리 + 글자색
 ## Dialog
 Figma G:11514-3066, U:11514-2428
 ### 사용 기준
@@ -700,24 +700,24 @@ Figma G:11514-3066, U:11514-2428
 - A 간단한 안내
 - B 행동 확인
 - C 설정·업데이트 안내
-- D 상세 안내：유의 사항 4줄·`Body Text=false`
+- D 상세 안내:유의 사항 4줄·Body Text=false
 - E 정보 입력
-- F 항목 선택：`Checkbox` 3줄 (Npay 아이디)
+- F 항목 선택:Checkbox 3줄 (Npay 아이디)
 - G 공유 방법 선택
 - H 결과 안내
-- I 보상 수령：`Images` `Type=Gold` (100 × 100)
-- J 보상과 추가 콘텐츠：`Images` + Slot에 `P_AD` (248 × 177)
+- I 보상 수령:Images Type=Gold (100 × 100)
+- J 보상과 추가 콘텐츠:Images + Slot에 P_AD (248 × 177)
 - K 이미지 구성
 ### 규격과 속성
-- 폭 / 288 고정 (Button Area 단독 전시는 328)
-- 모서리 / `Corner radius/400` (16)
-- 배경 / `Color/Gray_White`
-- 좌우 여백 / `Spacing/500` (20)
-- 상단 여백 / `Spacing/1100` (44)—이미지가 걸쳐 나오는 구조
-- 타이틀 / `t600_21_bold` / `Color/Gray_100` / 최대 2줄 30자
-- 본문 / `b300_15_regular` / `Color/Gray_200` / 간결하게
-- 주 액션 / `Color/Primary_Orange` 배경 + `Color/Gray_White` 라벨
-- 보조 액션 / `Color/Gray_900` 배경 + `Color/Gray_200` 라벨
+- 폭/288 고정 (Button Area 단독 전시는 328)
+- 모서리/Corner radius/400 (16)
+- 배경/Color/Gray_White
+- 좌우 여백/Spacing/500 (20)
+- 상단 여백/Spacing/1100 (44)—이미지가 걸쳐 나오는 구조
+- 타이틀/t600_21_bold/Color/Gray_100/최대 2줄 30자
+- 본문/b300_15_regular/Color/Gray_200/간결하게
+- 주 액션/Color/Primary_Orange 배경 + Color/Gray_White 라벨
+- 보조 액션/Color/Gray_900 배경 + Color/Gray_200 라벨
 ## Dim
 Figma G:11530-302, U:11530-303
 ### 사용 기준
@@ -726,14 +726,14 @@ Dim은 뒤 화면 전체를 덮도록 배치. 헤더나 하단 영역이 일부 
 2. 팝업 아래에 한 번만 배치해요
 화면→Dim→Dialog 또는 Bottom Sheet 순서로 배치. Dim이 중복되어 배경이 지나치게 어두워지지 않도록 해요.
 ### 예제 유형
-- A Dialog：`Dialog` 288 × 182
-- B Bottom Sheet：`Bottom Sheet` 340 × 326
+- A Dialog:Dialog 288 × 182
+- B Bottom Sheet:Bottom Sheet 340 × 326
 ### 규격과 속성
-- 색 / `#000000`
-- 투명도 / 75% (`Color/Opacity_Black_100`)
-- 라운드 / 0
-- 효과 / 없음 (블러 없음)
-- 적용 범위 / 화면 전체 (구현 시 확장)
+- 색/#000000
+- 투명도/75% (Color/Opacity_Black_100)
+- 라운드/0
+- 효과/없음 (블러 없음)
+- 적용 범위/화면 전체 (구현 시 확장)
 ## Grid List
 Figma G:11857-5530, U:11857-5531
 ### 사용 기준
@@ -752,24 +752,24 @@ Figma G:11857-5530, U:11857-5531
 ### 적용 시 주의
 가이드1 아이콘형과 예제A는 Variant=Top(8945:10808), 예제B는My예요. Last=True는 각 행 마지막 열의 오른쪽 구분선만 숨기며 선택·완료 상태가 아니에요.
 ### 예제 유형
-- A. 주요 메뉴：`Grid List·Variant=Top`
-- B. 보유 내역 메뉴：`Grid List·Variant=My`
-- C. 여러 혜택 메뉴：`Grid List·Variant=혜택모음`
-- D. 설명이 있는 카드：`Grid List·Variant=더많이모으기`
-- E. 리워드 받기 카드：`Grid List·Variant=참여하고모으기`
-- F. 할 일과 기록 횟수：`Grid List / Todo`
-- G. 금융기관 선택：`Grid List / Bank`
+- A. 주요 메뉴:Grid List·Variant=Top
+- B. 보유 내역 메뉴:Grid List·Variant=My
+- C. 여러 혜택 메뉴:Grid List·Variant=혜택모음
+- D. 설명이 있는 카드:Grid List·Variant=더많이모으기
+- E. 리워드 받기 카드:Grid List·Variant=참여하고모으기
+- F. 할 일과 기록 횟수:Grid List/Todo
+- G. 금융기관 선택:Grid List/Bank
 ### 규격과 속성
-- 묶음 폭 / 328 (본문 영역)·360 (화면 전체 폭)
-- 카드 라운드 / `Corner radius/400` (16)
-- 카드 테두리 / `Color/Gray_850` 1px
-- 카드 배경 / `Color/Gray_White`
-- 아이콘 간격 / `Spacing/200` (8)
-- 아이콘–라벨 간격 / `Spacing/150` (6)
-- 좌우 여백 / `Spacing/600` (24)—360 폭 기준
-- 배지 / 20 × 20 원형 (`Primary_Orange` / `Secondary_Red`)
-- `t1360_13_medium` / 메뉴 라벨
-- `t1000_15_bold` / 카드 제목
+- 묶음 폭/328 (본문 영역)·360 (화면 전체 폭)
+- 카드 라운드/Corner radius/400 (16)
+- 카드 테두리/Color/Gray_850 1px
+- 카드 배경/Color/Gray_White
+- 아이콘 간격/Spacing/200 (8)
+- 아이콘–라벨 간격/Spacing/150 (6)
+- 좌우 여백/Spacing/600 (24)—360 폭 기준
+- 배지/20 × 20 원형 (Primary_Orange/Secondary_Red)
+- t1360_13_medium/메뉴 라벨
+- t1000_15_bold/카드 제목
 ## Grid Scroll
 Figma G:11540-1870, U:11540-1871
 ### 사용 기준
@@ -780,12 +780,12 @@ Available 참여 가능, Completed 완료, Upcoming 시작 전, Ended 종료. �
 3. 후기의 길이와 사용 목적에 맞는 크기를 선택해요
 짧은 일반 후기 요약은 S. 금한돈 당첨 후기 티커는 50~100자 모두 M으로 통일하며 S/M을 섞지 않아요. 고정 높이를 유지해요.
 ### 적용 시 주의
-후기 세트12450:4229의 현재 이름은 Grid Scroll(기존 Grid Scroll / Scroll Item / Review). Size=S142×110·본문폭118·최대4줄/64, M194×142고정·본문폭170·최대7줄/112. 공통13 Regular/행간16·패딩12·Gap4·라운드8, textTruncation=ENDING·textAutoResize=HEIGHT. 닉네임·날짜는 별도. 금한돈 당첨 후기 최소50자·최대100자는 입력 기준이며 표시 줄 수와 구분. 테스트100자 문구는 실제 당첨자 인용이 아니에요.
+후기 세트12450:4229의 현재 이름은 Grid Scroll(기존 Grid Scroll/Scroll Item/Review). Size=S142×110·본문폭118·최대4줄/64, M194×142고정·본문폭170·최대7줄/112. 공통13 Regular/행간16·패딩12·Gap4·라운드8, textTruncation=ENDING·textAutoResize=HEIGHT. 닉네임·날짜는 별도. 금한돈 당첨 후기 최소50자·최대100자는 입력 기준이며 표시 줄 수와 구분. 테스트100자 문구는 실제 당첨자 인용이 아니에요.
 ### 예제 유형
-- A 쇼핑 메뉴 탐색：Grid Scroll / Icon·Variant=Shopping
-- B 시간대별 참여：Grid Scroll / Live
-- C 기존 Winner 구성 참고：현재 미사용
-- D 후기 크기 비교·S/M：12479:538, 가이드3：12479:513
+- A 쇼핑 메뉴 탐색:Grid Scroll/Icon·Variant=Shopping
+- B 시간대별 참여:Grid Scroll/Live
+- C 기존 Winner 구성 참고:현재 미사용
+- D 후기 크기 비교·S/M:12479:538, 가이드3:12479:513
 ### 규격과 속성
 - 스크롤 묶음 폭598~664·높이110~116. 후기 Size는 위 표기 적용.
 - 아이콘56×56·아이콘/라벨Gap6
@@ -814,15 +814,15 @@ Figma G:11546-689, U:11546-690
 - F. 할 일
 - G. 타이틀 표시·레거시
 ### 규격과 속성
-- 헤더 높이 / 55 (`Todo`만 57)
-- 헤더 폭 / 360 (화면 전체)
-- 상하 패딩 / 9.5 (토큰 밖)
-- 좌 패딩 / `Back` 8·`Close`·`Todo` 16
-- 우 패딩 / `Back` 16~20·`Close` 12·`Todo` 16
-- 배경 / `Color/Gray_White` (`Theme=Dark`는 없음)
-- 제목 / `t1400_20_regular` (20 / 24 / −0.8)
-- 아이콘 / 36 × 36 (`Plus` 32), 획 1.8
-- 아이콘 색 / `Light` `Color/Gray_100`·`Dark` `Color/Gray_White`
+- 헤더 높이/55 (Todo만 57)
+- 헤더 폭/360 (화면 전체)
+- 상하 패딩/9.5 (토큰 밖)
+- 좌 패딩/Back 8·Close·Todo 16
+- 우 패딩/Back 16~20·Close 12·Todo 16
+- 배경/Color/Gray_White (Theme=Dark는 없음)
+- 제목/t1400_20_regular (20/24/−0.8)
+- 아이콘/36 × 36 (Plus 32), 획 1.8
+- 아이콘 색/Light Color/Gray_100·Dark Color/Gray_White
 ## Icon Button
 Figma G:11556-4584, U:11556-4585
 ### 사용 기준
@@ -848,15 +848,15 @@ Info는 S(16)·M(20)·L(24), Refresh는 S(20)·M(24)를 제공해요.
 - D. 화면 위 플로팅
 - E. 하단 광고 위 플로팅
 ### 규격과 속성
-- 크기 / Info 16·20·24·Refresh 20·24·Floating 40
-- 라운드 / `Corner radius/circle` (Info만 0)
-- 배경 / `Color/Gray_White` (3종 공통)
-- 테두리 / Refresh `Color/Gray_800` 1px·Floating `Color/Gray_700` 1px
-- 그림자 / `#000000` 14%·blur 5·offset(0, 2)—Refresh `Shadow=True`만
-- 텍스트 / `c200_11_regular` + `Color/Gray_400`
-- 좌우 패딩 / `Spacing/200` (8)—Refresh `Text=True`만
-- 1. Icon Button / Refresh—`Size`: VARIANT / `S` / `S`·`M`
-- 1. Icon Button / Refresh—`Text`: VARIANT / `False` / `False`·`True`
+- 크기/Info 16·20·24·Refresh 20·24·Floating 40
+- 라운드/Corner radius/circle (Info만 0)
+- 배경/Color/Gray_White (3종 공통)
+- 테두리/Refresh Color/Gray_800 1px·Floating Color/Gray_700 1px
+- 그림자/#000000 14%·blur 5·offset(0, 2)—Refresh Shadow=True만
+- 텍스트/c200_11_regular + Color/Gray_400
+- 좌우 패딩/Spacing/200 (8)—Refresh Text=True만
+- 1. Icon Button/Refresh—Size: VARIANT/S/S·M
+- 1. Icon Button/Refresh—Text: VARIANT/False/False·True
 ## Indicator
 Figma G:11569-4259, U:11569-4260
 ### 사용 기준
@@ -879,15 +879,15 @@ Figma G:11569-4259, U:11569-4260
 - D. 참여 횟수 안내
 - E. 문구와 함께 수량 안내
 ### 규격과 속성
-- 점 크기·간격 / 6 × 6·`Spacing/150` (6)
-- 현재 위치 강조 / `Color/Gray_Black` (밝은 배경)·`Color/Gray_White` (어두운 배경)
-- 비활성 / `Color/Gray_500`·`Color/Gray_750`
-- 배경 (어두움) / `Color/Opacity_Black_300` (25%)
-- 배경 (밝음) / `Color/Gray_950`
-- 패딩 / `Spacing/200` (8)—`Padding=True`만
-- 타이포 (M) / `b300_15_regular`·`t1000_15_bold`
-- 1. Indicator—Master Component—`Type`: VARIANT / `Dot` / `Dot`·`Number`·`Number_Background`
-- .primitive / Indicator / Dot—`White`: VARIANT / `False` / `False`·`True`
+- 점 크기·간격/6 × 6·Spacing/150 (6)
+- 현재 위치 강조/Color/Gray_Black (밝은 배경)·Color/Gray_White (어두운 배경)
+- 비활성/Color/Gray_500·Color/Gray_750
+- 배경 (어두움)/Color/Opacity_Black_300 (25%)
+- 배경 (밝음)/Color/Gray_950
+- 패딩/Spacing/200 (8)—Padding=True만
+- 타이포 (M)/b300_15_regular·t1000_15_bold
+- 1. Indicator—Master Component—Type: VARIANT/Dot/Dot·Number·Number_Background
+- .primitive/Indicator/Dot—White: VARIANT/False/False·True
 ## Keypad
 Figma G:11577-274, U:11577-275
 ### 사용 기준
@@ -907,15 +907,15 @@ Figma G:11577-274, U:11577-275
 - A. 입력 전
 - B. 수량 입력
 ### 규격과 속성
-- 키패드 폭 / 360 (화면 전체)
-- 버튼 크기 / 109 × 63 (마스터 안)·120 × 63 (컴포넌트셋)
-- 격자 / 4행 × 3열, 간격 0
-- 좌우 여백 / `Spacing/400` (16)
-- 영역 간격 / `Spacing/400` (16)
-- 누름 배경 / `Color/Gray_900` + `Corner radius/400` (16)
-- 숫자 / `t500_23_bold` + `Color/Gray_100`
-- 기능 라벨 / `b200_16_regular` + `Color/Gray_100`
-- 배경 / `Color/Gray_White`
+- 키패드 폭/360 (화면 전체)
+- 버튼 크기/109 × 63 (마스터 안)·120 × 63 (컴포넌트셋)
+- 격자/4행 × 3열, 간격 0
+- 좌우 여백/Spacing/400 (16)
+- 영역 간격/Spacing/400 (16)
+- 누름 배경/Color/Gray_900 + Corner radius/400 (16)
+- 숫자/t500_23_bold + Color/Gray_100
+- 기능 라벨/b200_16_regular + Color/Gray_100
+- 배경/Color/Gray_White
 ## Label
 Figma G:11582-523, U:11582-524
 ### 사용 기준
@@ -936,15 +936,15 @@ Metric은 S의 축약 표기와 M의 전체 항목명을 구분하고, 같은 �
 - B. 상세의 식단 정보
 - C. 일일 영양 요약
 ### 규격과 속성
-- 태그 배경 / `Color/Gray_950` (#F6F6F7)
-- 태그 라운드 / `Corner radius/150` (6)
-- 태그 패딩 / 상하 `Spacing/100`(4)·좌우 `Spacing/150`(6)
-- 태그 간격 / `Spacing/100` (4)
-- Metric 점 / 5 × 5 원형, 항목별 색 구분
-- Metric 간격 / 가로 `Spacing/250`(10)·세로 `Spacing/150`(6)
-- 본문 색 / `Color/Gray_100`
-- 보조 색 / `Color/Gray_400`
-- `c100_12_regular` / 태그 `S`·Metric 라벨(Stacked)
+- 태그 배경/Color/Gray_950 (#F6F6F7)
+- 태그 라운드/Corner radius/150 (6)
+- 태그 패딩/상하 Spacing/100(4)·좌우 Spacing/150(6)
+- 태그 간격/Spacing/100 (4)
+- Metric 점/5 × 5 원형, 항목별 색 구분
+- Metric 간격/가로 Spacing/250(10)·세로 Spacing/150(6)
+- 본문 색/Color/Gray_100
+- 보조 색/Color/Gray_400
+- c100_12_regular/태그 S·Metric 라벨(Stacked)
 ## List Footer
 Figma G:11589-5306, U:11589-5307
 ### 사용 기준
@@ -963,15 +963,15 @@ List Footer는 추가로 확인할 목록의 마지막 항목 아래에 배치.
 - C. 상품 목록 더보기
 - D. 이전 내역 보기
 ### 규격과 속성
-- 크기 / 기준 360×64·관련 목록 폭에 맞춤·높이 HUG
-- 상하 패딩 / 22.5
-- 배경 / `Color/Gray_White`
-- 경계 / `Color/Gray_900` 상단 1px만
-- 라벨 / `t1300_15_medium` + `Color/Gray_200`
-- 화살표 / `Icon / Arrow`·S(16)·추가 로딩 Down / 페이지 이동 Right
-- 정렬 / 가로·세로 중앙
-- 1. List Footer—Master Component—`Text#8457:30`: TEXT / `더보기`
-- 1. List Footer—Master Component—`Arrow#9796:1`: BOOLEAN / `true`
+- 크기/기준 360×64·관련 목록 폭에 맞춤·높이 HUG
+- 상하 패딩/22.5
+- 배경/Color/Gray_White
+- 경계/Color/Gray_900 상단 1px만
+- 라벨/t1300_15_medium + Color/Gray_200
+- 화살표/Icon/Arrow·S(16)·추가 로딩 Down/페이지 이동 Right
+- 정렬/가로·세로 중앙
+- 1. List Footer—Master Component—Text#8457:30: TEXT/더보기
+- 1. List Footer—Master Component—Arrow#9796:1: BOOLEAN/true
 ## List Header
 Figma G:11594-6661, U:11594-6662
 ### 사용 기준
@@ -1001,15 +1001,15 @@ Title Acc=True→Type=Badge→Badge Type=New. N은 새로운 내용이며 수량
 - I. 검색 결과 제목·Padding=0
 - J. 새로운 내용 안내·N
 ### 규격과 속성
-- 폭 / 기준 360·부모 영역과 콘텐츠 폭에 맞춤
-- 높이 / 기본 샘플 24 / 47·여러 줄 제목은 내용에 맞춰 증가
-- 좌우 패딩 / `0`·`Spacing/200`(8)·`Spacing/600`(24) 중 선택
-- 상하 패딩 / 0
-- 제목–보조설명 간격 / `Spacing/100` (4)
-- 제목–Acc 간격 / `Spacing/100` (4)
-- 배경 / 없음 (`Sub Text` primitive만 `Gray_White`)
-- 제목 / `S` `t800_17_bold`·`M` `t700_19_bold` + `Color/Gray_100`
-- 보조설명 / `S` `b500_13_regular`·`M` `b300_15_regular` + `Color/Gray_400`
+- 폭/기준 360·부모 영역과 콘텐츠 폭에 맞춤
+- 높이/기본 샘플 24/47·여러 줄 제목은 내용에 맞춰 증가
+- 좌우 패딩/0·Spacing/200(8)·Spacing/600(24) 중 선택
+- 상하 패딩/0
+- 제목–보조설명 간격/Spacing/100 (4)
+- 제목–Acc 간격/Spacing/100 (4)
+- 배경/없음 (Sub Text primitive만 Gray_White)
+- 제목/S t800_17_bold·M t700_19_bold + Color/Gray_100
+- 보조설명/S b500_13_regular·M b300_15_regular + Color/Gray_400
 ## List Row
 Figma G:11867-6849, U:11867-6850
 ### 사용 기준
@@ -1029,34 +1029,34 @@ Figma G:11867-6849, U:11867-6850
 순위·횟수·금액은 무엇을 뜻하는지 알 수 있도록 이름과 단위를 함께 표시.
 같은 목록의 수치는 같은 위치에 정렬하고, 내역의 항목명과 날짜 등 수치를 이해하는 데 필요한 정보를 유지.
 ### 적용 시 주의
-Task는 Completed=True/False, Todo / Task는 State=Default/Completed/Disabled, Todo / Selection은 State=Default/Selected/Navigation이에요. History N=OPS03_1, O=RC01. 예제 간격16을 실제 목록 공통값으로 확대하지 않아요.
+Task는 Completed=True/False, Todo/Task는 State=Default/Completed/Disabled, Todo/Selection은 State=Default/Selected/Navigation이에요. History N=OPS03_1, O=RC01. 예제 간격16을 실제 목록 공통값으로 확대하지 않아요.
 ### 예제 유형
-- A. 현재 할 일 안내：`List Row / Now`
-- B. 리워드와 바로가기：`List Row / Every Day·Type=Default / Link`
-- C. 미션 참여：`List Row / Mission·2 Line=False / True`
-- D. 퀴즈 참여와 결과：`List Row / Quiz·Open / Pending / Result / Correct / Incorrect / Upcoming`
-- E. 참여 완료 표시：`List Row / Task·Check-In / Personality Test / Golden Time`
-- F. 할 일의 실행 상태：`List Row / Todo / Task·Default / Completed / Disabled`
-- G. 할 일 선택과 이동：`List Row / Todo / Selection·Default / Selected / Navigation`
-- H. 등록한 할 일 관리：`List Row / Todo / Management`
-- I. 순위와 리워드：`List Row / Ranking·Rank=1 / 2 / 3 / 4·Me`
-- J. 실적 순위：`List Row / Report / Ranking`
-- K. 발표와 당첨 상태：`List Row / Status·Upcoming / Winner / Not Winner / Not Entered`
-- L. 쇼핑 적립 안내：`List Row / Shopping / Gold`
-- M. 이름과 값：`List Row / Value`
-- N. 상세 내역：`List Row / History·Type=OPS03_1`
-- O. 참여 내역：`List Row / History·Type=RC01`
-- P. 프로모션 안내：`List Row / Coupon / Promotion`
+- A. 현재 할 일 안내:List Row/Now
+- B. 리워드와 바로가기:List Row/Every Day·Type=Default/Link
+- C. 미션 참여:List Row/Mission·2 Line=False/True
+- D. 퀴즈 참여와 결과:List Row/Quiz·Open/Pending/Result/Correct/Incorrect/Upcoming
+- E. 참여 완료 표시:List Row/Task·Check-In/Personality Test/Golden Time
+- F. 할 일의 실행 상태:List Row/Todo/Task·Default/Completed/Disabled
+- G. 할 일 선택과 이동:List Row/Todo/Selection·Default/Selected/Navigation
+- H. 등록한 할 일 관리:List Row/Todo/Management
+- I. 순위와 리워드:List Row/Ranking·Rank=1/2/3/4·Me
+- J. 실적 순위:List Row/Report/Ranking
+- K. 발표와 당첨 상태:List Row/Status·Upcoming/Winner/Not Winner/Not Entered
+- L. 쇼핑 적립 안내:List Row/Shopping/Gold
+- M. 이름과 값:List Row/Value
+- N. 상세 내역:List Row/History·Type=OPS03_1
+- O. 참여 내역:List Row/History·Type=RC01
+- P. 프로모션 안내:List Row/Coupon/Promotion
 ### 규격과 속성
-- 행 폭 / 328이 표준·312·326·360
-- 행 높이 / 43~68 (History는 19~136)
-- 좌우 패딩 / `Spacing/500`(20)·`Spacing/600`(24)·`Spacing/400`(16)
-- 간격 / `Spacing/250`(10)·`Spacing/400`(16)·`Spacing/500`(20)
-- 라운드 / `Corner radius/400`(16)·`Corner radius/300`(12)
-- 구분선 / 하단 1px—`Color/Gray_850` 또는 `Color/Gray_900`
-- 강조 테두리 / `Color/Primary_Orange` 1px
-- 기본 테두리 / `Color/Gray_850` 1px
-- 배경 / `Color/Gray_White` 또는 없음
+- 행 폭/328이 표준·312·326·360
+- 행 높이/43~68 (History는 19~136)
+- 좌우 패딩/Spacing/500(20)·Spacing/600(24)·Spacing/400(16)
+- 간격/Spacing/250(10)·Spacing/400(16)·Spacing/500(20)
+- 라운드/Corner radius/400(16)·Corner radius/300(12)
+- 구분선/하단 1px—Color/Gray_850 또는 Color/Gray_900
+- 강조 테두리/Color/Primary_Orange 1px
+- 기본 테두리/Color/Gray_850 1px
+- 배경/Color/Gray_White 또는 없음
 ## Loader
 Figma G:11601-444, U:11601-445
 ### 사용 기준
@@ -1070,13 +1070,13 @@ Figma G:11601-444, U:11601-445
 - B. 상단 메뉴 아래 로딩
 - C. 제목 아래 로딩
 ### 규격과 속성
-- 크기 / `S` 16 × 16·`M` 20 × 20
-- 색 / `Color/Primary_Orange` (점 2개)
-- 배경·테두리·라운드 / 없음
-- 효과 / 없음 (그림자·블러 없음)
-- 애니메이션 / 키프레임 3장 (점 크기 7→20→7)
-- 1. Loader—Master Component—`Size`: VARIANT / `S` / `S`·`M`
-- 2. Child Item—Loader / Lottie—`Property 1`: VARIANT / `1` / `1`·`2`·`3`
+- 크기/S 16 × 16·M 20 × 20
+- 색/Color/Primary_Orange (점 2개)
+- 배경·테두리·라운드/없음
+- 효과/없음 (그림자·블러 없음)
+- 애니메이션/키프레임 3장 (점 크기 7→20→7)
+- 1. Loader—Master Component—Size: VARIANT/S/S·M
+- 2. Child Item—Loader/Lottie—Property 1: VARIANT/1/1·2·3
 ## Lottie
 Figma U:11623-1613
 ### 공통 사용 기준
@@ -1114,15 +1114,15 @@ Figma G:11636-3839, U:11636-3838
 - E. 스탬프 상품 두 개
 - F. 스탬프 상품 여러 개
 ### 규격과 속성
-- 그리드 폭 / 312·328·360
-- 상품 카드 폭 / 96·104·148·158 (그리드에 맞춤)
-- 카드 간격 / `Spacing/200`(8)·`Spacing/300`(12)·`Spacing/400`(16)
-- 이미지–내용 간격 / `Spacing/250` (10)
-- 좌우 패딩 / `Spacing/400`(16)·`Spacing/600`(24)
-- 구분선 / `Color/Gray_850` 1px (Stamp 계열)
-- 배치 / Product Grid·Naver는 가로 WRAP, Stamp는 2개씩 한 행을 구성
-- Shopping 열 / 행 간격 / 12 / 24
-- Recommend 열 / 행 간격 / 16 / 20
+- 그리드 폭/312·328·360
+- 상품 카드 폭/96·104·148·158 (그리드에 맞춤)
+- 카드 간격/Spacing/200(8)·Spacing/300(12)·Spacing/400(16)
+- 이미지–내용 간격/Spacing/250 (10)
+- 좌우 패딩/Spacing/400(16)·Spacing/600(24)
+- 구분선/Color/Gray_850 1px (Stamp 계열)
+- 배치/Product Grid·Naver는 가로 WRAP, Stamp는 2개씩 한 행을 구성
+- Shopping 열/행 간격/12/24
+- Recommend 열/행 간격/16/20
 ## Product List
 Figma G:11641-1302, U:11641-1301
 ### 사용 기준
@@ -1145,15 +1145,15 @@ Figma G:11641-1302, U:11641-1301
 - F. 상품 안내용 쿠폰
 - G. 사용할 수 없는 쿠폰
 ### 규격과 속성
-- 폭 / 360 (전체 폭)·332(`Media`)·328(`Coupon`)
-- 높이 / 60 ~ 128
-- 이미지 / 80 × 80 (`Coupon`)
-- 배치 / 가로—이미지 좌·텍스트 우
-- 패딩 / `Spacing/600`(24)·`Spacing/500`(20)·`Spacing/400`(16)·`Spacing/300`(12)
-- 내부 간격 / `Spacing/500`(20)·`Spacing/400`(16), Product의 기존 값 14
-- 예제 항목 간격 / Action 16·Media 12·Product/Content 0·Coupon 12
-- 카드 테두리 / `Color/Gray_850` 1px (`Coupon`)
-- 구분선 / `Color/Gray_900` 하단 1px (`Product`)
+- 폭/360 (전체 폭)·332(Media)·328(Coupon)
+- 높이/60 ~ 128
+- 이미지/80 × 80 (Coupon)
+- 배치/가로—이미지 좌·텍스트 우
+- 패딩/Spacing/600(24)·Spacing/500(20)·Spacing/400(16)·Spacing/300(12)
+- 내부 간격/Spacing/500(20)·Spacing/400(16), Product의 기존 값 14
+- 예제 항목 간격/Action 16·Media 12·Product/Content 0·Coupon 12
+- 카드 테두리/Color/Gray_850 1px (Coupon)
+- 구분선/Color/Gray_900 하단 1px (Product)
 ## Product Scroll
 Figma G:11653-1096, U:11653-1095
 ### 사용 기준
@@ -1165,15 +1165,15 @@ Figma G:11653-1096, U:11653-1095
 - A. 심리테스트 목록
 - B. 출석 화면의 제휴 상품
 ### 규격과 속성
-- 마스터 콘텐츠 폭 / 648·728 (전체 항목을 펼친 샘플 폭)
-- 스크롤 표시 영역 / 부모 영역에 맞는 폭·가이드라인 2는 328, Usage는 360
-- 아이템 폭 / 84 (`Personality Test`)·120 (`Check-in`)
-- 아이템 간격 / `Spacing/200`(8)·`Spacing/300`(12)
-- 이미지–텍스트 간격 / `Spacing/250`(10)·`Spacing/300`(12)
-- 이미지 배경 / `Color/Gray_950` (플레이스홀더)
-- 이미지 라운드 / `Corner radius/150`(6)·`Corner radius/250`(10)
-- 텍스트 / `b500_13_regular`·`t1300_15_medium`·`t900_16_bold`
-- 1. Product Scroll—Master Component—`Variant`: VARIANT / `Personality Test` / `Personality Test`·`Check-in`
+- 마스터 콘텐츠 폭/648·728 (전체 항목을 펼친 샘플 폭)
+- 스크롤 표시 영역/부모 영역에 맞는 폭·가이드라인 2는 328, Usage는 360
+- 아이템 폭/84 (Personality Test)·120 (Check-in)
+- 아이템 간격/Spacing/200(8)·Spacing/300(12)
+- 이미지–텍스트 간격/Spacing/250(10)·Spacing/300(12)
+- 이미지 배경/Color/Gray_950 (플레이스홀더)
+- 이미지 라운드/Corner radius/150(6)·Corner radius/250(10)
+- 텍스트/b500_13_regular·t1300_15_medium·t900_16_bold
+- 1. Product Scroll—Master Component—Variant: VARIANT/Personality Test/Personality Test·Check-in
 ## Progress Stepper
 Figma G:11808-6699, U:11808-6700
 ### 사용 기준
@@ -1192,28 +1192,28 @@ Figma G:11808-6699, U:11808-6700
 ### 적용 시 주의
 조건 미달 Disabled→조건 달성 Available→수령 완료 Completed. 체크인 수령 전 ‘5금 받기’, 수령 후 ‘5금 적립’과 체크 표시를 함께 바꿔요.
 ### 예제 유형
-- A. 누적 금액 보상：`Collect`
-- B. 반복 참여 횟수：`Pig`
-- C. 연속 참여 보상：`Quiz`
-- D. 누적 시청 보상：`News·Scroll=False`
-- E. 완료 개수별 보상：`Personality-Test`
-- F. 체크인 미션 보상：`Check-In`
-- G. 반복 참여 완료 표시：`Movie`
-- H. 순서별 미션 완료：`Mission`
-- I. 복권 지급 조건：`Lottery`
-- J. 검색 미션 5개：`Progress Stepper·Property 1=5·Item Size=L`
-- K. 검색 미션 10개：`Progress Stepper·Property 1=10·Item Size=S`
-- L. 경로형 도전：`Express·Color=Blue`
+- A. 누적 금액 보상:Collect
+- B. 반복 참여 횟수:Pig
+- C. 연속 참여 보상:Quiz
+- D. 누적 시청 보상:News·Scroll=False
+- E. 완료 개수별 보상:Personality-Test
+- F. 체크인 미션 보상:Check-In
+- G. 반복 참여 완료 표시:Movie
+- H. 순서별 미션 완료:Mission
+- I. 복권 지급 조건:Lottery
+- J. 검색 미션 5개:Progress Stepper·Property 1=5·Item Size=L
+- K. 검색 미션 10개:Progress Stepper·Property 1=10·Item Size=S
+- L. 경로형 도전:Express·Color=Blue
 ### 규격과 속성
-- 방식 / 사용처
-- SLOT `Line` / Collect·Pig·Check-In·Lottery
-- Frame `Line` / Personality-Test·Quiz
-- LINE 노드 / News
-- Vector / Express
-- 라인 없음 / Movie·Mission·Progress Stepper(Search)
-- Master / Line (트랙) / Gauge (채움)
-- Collect / `Color/Gray_850` / `Color/Secondary_Yellow`
-- Pig / `Color/Third_Pastel_Coral` / `Color/Primary_Orange`
+- 방식/사용처
+- SLOT Line/Collect·Pig·Check-In·Lottery
+- Frame Line/Personality-Test·Quiz
+- LINE 노드/News
+- Vector/Express
+- 라인 없음/Movie·Mission·Progress Stepper(Search)
+- Master/Line (트랙)/Gauge (채움)
+- Collect/Color/Gray_850/Color/Secondary_Yellow
+- Pig/Color/Third_Pastel_Coral/Color/Primary_Orange
 ### 웹 상단 시연 모션 (2026-11-18)
 - 웹 시연용이며 서비스 전체의 공통 재생 규칙으로 확대하지 않아요. 기존 5초 일정 속도 시연을 대체해요.
 - 초기 500ms 대기 후 1회까지 600ms, 5·10·15회까지 각각 700ms 이동해요. cubic ease-out(1−(1−t)^3)으로 감속하며 목표를 넘지 않아요.
@@ -1222,6 +1222,36 @@ Figma G:11808-6699, U:11808-6700
 - 도착한 원은 320ms 동안 최대 1.08배로 한 번 강조해요. 주황 배경·흰 글자 전환은 도착과 동시에 시작해 50ms ease-out으로 완료해요. 이전 220ms·120ms 전환은 대체해요.
 - 복귀는 900ms quart ease-out으로 빠르게 시작해 서서히 멈춰요. 말풍선·게이지가 함께 돌아오고 게이지 선단은 314→−12px로 이동해요. 둥근 끝과 음수 시작을 유지해 갑자기 나타나거나 사라지지 않아요.
 - 일시정지·재생, 화면 밖·숨겨진 탭 정지를 지원. 모션 줄이기에서는 0회 정지 상태로 표시하고 원 확대도 하지 않아요.
+## Radio
+Figma G:13027-208, U:13022-73
+### 사용 기준
+1. 하나만 고를 수 있을 때 사용해요
+목록에서 하나만 고를 수 있으면 Radio를 써요.
+여러 개를 함께 고를 수 있으면 Checkbox를 써요.
+2. 기본값을 미리 골라 둬요
+가장 많이 고르는 선택지를 기본으로 골라 둬요.
+아무것도 고르지 않은 채로 두면 고를 일이 한 번 더 늘어나요.
+3. 세로로 쌓아요
+선택지는 세로로 쌓는 것이 기본이에요.
+가로로 늘어놓으면 라벨이 길어질 때 어느 라디오의 것인지 헷갈려요.
+4. 라벨까지 선택 영역에 넣어요
+동그라미만이 아니라 라벨을 포함한 행 전체가 눌려야 해요.
+목록 행으로 쓸 때는 행 전체가 선택 영역이에요.
+5. 선택지가 많으면 다른 방법을 써요
+선택지가 2~6개일 때 Radio가 알맞아요.
+그보다 많으면 Bottom Sheet에서 고르게 해요.
+### 적용 시 주의
+단일 선택은 Radio, 복수 선택·동의는 Checkbox를 사용해요. 라디오와 라벨을 한 선택 영역으로 묶고 한 그룹에는 하나만 Checked=True로 둬요. 실제 폼은 같은 name의 네이티브 radio를 사용해요. 동의 등 사용자의 명시적 선택이 필요한 경우 기본 선택을 넣지 않아요.
+### 예제 유형
+- A 전송 목적 선택: 본인확인·기관제출·기타
+- B 기본값을 골라 둔 목록: 앱에서 받기 기본 선택
+- C 설명이 붙은 선택지: 첫 줄 위 정렬, 라벨·설명 Gap4
+- D 고른 뒤 입력이 따라오는 목록: 기타 선택 시 목록 뒤에 사유 입력, Gap24
+- E 고를 수 없는 선택지가 있는 목록: 비활성 항목과 사유 설명
+### 규격과 속성
+- Radio12703:43·16종. Size=XS16/S20/M24/L30, Checked=True/False, Disabled=False/True. 기본값 XS/True/False. Variant 값은 문자열.
+- 안쪽 흰 점6/8/10/12, 미선택 테두리1 INSIDE. 선택 Primary_Orange, 미선택 Gray_700, 비활성 Gray_850, 점 Gray_White. opacity 예외 없음.
+- 카드 폭312·패딩20·Gap16·라운드12, 행 Gap12, 라디오–라벨 Gap10. 목록 기본 S20. 설명이 붙으면 라디오를 첫 줄 위로 정렬.
 ## Result
 Figma G:11672-1794, U:11672-1793
 ### 사용 기준
@@ -1244,15 +1274,15 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 - H. 리워드 받기 완료
 - I. 광고 재생 전 안내
 ### 규격과 속성
-- 1 / 아이콘 50 × 50 또는 이미지 120 × 120 / `Visual` + `Icon` BOOLEAN
-- 2 / 안내 문구 15 Regular / `Description` BOOLEAN
-- 3 / 버튼 64 × 38 / `Button` BOOLEAN
-- 배경 / `Color/Gray_White` 바인딩
-- 아이콘 색 / `Color/Gray_700` 바인딩
-- 일러스트 색 / `Color/Third_Pastel_Yellow` 바인딩
-- 테두리 / `Color/Gray_700` 바인딩
-- 텍스트 색 / `Color/Gray_200` 바인딩
-- Gap / 16(`Spacing/400`) 바인딩
+- 1/아이콘 50 × 50 또는 이미지 120 × 120/Visual + Icon BOOLEAN
+- 2/안내 문구 15 Regular/Description BOOLEAN
+- 3/버튼 64 × 38/Button BOOLEAN
+- 배경/Color/Gray_White 바인딩
+- 아이콘 색/Color/Gray_700 바인딩
+- 일러스트 색/Color/Third_Pastel_Yellow 바인딩
+- 테두리/Color/Gray_700 바인딩
+- 텍스트 색/Color/Gray_200 바인딩
+- Gap/16(Spacing/400) 바인딩
 ## Search Field
 Figma G:11698-2545, U:11698-2544
 ### 사용 기준
@@ -1271,15 +1301,15 @@ Figma G:11698-2545, U:11698-2544
 - D. 추천 검색어와 함께 사용
 - E. 찜 기능과 함께 사용
 ### 규격과 속성
-- `Placeholder` (입력 전) / 주황 / `Gray_400` (흐림) / 쇼핑적립 찜하기 미션 미완료 시 Dot
-- `Typing` (입력 중) / 주황 / `Gray_100` (진함) / —
-- `Typed` (입력값 지우기 제공) / 주황 / `Gray_100` / Close 버튼
-- 배경 / `Color/Gray_White`
-- 테두리 / `Color/Primary_Orange`
-- 라운드 / `Corner radius/250`
-- Padding / `Spacing/400`
-- Gap / `Spacing/250`
-- 텍스트 색 / `Color/Gray_400`·`Color/Gray_100`
+- Placeholder (입력 전)/주황/Gray_400 (흐림)/쇼핑적립 찜하기 미션 미완료 시 Dot
+- Typing (입력 중)/주황/Gray_100 (진함)/—
+- Typed (입력값 지우기 제공)/주황/Gray_100/Close 버튼
+- 배경/Color/Gray_White
+- 테두리/Color/Primary_Orange
+- 라운드/Corner radius/250
+- Padding/Spacing/400
+- Gap/Spacing/250
+- 텍스트 색/Color/Gray_400·Color/Gray_100
 ## Stepper
 Figma G:11719-1469, U:11719-1468
 ### 사용 기준
@@ -1301,15 +1331,15 @@ Figma G:11719-1469, U:11719-1468
 ### 규격과 속성
 - Thumbnail 행 세로 HUG: 기본127·마지막107. Number·Line은 세로 FILL. 마지막 행도 연결선은 남고 짧아짐. NumberIcon 행은 연결선 없음.
 - Last Item=True는 아래 패딩0. 인스턴스 높이·paddingBottom override로 막지 않음. 리셋 전 문구·속성 보존.
-- `… / Thumbnail` / 8 / `Spacing/200`
-- `… / NumberIcon` / 20 / `Spacing/500`
-- 배경 / `Color/Primary_Orange`·`Color/Gray_White`
-- 텍스트 색 / `Gray_100`·`Gray_300`·`Gray_500`·`Gray_White`
-- 연결선 색 / `Color/Gray_800`
-- 텍스트 스타일 / `t1300_15_medium`·`b400_14_regular`·`b500_13_regular`·`t1050_14_bold`
-- 라운드 / `Corner radius/circle`
-- 1. Stepper—Master Component—`Left`: VARIANT / `Thumbnail`·`Number Icon Description`·`Number Icon`
-- 2. `StepperRow / NumberIcon / Thumbnail`—`Title Bold`: VARIANT / `False` / `False`·`True`
+- …/Thumbnail/8/Spacing/200
+- …/NumberIcon/20/Spacing/500
+- 배경/Color/Primary_Orange·Color/Gray_White
+- 텍스트 색/Gray_100·Gray_300·Gray_500·Gray_White
+- 연결선 색/Color/Gray_800
+- 텍스트 스타일/t1300_15_medium·b400_14_regular·b500_13_regular·t1050_14_bold
+- 라운드/Corner radius/circle
+- 1. Stepper—Master Component—Left: VARIANT/Thumbnail·Number Icon Description·Number Icon
+- 2. StepperRow/NumberIcon/Thumbnail—Title Bold: VARIANT/False/False·True
 ## Swipe
 Figma G:11724-225, U:11724-226
 ### 사용 기준
@@ -1326,22 +1356,22 @@ Complete는 #E7550C 배경과 “완료” 문구로 표시. 손잡이는 숨기
 완료로 받을 리워드를 안내할 때는 Bubble=True로 표시. 금액은 실제 지급 조건에 맞춰 사용.
 추가 안내가 필요하지 않으면 Bubble=False로 숨겨요. 위로 돌출되는 말풍선이 다른 요소와 겹치지 않도록 배치.
 ### 예제 유형
-- A. 할 일 완료 대기：`Default`
-- B. 밀기 진행 중：`Dragging`
-- C. 금 지급 처리 중：`Near Complete`
-- D. 할 일 완료：`Complete`·완료 문구와 금액·체크 뱃지
-- E. 완료 가능한 시간 만료：`Expired`
+- A. 할 일 완료 대기:Default
+- B. 밀기 진행 중:Dragging
+- C. 금 지급 처리 중:Near Complete
+- D. 할 일 완료:Complete·완료 문구와 금액·체크 뱃지
+- E. 완료 가능한 시간 만료:Expired
 ### 규격과 속성
-- 기본 바 배경 / #FF6315 / `Color/Primary_Orange`
-- 진행 바·처리 중·완료 배경 / #E7550C / 없음
-- 만료 배경·비활성 핸들 / #FFEADE / `Color/Third_Pastel_Coral`
-- 만료 문구 / #FFC59F / 없음
-- 핸들 원·문구 / #FFFFFF / `Color/Gray_White`
-- Padding / `Spacing/250`·`Spacing/900`
-- 라운드 / `Corner radius/circle`
-- 배경·아이콘 색 / 대부분 토큰
-- State / Default·Dragging·Near Complete·Complete·Expired
-- Bubble / `Bubble` / 완료에도 금액·체크 표시 유지
+- 기본 바 배경/#FF6315/Color/Primary_Orange
+- 진행 바·처리 중·완료 배경/#E7550C/없음
+- 만료 배경·비활성 핸들/#FFEADE/Color/Third_Pastel_Coral
+- 만료 문구/#FFC59F/없음
+- 핸들 원·문구/#FFFFFF/Color/Gray_White
+- Padding/Spacing/250·Spacing/900
+- 라운드/Corner radius/circle
+- 배경·아이콘 색/대부분 토큰
+- State/Default·Dragging·Near Complete·Complete·Expired
+- Bubble/Bubble/완료에도 금액·체크 표시 유지
 ## Switch
 Figma G:11739-612, U:11739-613
 ### 사용 기준
@@ -1362,12 +1392,12 @@ Figma G:11739-612, U:11739-613
 - C. 수신 및 정보 이용 동의
 - D. 권한과 선행 조건에 따른 비활성
 ### 규격과 속성
-- 배경 / `Primary_Orange`·`Gray_700`·`Gray_850`
-- 손잡이 / `Color/Gray_White`
-- Padding·Gap / `Spacing/50`
-- 라운드 / `Corner radius/circle`
-- 1. Switch—Master Component—`Check`: VARIANT / `On` / `Off`·`On`
-- 1. Switch—Master Component—`Disabled`: VARIANT / `False` / `True`·`False`
+- 배경/Primary_Orange·Gray_700·Gray_850
+- 손잡이/Color/Gray_White
+- Padding·Gap/Spacing/50
+- 라운드/Corner radius/circle
+- 1. Switch—Master Component—Check: VARIANT/On/Off·On
+- 1. Switch—Master Component—Disabled: VARIANT/False/True·False
 ## Tab Bar
 Figma G:11771-656, U:11771-657
 ### 사용 기준
@@ -1385,15 +1415,15 @@ Tab Bar는 화면 하단에 배치하고, 하단 광고를 함께 사용하는 �
 - B. 선택 상태와 Red Dot
 - C. 하단 광고와 함께 배치
 ### 규격과 속성
-- 아이콘 / `Color/Gray_100` / `Color/Gray_500`
-- 라벨 / `Color/Gray_100` / `Color/Gray_400`
-- 배경·아이콘·라벨 색 / `Gray_White`·`Gray_100`·`Gray_400`·`Gray_500`·`Primary_Orange`·`Secondary_Red`
-- Gap / `Spacing/100`·`600`
-- 1. Tab Bar—Master Component—`Home Indicator`: VARIANT / `True`·`False`
-- 2. `.primitive / Tab Bar / Tab Item`—`Selected`: VARIANT / `True` / `True`·`False`
-- 2. `.primitive / Tab Bar / Tab Item`—`Red Dot`: VARIANT / `False` / `False`·`True`
-- 2. `.primitive / Tab Bar / Tab Item`—`Show Tooltip`: BOOLEAN / `false`
-- 3. `.primitive / Tab Bar / Icons`—`Resource`: VARIANT / `05all`·`01pig`·`04wallet`·`02alarm`·`03shopping`
+- 아이콘/Color/Gray_100/Color/Gray_500
+- 라벨/Color/Gray_100/Color/Gray_400
+- 배경·아이콘·라벨 색/Gray_White·Gray_100·Gray_400·Gray_500·Primary_Orange·Secondary_Red
+- Gap/Spacing/100·600
+- 1. Tab Bar—Master Component—Home Indicator: VARIANT/True·False
+- 2. .primitive/Tab Bar/Tab Item—Selected: VARIANT/True/True·False
+- 2. .primitive/Tab Bar/Tab Item—Red Dot: VARIANT/False/False·True
+- 2. .primitive/Tab Bar/Tab Item—Show Tooltip: BOOLEAN/false
+- 3. .primitive/Tab Bar/Icons—Resource: VARIANT/05all·01pig·04wallet·02alarm·03shopping
 ## Tab
 Figma G:11765-3726, U:11765-3727
 ### 사용 기준
@@ -1407,15 +1437,15 @@ Figma G:11765-3726, U:11765-3727
 - A. 콘텐츠 구분
 - B. 쇼핑몰별 탐색
 ### 규격과 속성
-- `Underline` / 하단선 `Gray_850`→`Gray_100` / Regular→Bold
-- `Rounded` / 배경 `Gray_900`→없음 / Regular→Bold·`Gray_400`→`Gray_Black`
-- `Circle` / 주황 링 숨김→보임 / Regular→Medium·`Gray_400`→`Primary_Orange`
-- Padding / `Spacing/50`·`100`·`250`·`400`·`500`—비정수 4.8 / 3.6 제외
-- Gap / `Spacing/0`·`100`·`150`·`250`·`300`
-- 라운드 / `Corner radius/400`·`circle`
-- 텍스트 색 / `Gray_100`·`Gray_400`·`Gray_500`·`Gray_Black`·`Primary_Orange`
-- 선 색 / `Gray_100`·`Gray_850`·`Gray_950`·`Primary_Orange`
-- 1. Tab—Master Component—`Type`: VARIANT / `Underline`·`Rounded`·`Circle`
+- Underline/하단선 Gray_850→Gray_100/Regular→Bold
+- Rounded/배경 Gray_900→없음/Regular→Bold·Gray_400→Gray_Black
+- Circle/주황 링 숨김→보임/Regular→Medium·Gray_400→Primary_Orange
+- Padding/Spacing/50·100·250·400·500—비정수 4.8/3.6 제외
+- Gap/Spacing/0·100·150·250·300
+- 라운드/Corner radius/400·circle
+- 텍스트 색/Gray_100·Gray_400·Gray_500·Gray_Black·Primary_Orange
+- 선 색/Gray_100·Gray_850·Gray_950·Primary_Orange
+- 1. Tab—Master Component—Type: VARIANT/Underline·Rounded·Circle
 ## Text Button
 Figma G:11801-5945, U:11801-5946
 ### 사용 기준
@@ -1441,15 +1471,15 @@ XS·S·M·XL을 제공하며 Underline=True에는 Arrow를 함께 쓰지 않아�
 - E. 금액 상세 보기
 - F. 의견 남기기
 ### 규격과 속성
-- Color 값 / 대응 토큰
-- `Primary_Orange` / `Color/Primary_Orange`
-- `Secondary_Blue` / `Color/Secondary_Blue`
-- `Gray_100`·`Gray_400`·`Gray_600` / `Color/Gray_*`
-- 텍스트 색 / `Primary_Orange`·`Secondary_Blue`·`Gray_100`·`Gray_400`·`Gray_600`
-- 밑줄 색 / 위와 동일 토큰
-- Padding·Gap / 전부 0—바인딩 불필요
-- 1. Text Button—Master Component—`Color`: VARIANT / `Gray_100` / `Primary_Orange`·`Secondary_Blue`·`Gray_100`·`Gray_400`·`Gray_600`
-- 1. Text Button—Master Component—`Size`: VARIANT / `XS` / `XS`·`S`·`M`·`XL`
+- Color 값/대응 토큰
+- Primary_Orange/Color/Primary_Orange
+- Secondary_Blue/Color/Secondary_Blue
+- Gray_100·Gray_400·Gray_600/Color/Gray_*
+- 텍스트 색/Primary_Orange·Secondary_Blue·Gray_100·Gray_400·Gray_600
+- 밑줄 색/위와 동일 토큰
+- Padding·Gap/전부 0—바인딩 불필요
+- 1. Text Button—Master Component—Color: VARIANT/Gray_100/Primary_Orange·Secondary_Blue·Gray_100·Gray_400·Gray_600
+- 1. Text Button—Master Component—Size: VARIANT/XS/XS·S·M·XL
 ## Text Field
 Figma G:11787-940, U:11787-941
 ### 사용 기준
@@ -1489,9 +1519,9 @@ Text Area 폭312·최소높이80·패딩16·본문/하단Gap16·하단높이20. 
 Figma G:11784-2005, U:11784-2006
 ### 사용 기준
 1. 정보의 양과 보여주는 방식에 맞는 유형을 사용해요
-한 항목 요약은 Flip, 한 줄 가로 흐름은 Marquee / Inline. 닉네임·당첨 정보·후기를 유지해요.
+한 항목 요약은 Flip, 한 줄 가로 흐름은 Marquee/Inline. 닉네임·당첨 정보·후기를 유지해요.
 2. 표시 영역 안에서 내용이 이어지도록 구성해요
-여러 줄 후기는 Marquee / Card. 한 줄형은 줄바꿈으로 높이를 늘리지 않으며 표시창에서 넘침을 처리해요.
+여러 줄 후기는 Marquee/Card. 한 줄형은 줄바꿈으로 높이를 늘리지 않으며 표시창에서 넘침을 처리해요.
 3. 후기의 길이와 사용 목적에 맞는 크기를 선택해요
 S는 짧은 일반 후기 요약. 금한돈 당첨 후기 티커는 50~100자 모두 M194×142고정으로 통일해요. 짧아도 줄이지 않고 S/M을 섞지 않아요.
 4. 당첨 소식은 하단 CTA 위에 배치해요
@@ -1501,13 +1531,13 @@ Roll은 CTA 위 중앙·높이34·버튼까지36. 본문/버튼과 겹침 금지
 Flip360×36, Inline360×50. Inline의 두 Row는 가로 반복용이며 두 줄 본문이 아니에요. Card는 Size=M194×142 네개·Gap10·전체806×142. 표시창 폭은 화면에 맞추고 높이142를 확보·Clip해요. 예제 C 슬롯360×158은 문서용 여유이며 카드와 달라요. 과거312×110을 M에 적용하지 않아요.
 금한돈 당첨 후기 최소50·최대100자는 해당 미션 전용. M 원본12450:4230 사용·Winner 미사용. 본문폭170·13 Regular/16·최대7줄·끝 말줄임, 높이142고정. 테스트4개·각100자·실제 인용 아님.
 ### 예제 유형
-- A 당첨 소식 요약：Ticker / Flip
-- B 한 줄 후기 흐름：Ticker / Marquee / Inline·Default
-- C 카드형 후기 흐름：Ticker / Marquee / Card·M
-- D 후기 크기 비교·S/M：12478:563, 가이드3：12478:514
-- E 하단 CTA 위 당첨 소식：Roll12637:4767, Usage12661:207. 웹은 금한돈 받기 Make 원본 React/CSS·금괴 사용·외부360폭 제거(내부패딩10 유지).
+- A 당첨 소식 요약:Ticker/Flip
+- B 한 줄 후기 흐름:Ticker/Marquee/Inline·Default
+- C 카드형 후기 흐름:Ticker/Marquee/Card·M
+- D 후기 크기 비교·S/M:12478:563, 가이드3:12478:514
+- E 하단 CTA 위 당첨 소식:Roll12637:4767, Usage12661:207. 웹은 금한돈 받기 Make 원본 React/CSS·금괴 사용·외부360폭 제거(내부패딩10 유지).
 ### 규격과 속성
-- 후기 아이템 / 세트 Grid Scroll12450:4229 / Size=M / 4개
+- 후기 아이템/세트 Grid Scroll12450:4229/Size=M/4개
 Roll Design:1.5초 표시·0.3초 Ease Out·위44 이동·높이34 Clip. Make:진입1500ms 후 퇴장·300ms 후 다음 항목. 등장 아래10px/0.2초 Ease Out, 퇴장 위10px/0.3초 Ease In·opacity 동시 전환. 마지막 후 처음 반복.
 ## Toast
 Figma G:11776-502, U:11776-503
@@ -1524,13 +1554,13 @@ Toast의 폭은 대상 영역에 맞추고, 서로 겹치지 않도록 배치.
 ### 적용 시 주의
 배경은 #222222 Fill opacity80%, 레이어 opacity100%. Opacity_Black_100(#000000·75%)으로 대체하지 않아요. 한 줄 높이44·두 줄62, 라운드16. 대상 아래16은 화면 하단 고정 오프셋이 아니에요.
 ### 예제 유형
-- A. 리워드 참여 안내：`2 Line=False`·Gold·「페이지 방문하고 금 받기!」
-- B. 적립 조건 안내：`2 Line=True`·아이콘 없음·「광고 누르고, 광고 페이지에서 / 5초 이상 머무르면 금이 적립돼요!」
-- C. 적립 완료：`2 Line=False`·Firecracker·「3금을 적립 받았어요!」
+- A. 리워드 참여 안내:2 Line=False·Gold·「페이지 방문하고 금 받기!」
+- B. 적립 조건 안내:2 Line=True·아이콘 없음·「광고 누르고, 광고 페이지에서/5초 이상 머무르면 금이 적립돼요!」
+- C. 적립 완료:2 Line=False·Firecracker·「3금을 적립 받았어요!」
 ### 규격과 속성
-- 문구 색 / `Color/Gray_White`
-- 라운드 / `Corner radius/400`
-- Padding·Gap / `Spacing/100`·`300`·`500`
-- 배경 / `#222222`·80% 직접 값·`Opacity_Black_100`으로 대체하지 않아요
-- 1. Toast—Master Component—`2 Line`: VARIANT / `True`·`False`
-- 2. `Toast / Icon / Image`—`Icon`: VARIANT / `Firecracker`·`Gold`
+- 문구 색/Color/Gray_White
+- 라운드/Corner radius/400
+- Padding·Gap/Spacing/100·300·500
+- 배경/#222222·80% 직접 값·Opacity_Black_100으로 대체하지 않아요
+- 1. Toast—Master Component—2 Line: VARIANT/True·False
+- 2. Toast/Icon/Image—Icon: VARIANT/Firecracker·Gold
