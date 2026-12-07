@@ -4,9 +4,9 @@
 | --- | --- |
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Radio` 페이지 → [Radio 섹션 `12703:44`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12703-44) |
-| 섹션 구성 | Radio 1440×1014 (Guidelines · Usage 보드 **아직 없음**) |
+| 섹션 구성 | Radio 1440×1014 · [Guidelines `13027:208`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-208) 960×2300 · [Usage `13022:73`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-73) 2160×608 |
 | 컴포넌트 수 | **1개** (Component Set) |
-| 기준일 | 2026-12-02 (컴포넌트 신설 · 문서 신규 생성) |
+| 기준일 | 2026-12-07 (Guidelines · Usage 보드 신설) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **목록에서 하나만 고를 때 사용하는 단일 선택 컴포넌트예요.**
@@ -43,7 +43,13 @@
 | --- | --- | --- | --- | --- |
 | 1 | `Radio` | Component Set | `Size` × `Checked` × `Disabled` (**16종**) | 16~30 정사각 |
 
-**Guidelines · Usage 보드는 아직 만들지 않았습니다.** 다른 컴포넌트 문서가 참조하는 `Guidelines` / `Usage` 섹션 노드가 이 페이지에는 없습니다 → [현재 확인 사항](#현재-확인-사항)
+**Guidelines · Usage 보드가 2026-12-07에 생겼습니다.** 다른 컴포넌트 문서와 같은 구조이며, 각각 `Guidelines`(5항목) · `Usage`(5패턴) 섹션 노드를 가집니다.
+
+| 섹션 | 노드 | 크기 | 내용 |
+| --- | --- | --- | --- |
+| `Radio` | [`12703:44`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=12703-44) | 1440×1014 | Title Bar · Section Header · 마스터 |
+| `Guidelines` | [`13027:208`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-208) | 960×2300 | Do / Don't 5쌍 |
+| `Usage` | [`13022:73`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-73) | 2160×608 | 패턴 5개 (A~E) |
 
 ---
 
@@ -127,81 +133,163 @@
 
 ## Usage
 
-**Figma `Usage` 보드는 아직 없습니다.** 아래는 제품 파일의 첫 사용처를 실측한 것이며, 보드를 만들 때 그대로 쓸 수 있는 근거입니다.
+**Node** [`13022:73`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-73) · 2160 × 608 · 패턴 **5개**
 
-### 제품 실측 (2026-12-02)
+당근 [Seed Design `Radio`](https://seed-design.io/components/radio)의 가이드를 참고해 패턴을 세웠습니다. **A·D만 제품에 실재하고, B·C·E는 아직 쓰이지 않은 예상 케이스입니다.**
 
-제품 파일 **[Syrup_App](https://www.figma.com/design/LekNzN0LrcSKQYdutQFI1i)** 전체에서 `Radio` 인스턴스 **6건**을 전수 조사했습니다. 전부 `⇥ 본인정보 전송요구` 페이지의 두 화면에 있습니다.
+| # | 노드 | 패턴 | 상태 |
+| --- | --- | --- | --- |
+| A | [`13022:74`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-74) | 전송 목적 선택 | **제품 실사용** (`MR02_1` · `MR02_2`) |
+| B | [`13022:116`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-116) | 기본값을 골라 둔 목록 | 예상 |
+| C | [`13022:158`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-158) | 설명이 붙은 선택지 | 예상 |
+| D | [`13022:212`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-212) | 고른 뒤 입력이 따라오는 목록 | **제품 실사용** (`MR02_2`) |
+| E | [`13022:264`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13022-264) | 고를 수 없는 선택지가 있는 목록 | 예상 |
+
+### 공통 규격
+
+보드의 다섯 패턴이 모두 같은 치수를 씁니다. 제품 `MR02` 화면에서 실측한 값입니다.
+
+| 항목 | 값 |
+| --- | --- |
+| 화면 폭 | 312 (360 화면의 좌우 24 여백을 뺀 콘텐츠 폭) |
+| 카드 | `Color/Gray_White` · 보더 `Color/Gray_850` 1 · 라운드 `Corner radius/300`(12) · padding `Spacing/500`(20) · gap `Spacing/400`(16) |
+| 카드 제목 | `t800_17_bold` · `Color/Gray_100` |
+| 목록 | 세로 · 행 간격 `Spacing/300`(12) |
+| 행 | 가로 · gap `Spacing/250`(10) · 세로 가운데 정렬 |
+| Radio | **`Size=S`**(20) |
+| 라벨 | `b400_14_regular` · `Color/Gray_100` |
+| 설명이 붙는 행 | 세로 가운데 정렬 대신 `MIN` · 라벨+설명을 `내용` 프레임으로 묶고 내부 간격 `Spacing/100`(4) |
+| 설명 행 라벨 | `t1060_13_bold` · `Color/Gray_100` |
+| 설명 | `b500_13_regular` · `Color/Gray_400` |
+
+### A. 전송 목적 선택 — 제품 실사용
+
+카드 안에서 **본인확인 · 기관제출 · 기타** 셋 중 하나를 고릅니다. 라디오는 항상 왼쪽, 라벨은 오른쪽입니다.
+
+### B. 기본값을 골라 둔 목록
+
+가장 많이 고르는 선택지를 미리 `Checked=True`로 둡니다. Seed의 「기본 선택 제공하기」에 해당합니다. 비어 있는 채로 두면 사용자가 고를 일이 한 번 더 늘어납니다.
+
+### C. 설명이 붙은 선택지
+
+선택지 이름만으로 차이를 알기 어려울 때 아래에 한 줄 설명을 붙입니다. **이때만 행의 세로 정렬이 `MIN`입니다** — 라디오를 첫 줄에 맞춰 위로 붙입니다. 나머지 패턴은 전부 가운데 정렬입니다.
+
+### D. 고른 뒤 입력이 따라오는 목록 — 제품 실사용
+
+「기타」를 고르면 사유 입력칸이 따라붙습니다. **선택지 사이가 아니라 목록이 끝난 다음**에 놓습니다. 목록과 입력 사이 간격은 `Spacing/600`(24)으로, 목록 안 행 간격(12)의 두 배를 줘서 두 덩어리를 나눕니다.
+
+### E. 고를 수 없는 선택지가 있는 목록
+
+조건을 아직 못 갖춘 선택지는 **목록에서 빼지 않고** `Disabled=True`로 남깁니다. 왜 못 고르는지 `b500_13_regular` 설명으로 알립니다. 라벨은 `t1060_13_bold`로 올리고, 라벨·설명 색을 모두 `Color/Gray_400`으로 내립니다.
+
+### 제품 실측 (2026-12-07)
+
+제품 파일 **[Syrup_App](https://www.figma.com/design/LekNzN0LrcSKQYdutQFI1i)** 전체의 `Radio` 인스턴스 **6건**입니다.
 
 | 화면 | 건수 | 조합 |
 | --- | --- | --- |
-| `MR02_1` (전송 목적·항목 선택 · 기본) | 3 | `M` / `Checked=False` × 3 |
-| `MR02_2` (전송 목적·항목 선택 · 기타 사유) | 3 | `M` / `Checked=False` × 2 + **`Checked=True`** × 1 |
+| `MR02_1` (전송 목적·항목 선택 · 기본) | 3 | `S` / `Checked=False` × 3 |
+| `MR02_2` (전송 목적·항목 선택 · 기타 사유) | 3 | `S` / `Checked=False` × 2 + `Checked=True` × 1 |
 
 | 축 | 쓰이는 값 | 쓰이지 않는 값 |
 | --- | --- | --- |
-| `Size` | `M` (24) — 6건 | `XS` · `S` · `L` |
+| `Size` | **`S`**(20) — 6건 | `XS` · `M` · `L` |
 | `Checked` | `False` 5 · `True` 1 | — |
 | `Disabled` | `False` 6 | `True` |
 | variant 조합 | 16종 중 **2종** | 14종 |
 
-**아직 한 화면 쌍에서만 쓰입니다.** 사이즈 램프와 비활성 상태는 제품 사용 근거가 없는 상태입니다. Checkbox가 118건 / 9종을 쓰는 것과 비교할 단계가 아닙니다.
+**2026-12-04에 `M`(24)에서 `S`(20)로 일괄 변경되었습니다.** 같은 화면의 Checkbox와 크기를 맞추기 위한 변경이며, 이전 문서의 `M` 표기는 이 날짜로 무효입니다.
 
-### A. 단일 선택 목록 (현재 유일한 패턴)
+### Checkbox · Chip과 나누는 기준
 
-「전송 목적」 카드 안에서 **본인확인 · 기관제출 · 기타** 세 줄 중 하나만 고릅니다.
+Seed의 비교표를 Syrup 컴포넌트에 맞춰 옮긴 것입니다.
 
-| 항목 | 값 |
-| --- | --- |
-| 담기는 자리 | `Color/Gray_950` 카드(라운드 12 · padding 16) 안의 세로 목록 |
-| 행 구성 | `Radio` + 라벨 텍스트 (가로 오토레이아웃 · gap 10 · 세로 가운데 정렬) |
-| 행 간격 | 12 |
-| Size | **`M`** (24) |
-| 라벨 | `b400_14_regular` · `Color/Gray_100` |
+| | Radio | Checkbox | Chip |
+| --- | --- | --- | --- |
+| 고르는 개수 | **하나만** | 여러 개 | 하나 또는 여러 개 |
+| 담기는 내용 | 문장까지 가능 | 문장까지 가능 | 단어 정도의 짧은 말 |
+| 쓰는 목적 | 폼 입력 · 제출 | 포함 / 제외 · 동의 | 거르기 · 분류 |
+| 쌓는 방향 | 세로 | 세로 | 가로 |
+| 알맞은 개수 | **2~6개** | 제한 없음 (2~10 권장) | 제한 없음 (2~10 권장) |
+| Syrup 사용 예 | 전송 목적 (`MR02_1`) | 전송 항목 (`MR02_1`) | — |
 
-**같은 목록 안에서는 크기와 좌우 위치를 맞춥니다.** 라디오는 항상 왼쪽, 라벨은 오른쪽입니다.
-
-**선택한 항목이 추가 입력을 부르면 그 아래에 둡니다.** `MR02_2`는 「기타」를 고른 상태라 목록 바로 아래에 「기타 사유」 Text Field가 따라붙습니다 — 선택지 사이에 끼워 넣지 않고 **목록이 끝난 다음**에 붙입니다.
-
-### Checkbox와 나누는 기준
-
-| | Radio | Checkbox |
-| --- | --- | --- |
-| 고르는 개수 | **하나만** | 여러 개 가능 |
-| 고르지 않은 상태 | 가능 (아무것도 안 고름) | 가능 |
-| 같은 화면 예 | 전송 목적 (`MR02_1`) | 전송 항목 (`MR02_1`) |
-
-`MR02_1`은 **두 컴포넌트가 한 화면에 나란히** 있습니다. 위 카드는 목적 하나를 고르는 Radio, 아래 카드는 항목 여럿을 고르는 Checkbox입니다. 고르는 개수가 다르면 모양도 달라야 한다는 것을 한 화면에서 보여 주는 자리입니다.
+`MR02_1`은 **Radio와 Checkbox가 한 화면에 나란히** 있습니다. 위 카드는 목적 하나를 고르는 Radio, 아래 카드는 항목 여럿을 고르는 Checkbox입니다.
 
 ---
 
 ## Guidelines
 
-**Figma `Guidelines` 보드는 아직 없습니다.** 아래 두 항목은 `MR02` 화면에서 실제로 지키고 있는 규칙이며, 보드를 만들 때 Do / Don't 한 쌍씩으로 세울 후보입니다. 아직 Figma에 대응 노드가 없으므로 **번호는 확정이 아닙니다.**
+**Node** [`13027:208`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-208) · 960 × 2300 · **5항목** · 각 항목 Do / Don't 한 쌍
 
-### 1. (후보) 하나만 고를 수 있을 때만 사용해요
+당근 [Seed Design `Radio`](https://seed-design.io/components/radio)의 Guidelines 5개 항목을 Syrup 컴포넌트와 문구 규칙에 맞춰 옮겼습니다.
 
-여러 항목을 함께 고를 수 있으면 Checkbox를 사용해요.
-같은 목록에서 Radio와 Checkbox를 섞지 않아요.
-
-| | 목록 | 컴포넌트 | 결과 |
+| # | 노드 | 제목 | Seed 대응 |
 | --- | --- | --- | --- |
-| **Do** | 전송 목적 (택 1) | `Radio` | 하나만 고를 수 있다는 것이 모양으로 보임 |
-| **Don't** | 전송 목적 (택 1) | `Checkbox` | 여러 개 고를 수 있어 보임 |
+| 1 | [`13027:209`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-209) | 하나만 고를 수 있을 때 사용해요 | 하나만 선택 가능할 때 사용하기 |
+| 2 | [`13027:294`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-294) | 기본값을 미리 골라 둬요 | 기본 선택 제공하기 |
+| 3 | [`13027:378`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-378) | 세로로 쌓아요 | 가로로 나열하지 않기 |
+| 4 | [`13027:463`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-463) | 라벨까지 선택 영역에 넣어요 | Radio touch target |
+| 5 | [`13027:534`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13027-534) | 선택지가 많으면 다른 방법을 써요 | 옵션 개수에 따라 적절한 컴포넌트 사용하기 |
 
-**모양이 규칙을 알립니다.** 라디오의 둥근 점은 「하나만」, 체크마크는 「여러 개」라는 뜻으로 읽힙니다. 동작과 모양이 어긋나면 사용자가 고르기 전에는 알 수 없습니다.
+### 1. 하나만 고를 수 있을 때 사용해요
 
-### 2. (후보) 같은 목록에서는 크기와 위치를 맞춰요
+목록에서 하나만 고를 수 있으면 Radio를 써요.
+여러 개를 함께 고를 수 있으면 Checkbox를 써요.
 
-한 목록 안의 Radio는 같은 `Size`를 쓰고, 라벨과의 간격도 같게 맞춰요.
-선택에 따라 추가 입력이 생기면 선택지 사이가 아니라 목록 아래에 붙여요.
+| | 보드 구성 |
+| --- | --- |
+| **Do** | 「전송 목적」 택 1 목록에 `Radio` |
+| **Don't** | 같은 목록에 `Checkbox`(`Variant=Circle`) |
 
-| 라벨 | 구성 | 뜻 |
-| --- | --- | --- |
-| **기본** | `M` × 3 · gap 10 · 행 간격 12 | 세 선택지가 같은 무게로 보임 |
-| **추가 입력** | 목록 아래에 Text Field | 선택지의 개수가 바뀐 것으로 보이지 않음 |
+**모양이 규칙을 알립니다.** 둥근 점은 「하나만」, 체크마크는 「여러 개」로 읽힙니다. 동작과 모양이 어긋나면 눌러 보기 전에는 알 수 없습니다.
 
-**추가 입력을 선택지 사이에 끼우면 목록이 끊깁니다.** 「기타」 아래에 입력칸을 넣으면 그다음 선택지가 입력칸의 하위 항목처럼 보입니다. `MR02_2`에서 「기타」가 마지막 선택지인 것은 이 때문입니다.
+### 2. 기본값을 미리 골라 둬요
+
+가장 많이 고르는 선택지를 기본으로 골라 둬요.
+아무것도 고르지 않은 채로 두면 고를 일이 한 번 더 늘어나요.
+
+| | 보드 구성 |
+| --- | --- |
+| **Do** | 「받는 방법」 중 `앱에서 받기`가 `Checked=True` |
+| **Don't** | 세 선택지 모두 `Checked=False` |
+
+**단, 고르는 행위 자체가 뜻을 갖는 자리에서는 비워 둡니다.** 동의·약관처럼 사용자가 직접 골랐다는 사실이 필요한 곳에는 기본값을 넣지 않습니다.
+
+### 3. 세로로 쌓아요
+
+선택지는 세로로 쌓는 것이 기본이에요.
+가로로 늘어놓으면 라벨이 길어질 때 어느 라디오의 것인지 헷갈려요.
+
+| | 보드 구성 |
+| --- | --- |
+| **Do** | 세로 목록 · 행 간격 `Spacing/300`(12) |
+| **Don't** | 가로 한 줄 · gap `Spacing/250`(10) |
+
+**가로로 둘 수밖에 없으면 간격을 충분히 벌립니다.** 라디오와 자기 라벨 사이보다 항목과 항목 사이가 더 넓어야 묶음이 읽힙니다.
+
+### 4. 라벨까지 선택 영역에 넣어요
+
+동그라미만이 아니라 라벨을 포함한 행 전체가 눌려야 해요.
+목록 행으로 쓸 때는 행 전체가 선택 영역이에요.
+
+| | 보드 구성 |
+| --- | --- |
+| **Do** | 행 전체에 `Color/Gray_950` 음영 (padding 8 · 라운드 `Corner radius/200`) |
+| **Don't** | 동그라미 둘레에만 음영 |
+
+보드의 음영은 **선택 영역을 보여 주기 위한 표시**입니다. 실제 화면에 깔리는 배경이 아닙니다.
+
+### 5. 선택지가 많으면 다른 방법을 써요
+
+선택지가 2~6개일 때 Radio가 알맞아요.
+그보다 많으면 Bottom Sheet에서 고르게 해요.
+
+| | 보드 구성 |
+| --- | --- |
+| **Do** | 「출금 계좌」 3개 목록 |
+| **Don't** | 「출생연도」 8개 목록 |
+
+**선택지가 늘어날 수 있는 값은 처음부터 Radio로 두지 않습니다.** 출생연도·국가처럼 목록이 길거나 늘어나는 값은 [Bottom Sheet](syrup-bottom-sheet-components.md)에서 고르게 하고, 화면에는 고른 값만 둡니다.
 
 ---
 
@@ -210,20 +298,22 @@
 1. 기존 `Radio` 컴포넌트셋을 재사용합니다. 새로 그리지 않습니다. 컴포넌트셋 키는 `74fd7946d02809e975aafbc76651a3661c090e66`입니다.
 2. VARIANT 값은 모두 문자열입니다 — `Size` `XS`/`S`/`M`/`L`, `Checked` `True`/`False`, `Disabled` `False`/`True`. 불리언으로 넘기지 않습니다.
 3. **하나만 고르는 목록에만 사용합니다.** 여러 개를 고를 수 있으면 [Checkbox](syrup-checkbox-components.md)를 씁니다. 같은 목록에서 둘을 섞지 않습니다.
-4. 한 목록 안에서는 `Size`를 통일합니다. 현재 제품 근거가 있는 값은 **`M`(24)** 하나뿐이며, 다른 사이즈를 쓸 때는 담기는 컴포넌트의 크기를 근거로 정합니다.
+4. 한 목록 안에서는 `Size`를 통일합니다. 현재 제품 근거가 있는 값은 **`S`(20)** 하나뿐이며, 같은 화면의 Checkbox와 같은 값입니다. 다른 사이즈를 쓸 때는 담기는 컴포넌트의 크기를 근거로 정합니다.
 5. 라디오는 행의 **왼쪽**, 라벨은 오른쪽입니다. 간격 10, 세로 가운데 정렬입니다. 좌우를 바꾸지 않습니다.
 6. 선택 상태는 목록 전체에서 **하나만** `Checked=True`입니다. 두 개 이상을 True로 두지 않습니다.
 7. 색을 직접 지정하지 않습니다. 선택은 `Color/Primary_Orange`, 미선택 테두리는 `Color/Gray_700`, 비활성은 `Color/Gray_850`으로 이미 바인딩되어 있습니다.
 8. 비활성 표현에 opacity를 쓰지 않습니다. `Disabled=True` variant가 색상 토큰으로 처리합니다. Checkbox `Line`의 투명도 방식을 Radio에 옮기지 않습니다.
 9. 안쪽 점 크기(6 / 8 / 10 / 12)를 비율로 다시 계산하지 않습니다. 정수로 고정한 값입니다.
 10. 제품 파일에서 `Radio`를 쓰려면 **라이브러리에 게시된 컴포넌트를 import**합니다. 「업데이트」 목록에 보이지 않으면 인스턴스를 한 번 붙여넣어 세트를 파일에 들인 뒤 키로 import합니다 → [현재 확인 사항](#현재-확인-사항)
-11. Figma에 `Usage` · `Guidelines` 보드가 없다는 이유로 이 문서의 패턴을 임의로 바꾸지 않습니다. 보드가 생기면 그쪽이 기준입니다.
+11. `Usage`(5패턴) · `Guidelines`(5항목) 보드가 기준입니다. 보드와 이 문서가 어긋나면 **보드를 따릅니다.**
+12. Usage B · C · E는 **아직 제품에 없는 예상 케이스**입니다. 실제 화면을 만들 때는 그대로 베끼지 말고 해당 화면의 맥락으로 다시 판단합니다.
+13. 선택지가 7개 이상이면 Radio를 쓰지 않습니다. [Bottom Sheet](syrup-bottom-sheet-components.md)에서 고르게 하고 화면에는 고른 값만 둡니다.
 
 ---
 
 ## 현재 확인 사항
 
-2026-12-02 현재 컴포넌트 정의와 제품 첫 사용처를 대조했습니다.
+2026-12-07 현재 컴포넌트 정의 · 보드 · 제품 사용처를 대조했습니다.
 
 | 항목 | 확인 결과 |
 | --- | --- |
@@ -232,14 +322,19 @@
 | 토큰 바인딩 | **16종 전부 바인딩** · 미바인딩 fill · stroke **0건** |
 | 설명(description) | 설정됨 — 「목록에서 하나만 고를 때 사용하는 단일 선택 컴포넌트예요.」 |
 | 제품 사용 | **6건** · `MR02_1` · `MR02_2` 두 화면 · 16종 중 2종 |
-| `Usage` 보드 | **없음** |
-| `Guidelines` 보드 | **없음** |
+| `Usage` 보드 | **5패턴** (A · D 실사용 · B · C · E 예상) |
+| `Guidelines` 보드 | **5항목** · Do / Don't 각 1쌍 |
 
-### 1. Guidelines · Usage 보드가 아직 없습니다
+### 1. Usage 5패턴 중 3개는 아직 제품에 없습니다
 
-다른 43개 컴포넌트 문서는 Figma의 `Guidelines` · `Usage` 섹션 노드를 가리키지만, Radio 페이지에는 `Title Bar` · `Section Header` · 마스터 프레임만 있습니다.
+보드는 당근 [Seed Design](https://seed-design.io/components/radio)의 가이드를 근거로 세웠습니다. 제품 근거가 있는 것은 **A(전송 목적 선택)와 D(고른 뒤 입력이 따라오는 목록)** 둘뿐입니다.
 
-이 문서의 [Usage](#usage) · [Guidelines](#guidelines)는 **제품 화면에서 실측·정리한 것**이고, 보드를 만들 때의 입력값입니다. 보드가 생기면 노드 ID와 함께 이 문서를 갱신해야 합니다.
+| 패턴 | 근거 |
+| --- | --- |
+| A · D | `MR02_1` · `MR02_2` 실측 |
+| B · C · E | **Seed 가이드 기반 예상** — 제품 사용 0건 |
+
+B·C·E는 **쓰임이 생기면 실제 화면으로 교체해야 합니다.** 지금은 「이렇게 쓰면 된다」가 아니라 「이런 자리에 쓰일 것으로 본다」는 뜻입니다.
 
 ### 2. 사이즈 램프와 비활성 상태는 사용 근거가 없습니다
 
