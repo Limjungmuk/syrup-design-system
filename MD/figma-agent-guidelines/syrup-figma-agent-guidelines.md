@@ -823,6 +823,7 @@ Figma G:11546-689, U:11546-690
 - 제목/t1400_20_regular (20/24/−0.8)
 - 아이콘/36 × 36 (Plus 32), 획 1.8
 - 아이콘 색/Light Color/Gray_100·Dark Color/Gray_White
+- Inquiry=True 우측 TEXT/Color/Gray_400(#777777)·14 Regular·밑줄. 변수 바인딩 유지.
 ## Icon Button
 Figma G:11556-4584, U:11556-4585
 ### 사용 기준

@@ -6,7 +6,7 @@
 | Page / Section | `Header` 페이지 → [Header 섹션 `8533:26889`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8533-26889) |
 | 섹션 구성 | Header 1440×2301 → Guidelines 960×1084 → Usage 2960×458 |
 | 컴포넌트 수 | **4개** (전부 Component Set) |
-| 기준일 | 2026-11-06 (Header 페이지 규격 · Guidelines · Usage 확인) |
+| 기준일 | 2026-12-08 (우측 텍스트 버튼 Gray_400 반영, 기존 규격·점검 기록 유지) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **화면 상단에서 뒤로가기, 닫기와 화면별 부가 기능을 제공하는 컴포넌트예요.**
@@ -124,6 +124,19 @@
 ## 2. Child Items — Right Area
 
 헤더 오른쪽에 붙는 부가 요소입니다.
+
+### 우측 텍스트 버튼 · Inquiry=True
+
+`Type=Back, Theme=Light, Alarm=False, Timer=False, Inquiry=True`의 오른쪽 텍스트 버튼은 아래 규격을 사용합니다.
+
+| 항목 | 값 |
+| --- | --- |
+| 원본 | `8537:37182` → `Text Button` 텍스트 레이어 `10035:149210` |
+| 색상 | `Color/Gray_400` · `#777777` · 변수 바인딩 유지 |
+| 글자 | Pretendard Regular · 14px · 밑줄(UNDERLINE) |
+| 기본 문구 | 적립문의 · 화면의 실제 동작에 맞게 문구 변경 |
+
+별도 Text Button 컴포넌트의 variant가 아니라 Header 안의 TEXT 레이어입니다. 현재 텍스트 스타일은 미지정이며, 글자 크기·굵기·밑줄은 유지합니다. 웹 Usage D ‘적립 문의’에 같은 색상을 반영합니다.
 
 ### .primitive / Header / Tailing Acc
 
