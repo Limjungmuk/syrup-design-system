@@ -7,7 +7,7 @@
 | 섹션 크기 | 1440 × 1683 |
 | 컴포넌트 수 | **3개** (Master 1 · Child Item 2) |
 | Variant 총수 | **8개** |
-| 기준일 | 2026-11-10 (가이드라인·예제 순서·문구 갱신, 기존 점검 기록 유지) |
+| 기준일 | 2026-12-08 (Content·Description 가로 Fill·세로 Hug 반영, 기존 점검 기록 유지) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > 빈 상태, 오류, 완료 등 현재 상태와 다음 행동을 안내하는 컴포넌트예요.
@@ -64,9 +64,9 @@
 
 ```
 Result (세로 오토레이아웃 · Padding 50/0/50/0 · Gap 16)
-├─ Content (Gap 12)
+├─ Content (가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12)
 │  ├─ 아이콘 또는 이미지   ← Icon BOOLEAN
-│  └─ Description 「텍스트」 ← Description BOOLEAN
+│  └─ Description (가로 Fill · 세로 Hug) ← Description BOOLEAN
 └─ Button                  ← Button BOOLEAN
 ```
 
@@ -96,12 +96,18 @@ Result (세로 오토레이아웃 · Padding 50/0/50/0 · Gap 16)
 
 | 레이어 | 타입 | 크기 | 내용 |
 | --- | --- | --- | --- |
-| `Content` | Frame | 50 × 81 / 120 × 151 | Gap 12 |
+| `Content` | Frame | 360 × 81 / 360 × 151 | 가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12 |
 | └ 아이콘 / 이미지 | Instance | 50 × 50 / 120 × 120 | `Icon` BOOLEAN |
-| └ `Description` | Text | 38 × 19 | 15 Regular `b300_15_regular` `Color/Gray_200` · `Description` BOOLEAN |
+| └ `Description` | Text | 328 × 19 (마스터의 기본 문구 기준) | 가로 Fill · 세로 Hug · 15 Regular `b300_15_regular` `Color/Gray_200` · 가운데 정렬 · `Description` BOOLEAN |
 | `Button` | Instance | 64 × 38 | [Button](syrup-button-components.md) 페이지 · `Button` BOOLEAN |
 
 두 variant의 차이는 **1단 인스턴스 하나와 그에 따른 높이뿐**이고, 2·3단은 완전히 동일합니다.
+
+### 텍스트 폭과 줄바꿈 (2026-12-08)
+
+- `Visual=Icon`과 `Visual=Image` 모두 `Content`와 `Description`의 가로 크기는 `Fill`, 세로 크기는 `Hug`예요. `Description`은 `textAutoResize=HEIGHT`와 가운데 정렬을 사용해요.
+- `Content`는 좌우 Padding 16을 유지해요. 마스터 폭 360에서는 문구의 가용 폭이 328이며, 인스턴스 폭이 바뀌면 문구 폭도 함께 바뀌어요. 기본 문구의 19px 높이를 고정 높이로 사용하지 않아요.
+- 문구는 가용 폭에 맞춰 자동 줄바꿈하고 내용만큼 높이를 늘려요. `Description`이나 부모 `Content`를 가로 Hug로 되돌려 문구가 한 줄로 늘어나거나 지나치게 좁아지지 않게 해요.
 
 ### 기존 재사용 사례
 
@@ -250,6 +256,7 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 - 배경색에 맞춰 안내 문구 색상을 조정해요. 어두운 배경에는 읽을 수 있는 밝은 텍스트를 사용하고, 적용 가능한 기존 색상 토큰을 활용해요. 기본 흰 배경·기본 텍스트 색을 모든 사용처에 강제하지 않아요.
 - 현재 예제 설명은 3줄에 맞춰 줄바꿈을 조정한 문서 레이아웃이에요. 끝줄 정렬을 위한 빈 줄은 실제 서비스 문구에 포함하는 데이터가 아니에요.
 - Result 내부의 안내 문구는 상태에 필요한 내용이 잘리지 않게 구성해요. Description을 켜고, 실행 가능한 동작이 있을 때만 Button을 켜요.
+- `Content`와 `Description`은 가로 Fill·세로 Hug를 유지해요. 문구 길이에 따른 줄바꿈은 자동으로 처리하며, 문장 배치를 위해 가로 Hug나 고정 높이로 재정의하지 않아요.
 - 마스터 크기와 상하 여백을 화면 전체 규격으로 해석하지 않아요. 사용 영역과 안내 내용에 맞춰 조정하고 원본 인스턴스 연결을 유지해요.
 
 ---

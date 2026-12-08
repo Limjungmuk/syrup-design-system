@@ -1283,6 +1283,8 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 - 테두리/Color/Gray_700 바인딩
 - 텍스트 색/Color/Gray_200 바인딩
 - Gap/16(Spacing/400) 바인딩
+- Content·Description 가로Fill·세로Hug. 문구 AutoResize=HEIGHT·가운데 정렬. Content 좌우16, 마스터360에서 문구폭328. 자동 줄바꿈·높이 확장, 가로Hug·고정 높이 재정의 금지.
+
 ## Search Field
 Figma G:11698-2545, U:11698-2544
 ### 사용 기준
