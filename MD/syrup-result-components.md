@@ -7,7 +7,7 @@
 | 섹션 크기 | 1440 × 1683 |
 | 컴포넌트 수 | **3개** (Master 1 · Child Item 2) |
 | Variant 총수 | **8개** |
-| 기준일 | 2026-12-08 (Content·Description 가로 Fill·세로 Hug 반영, 기존 점검 기록 유지) |
+| 기준일 | 2026-12-08 (기본 아이콘 52×52·아이콘형 마스터 높이 237, Content·Description Fill·Hug 반영) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > 빈 상태, 오류, 완료 등 현재 상태와 다음 행동을 안내하는 컴포넌트예요.
@@ -54,8 +54,8 @@
 
 | # | 이름 | 타입 | Variant 축 | 크기 | 인스턴스(기존 집계) |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `Result` | Set 2 | `Visual` (Icon·Image) + BOOLEAN 3 | 360 × 235 / 360 × 305 | **1** ([Card](syrup-card-components.md)) |
-| 2 | `.primitive / Result / Icon / Empty` | Component | — | 50 × 50 | 1 (페이지 내부) |
+| 1 | `Result` | Set 2 | `Visual` (Icon·Image) + BOOLEAN 3 | 360 × 237 / 360 × 305 | **1** ([Card](syrup-card-components.md)) |
+| 2 | `.primitive / Result / Icon / Empty` | Component | — | 52 × 52 | 1 (페이지 내부) |
 | 3 | `Result / Icon / Image` | Set 5 | `Service` (서비스 5종) | 120 × 120 | 1 (페이지 내부) |
 
 ### 조립 방식
@@ -89,15 +89,15 @@ Result (세로 오토레이아웃 · Padding 50/0/50/0 · Gap 16)
 
 | Variant | 크기 | 1단 요소 |
 | --- | --- | --- |
-| `Visual=Icon` | **360 × 235** | `.primitive / Result / Icon / Empty` 50 × 50 |
+| `Visual=Icon` | **360 × 237** | `.primitive / Result / Icon / Empty` 52 × 52 |
 | `Visual=Image` | **360 × 305** | `Result / Icon / Image` 120 × 120 |
 
 **공통 레이아웃** — 세로 오토레이아웃 CENTER/CENTER · Padding `50 / 0 / 50 / 0` · Gap 16 (`Spacing/400`) · 배경 `Color/Gray_White`
 
 | 레이어 | 타입 | 크기 | 내용 |
 | --- | --- | --- | --- |
-| `Content` | Frame | 360 × 81 / 360 × 151 | 가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12 |
-| └ 아이콘 / 이미지 | Instance | 50 × 50 / 120 × 120 | `Icon` BOOLEAN |
+| `Content` | Frame | 360 × 83 / 360 × 151 | 가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12 |
+| └ 아이콘 / 이미지 | Instance | 52 × 52 / 120 × 120 | `Icon` BOOLEAN |
 | └ `Description` | Text | 328 × 19 (마스터의 기본 문구 기준) | 가로 Fill · 세로 Hug · 15 Regular `b300_15_regular` `Color/Gray_200` · 가운데 정렬 · `Description` BOOLEAN |
 | `Button` | Instance | 64 × 38 | [Button](syrup-button-components.md) 페이지 · `Button` BOOLEAN |
 
@@ -109,40 +109,42 @@ Result (세로 오토레이아웃 · Padding 50/0/50/0 · Gap 16)
 - `Content`는 좌우 Padding 16을 유지해요. 마스터 폭 360에서는 문구의 가용 폭이 328이며, 인스턴스 폭이 바뀌면 문구 폭도 함께 바뀌어요. 기본 문구의 19px 높이를 고정 높이로 사용하지 않아요.
 - 문구는 가용 폭에 맞춰 자동 줄바꿈하고 내용만큼 높이를 늘려요. `Description`이나 부모 `Content`를 가로 Hug로 되돌려 문구가 한 줄로 늘어나거나 지나치게 좁아지지 않게 해요.
 
-### 기존 재사용 사례
+### 기존 점검의 재사용 사례
 
 | 페이지 | 경로 | Variant | 인스턴스 크기 |
 | --- | --- | --- | --- |
 | [Card](syrup-card-components.md) | `Card / Invite / Code` ▸ `Property 1=Empty` ▸ `List` | `Visual=Icon` | **276 × 126** |
 
-마스터 360 × 235가 **276 × 126으로 줄어** 쓰이고 있습니다. 높이가 109 줄었으므로 하위 요소 일부가 꺼졌거나 Padding이 재정의된 상태입니다.
+위 표는 2026-10-12의 재사용 점검 기록이에요. 당시 마스터는 360 × 235였으며 현재 아이콘형 마스터는 360 × 237이에요. 과거 인스턴스 크기와 높이 차이를 현재의 고정 규격으로 사용하지 않아요.
 
 ---
 
 ## 2. `.primitive / Result / Icon / Empty`
 
-**Node** `8461:12301` · Component · **50 × 50**
+**Node** `8461:12301` · Component · **52 × 52**
 
 | 항목 | 값 |
 | --- | --- |
 | 레이아웃 | 가로 오토레이아웃 **CENTER / CENTER** |
 | Padding | **0** |
 | Gap | **0** |
-| **테두리** | **`Color/Gray_700` (#D2D2D2) 1px** |
-| 라운드 | `Corner radius/circle` (100) |
+| **테두리** | **`Color/Gray_700` (#D2D2D2) 1.04px** |
+| 라운드 | 원형 · 현재 실측 104 (숫자 바인딩 없음) |
 | 배경 | 없음 |
 
 | 레이어 | 타입 | 크기 | 위치 | 색상 |
 | --- | --- | --- | --- | --- |
-| `Union` | Boolean Op | 4.23 × 22.34 | y 13.83 | `Color/Gray_700` |
-| └ `Bar` | Vector | 4.08 × 16.91 | y 13.83 | `Color/Gray_700` |
-| └ `Dot` | Ellipse | 4.23 × 4.23 | y 31.94 | `Color/Gray_700` |
+| `Union` | Boolean Op | 약 4.40 × 23.24 | y 14.38 | `Color/Gray_700` |
+| └ `Bar` | Vector | 약 4.25 × 17.58 | y 14.38 | `Color/Gray_700` |
+| └ `Dot` | Ellipse | 약 4.40 × 4.40 | y 33.22 | `Color/Gray_700` |
 
-**`Color/Gray_700` 1px 테두리가 그리는 원** 안에, 같은 색 느낌표(!)가 들어 있는 구조입니다. 세로 막대(16.91) 아래 점(4.23)이 떨어져 있습니다.
+현재 52 × 52의 원형 테두리 안에 같은 색 느낌표(!)가 들어 있어요. 50에서 52로 비례 확대되어 외곽선은 1.04px, 세로 막대는 약 17.58px, 점은 약 4.40px예요. 색상 바인딩과 가운데 정렬을 유지해요.
 
 이름은 `Empty`인데 그려진 기호는 느낌표입니다 → [점검 3](#3-empty라는-이름과-느낌표-아이콘).
 
 라운드는 **이 테두리를 원형으로 만드는 값**이라 반드시 필요합니다 → [점검 4](#4-원형-라운드---정정).
+
+현재 52px 규격의 Union은 x 약 23.80, y 약 14.38에 위치해요. `(52 − 4.39664) ÷ 2`, `(52 − 23.23648) ÷ 2`의 가운데 정렬과 일치해요. 아래는 50px였던 시점의 정렬 변경 기록이에요.
 
 ### 정렬 방식 변경 (2026-10-12)
 
@@ -267,7 +269,7 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 
 | 단 | 요소 | 제어 |
 | --- | --- | --- |
-| 1 | 아이콘 50 × 50 **또는** 이미지 120 × 120 | `Visual` + `Icon` BOOLEAN |
+| 1 | 아이콘 52 × 52 **또는** 이미지 120 × 120 | `Visual` + `Icon` BOOLEAN |
 | 2 | 안내 문구 15 Regular | `Description` BOOLEAN |
 | 3 | 버튼 64 × 38 | `Button` BOOLEAN |
 
@@ -284,7 +286,7 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 | 텍스트 색 | `Color/Gray_200` 바인딩 ✅ |
 | 텍스트 스타일 | `b300_15_regular` 적용 ✅ · **미적용 0건** |
 | Gap | 16(`Spacing/400`) 바인딩 ✅ |
-| 라운드 | `Corner radius/circle` 바인딩 ✅ |
+| 라운드 | 기본 아이콘은 원형·실측 104 (현재 숫자 바인딩 없음). 서비스 이미지는 원본 설정 유지 |
 | Padding | **50 미바인딩** — 대응 토큰 없음 (14 / 23은 해소 ✅) |
 | 원격 텍스트 스타일 | **0건** ✅ |
 | 미바인딩 색상 | **0건** ✅ |

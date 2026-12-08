@@ -1272,7 +1272,7 @@ Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역�
 - H. 리워드 받기 완료
 - I. 광고 재생 전 안내
 ### 규격과 속성
-- 1/아이콘 50 × 50 또는 이미지 120 × 120/Visual + Icon BOOLEAN
+- 1/아이콘 52 × 52 또는 이미지 120 × 120/Visual + Icon BOOLEAN
 - 2/안내 문구 15 Regular/Description BOOLEAN
 - 3/버튼 64 × 38/Button BOOLEAN
 - 배경/Color/Gray_White 바인딩
