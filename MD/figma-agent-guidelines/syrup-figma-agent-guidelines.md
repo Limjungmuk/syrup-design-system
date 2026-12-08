@@ -1179,43 +1179,39 @@ Figma G:11653-1096, U:11653-1095
 ## Progress Stepper
 Figma G:11808-6699, U:11808-6700
 ### 사용 기준
-1. 서비스의 진행 방식에 맞는 유형을 사용해요
-누적 금액·참여 횟수·완료한 미션 등 각 서비스의 진행 방식에 맞는 Progress Stepper를 사용.
-목표 조건과 보상, 단계 구성을 함께 유지하고 다른 서비스의 형태를 임의로 섞지 않아요.
-2. 조건 달성과 보상 수령 완료를 구분해요
-보상을 직접 받는 단계는 조건을 달성하면 Available, 보상 수령이 끝나면 Completed로 표시.
-아직 조건을 충족하지 못한 단계는 Disabled로 두고, 받을 수 있는 단계가 완료로 보이지 않도록 해요.
-3. 현재 진행값과 목표 조건을 함께 보여줘요
-현재 횟수나 누적값을 각 단계의 목표 조건과 함께 보여줘요.
-선의 진행 위치와 활성 단계는 실제 진행값에 맞추고, 보상 수령 여부는 단계별 상태로 구분.
-4. 단계 수에 맞는 구성을 사용해요
-검색형은 5개와 10개 구성 중 해당 미션의 단계 수에 맞는 유형을 사용.
-각 구성의 아이템 크기와 배열을 유지하고, 한 구성을 임의로 축소하거나 단계를 추가해 맞추지 않아요.
+1. 폼 단계에는 기본형을 사용해요
+신청·가입 폼은 기본형으로 현재 단계를 표시. 미션·보상형과 구분.
+2. 단계 수는 뒤에서부터 줄여요
+Step 4·5를 뒤부터 꺼서 3·4·5단계 구성. 중간 생략 금지. Step은 마지막 표시 단계 이하; 실제 완료 때만 Complete.
+3. 서비스의 진행 방식에 맞는 유형을 사용해요
+누적 금액·참여·미션에 맞는 전용 유형 사용. 목표·보상·단계 유지; 서비스 형태 혼합 금지.
+4. 조건 달성과 보상 수령 완료를 구분해요
+보상형은 조건 미달 Disabled→달성 Available→수령 Completed. 받기 가능과 완료 구분.
+5. 현재 진행값과 목표 조건을 함께 보여줘요
+현재값·목표를 함께 표시. 선·활성 단계는 실제값, 수령 여부는 단계별 상태로 구분.
+6. 단계 수에 맞는 구성을 사용해요
+검색형 5·10개 중 선택. 아이템 크기·배열 유지; 축소·단계 추가로 대체 금지.
 ### 적용 시 주의
-조건 미달 Disabled→조건 달성 Available→수령 완료 Completed. 체크인 수령 전 ‘5금 받기’, 수령 후 ‘5금 적립’과 체크 표시를 함께 바꿔요.
+기본형 Complete와 보상형 Completed는 별개. 체크인은 수령 전 ‘5금 받기’, 후 ‘5금 적립’+체크.
 ### 예제 유형
-- A. 누적 금액 보상:Collect
-- B. 반복 참여 횟수:Pig
-- C. 연속 참여 보상:Quiz
-- D. 누적 시청 보상:News·Scroll=False
-- E. 완료 개수별 보상:Personality-Test
-- F. 체크인 미션 보상:Check-In
-- G. 반복 참여 완료 표시:Movie
-- H. 순서별 미션 완료:Mission
-- I. 복권 지급 조건:Lottery
-- J. 검색 미션 5개:Progress Stepper·Property 1=5·Item Size=L
-- K. 검색 미션 10개:Progress Stepper·Property 1=10·Item Size=S
-- L. 경로형 도전:Express·Color=Blue
+- A. 신청 폼 단계 표시:기본형·3단계·Step=1/2/3/Complete
+- B. 누적 금액 보상:Collect
+- C. 반복 참여 횟수:Pig
+- D. 연속 참여 보상:Quiz
+- E. 누적 시청 보상:News·Scroll=False
+- F. 완료 개수별 보상:Personality-Test
+- G. 체크인 미션 보상:Check-In
+- H. 반복 참여 완료 표시:Movie
+- I. 순서별 미션 완료:Mission
+- J. 복권 지급 조건:Lottery
+- K. 검색 미션 5개:Search·Property 1=5·Size=L
+- L. 검색 미션 10개:Search·Property 1=10·Size=S
+- M. 경로형 도전:Express·Color=Blue
 ### 규격과 속성
-- 방식/사용처
-- SLOT Line/Collect·Pig·Check-In·Lottery
-- Frame Line/Personality-Test·Quiz
-- LINE 노드/News
-- Vector/Express
-- 라인 없음/Movie·Mission·Progress Stepper(Search)
-- Master/Line (트랙)/Gauge (채움)
-- Collect/Color/Gray_850/Color/Secondary_Yellow
-- Pig/Color/Third_Pastel_Coral/Color/Primary_Orange
+- 기본형 Progress Stepper 13122:34969:Step=1(기본)/2/3/4/5/Complete·Step 4·5 BOOLEAN(기본true).5단계188×24·아이콘24·Line높이2·가로FILL·gap−1.
+- 하위 Icon 13122:34962:State=Complete(기본)/Current/Upcoming·24×24·숫자14Bold.
+- Line:SLOT Collect·Pig·Check-In·Lottery;Frame Personality-Test·Quiz;LINE News;Vector Express;없음 Movie·Mission·Search.
+- Master/Line=트랙·Gauge=채움.Collect Gray_850/Secondary_Yellow·Pig Third_Pastel_Coral/Primary_Orange.
 ### 웹 상단 시연 모션 (2026-11-18)
 - 웹 시연용이며 서비스 전체의 공통 재생 규칙으로 확대하지 않아요. 기존 5초 일정 속도 시연을 대체해요.
 - 초기 500ms 대기 후 1회까지 600ms, 5·10·15회까지 각각 700ms 이동해요. cubic ease-out(1−(1−t)^3)으로 감속하며 목표를 넘지 않아요.
