@@ -4,166 +4,96 @@
 | --- | --- |
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Result` 페이지 → [Result 섹션 `8461:11952`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8461-11952) |
-| 섹션 크기 | 1440 × 1683 |
+| 섹션 크기 | 1440 × 2431 |
 | 컴포넌트 수 | **3개** (Master 1 · Child Item 2) |
-| Variant 총수 | **8개** |
-| 기준일 | 2026-12-08 (기본 아이콘 52×52·아이콘형 마스터 높이 237, Content·Description Fill·Hug 반영) |
+| Variant 총수 | **25개** (Result 4 · Icon 16 · Image 5) |
+| 기준일 | 2026-12-09 (Type=Content / Page·아이콘 선택·가이드라인 6개·대표 예제 9개) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
-> 빈 상태, 오류, 완료 등 현재 상태와 다음 행동을 안내하는 컴포넌트예요.
-> 아이콘 또는 서비스 이미지, 안내 문구, 버튼을 상황에 맞게 조합해요.
+> 화면 전체 또는 콘텐츠 영역의 상태와 다음 행동을 안내하는 컴포넌트예요.
+> Type=Page는 제목과 보조 설명, Type=Content는 안내 문구를 중심으로 구성해요.
+
 
 ---
-
-## 공개 에셋 이름 정리
-
-2026-11-11 아래 원본의 `.primitive / ` 접두사만 제거했어요. 노드·컴포넌트 키·variant·인스턴스 연결은 유지했으며 게시 작업은 별도로 진행해요. 숨김 유지·검토 대상의 접두사는 유지해요.
-
-| 현재 전체 이름 | 원본 노드 |
-| --- | --- |
-| `Result / Icon / Image` | `8464:12451` |
 
 ## 목차
 
-1. [구성 한눈에 보기](#구성-한눈에-보기)
-2. [Result — Master Component](#1-result--master-component)
-3. [`.primitive / Result / Icon / Empty`](#2-primitive--result--icon--empty)
-4. [`Result / Icon / Image`](#3-result--icon--image)
-5. [가이드라인](#가이드라인)
-6. [Usage — 사용 예제](#usage--사용-예제)
-7. [예제 레이아웃과 AI 사용 기준](#예제-레이아웃과-ai-사용-기준)
-8. [설계 규칙 요약](#설계-규칙-요약)
-9. [점검 필요 사항](#점검-필요-사항)
-10. [정리 우선순위](#정리-우선순위)
-
----
+1. 구성 한눈에 보기
+2. Result — Master Component
+3. Result / Icon
+4. Result / Icon / Image
+5. 가이드라인
+6. Usage — 사용 예제
+7. 예제 레이아웃과 AI 사용 기준
+8. 점검 필요 사항 — 과거 기록
 
 ## 구성 한눈에 보기
 
-마스터 1종과 시각 요소 2종으로 구성돼요. 별도 섹션에 가이드라인 4개와 Usage A~I를 정리했어요. 기존 노드·인스턴스·토큰 집계는 2026-10-12 기준이며, 추가된 Section 1과 문서 예제까지 포함한 최신 통계는 아니에요.
+Result 마스터와 두 시각 요소 세트로 구성해요. Type=Content의 기존 형태를 유지하고, 화면 전체의 핵심 상태를 제목과 보조 설명으로 안내하는 Type=Page를 추가했어요. 가이드라인 6개와 대표 예제 A–I 9개를 제공해요.
 
-| 보드 위치 | 섹션 | 내용 |
-| --- | --- | --- |
-| y 0 | Title Bar | 페이지 제목 |
-| y 434 | Section Header | Master Component |
-| y 574 | (높이 545) | `Result` 1종 |
-| y 1119 | Section Header | Child Items |
-| y 1259 | (높이 360) | `.primitive / Result / Icon / *` 2종 |
-| 별도 섹션 | [Guidelines](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1792) | 가이드라인 4개 |
-| 별도 섹션 | [Usage](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1793) | 상태별 예제 A~I 9개 |
+| 이름 | 원본 | Variant 축 | Variant 수 |
+| --- | --- | --- | --- |
+| Result | `8461:12025` | `Type=Content / Page` × `Visual=Icon / Image` | 4 |
+| Result / Icon | `13177:37600` | `Type=Loading / Check / Warning / Search` × `Size=S / M` × `Style=Filled / Outlined` | 16 |
+| Result / Icon / Image | `8464:12451` | `Service=Challenge / Live / Favorite / Now-Empty / Now-Gold` | 5 |
 
-| # | 이름 | 타입 | Variant 축 | 크기 | 인스턴스(기존 집계) |
-| --- | --- | --- | --- | --- | --- |
-| 1 | `Result` | Set 2 | `Visual` (Icon·Image) + BOOLEAN 3 | 360 × 237 / 360 × 305 | **1** ([Card](syrup-card-components.md)) |
-| 2 | `.primitive / Result / Icon / Empty` | Component | — | 52 × 52 | 1 (페이지 내부) |
-| 3 | `Result / Icon / Image` | Set 5 | `Service` (서비스 5종) | 120 × 120 | 1 (페이지 내부) |
-
-### 조립 방식
-
-`Result`는 **위에서 아래로 3단**입니다.
-
-```
-Result (세로 오토레이아웃 · Padding 50/0/50/0 · Gap 16)
-├─ Content (가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12)
-│  ├─ 아이콘 또는 이미지   ← Icon BOOLEAN
-│  └─ Description (가로 Fill · 세로 Hug) ← Description BOOLEAN
-└─ Button                  ← Button BOOLEAN
-```
-
-`Visual`이 **1단의 시각 요소 종류**를 고르고, BOOLEAN 3개가 각 요소를 켜고 끕니다.
-
----
+현재 원본의 Variant 총수는 25개예요. 과거 인스턴스 건수와 토큰 점검은 아래 과거 기록으로 구분하며, 현재 사용 범위를 뜻하지 않아요.
 
 ## 1. Result — Master Component
 
-**Node** `8461:12025` · Component Set · **2 variants**
+**Node** `8461:12025` · Component Set · **4 variants**
 
-| Property | Type | Default | Options | 연결 레이어 |
-| --- | --- | --- | --- | --- |
-| `Visual` | VARIANT | `Icon` | `Icon` · `Image` | — |
-| `Icon` | BOOLEAN | `true` | — | 아이콘/이미지 인스턴스 |
-| `Description` | BOOLEAN | `true` | — | `Description` 레이어 |
-| `Button` | BOOLEAN | `true` | — | `Button` 인스턴스 |
+### Properties
 
-> `Visual`은 2026-10-12에 `Property 1`에서 개명했습니다 ✅
-
-| Variant | 크기 | 1단 요소 |
-| --- | --- | --- |
-| `Visual=Icon` | **360 × 237** | `.primitive / Result / Icon / Empty` 52 × 52 |
-| `Visual=Image` | **360 × 305** | `Result / Icon / Image` 120 × 120 |
-
-**공통 레이아웃** — 세로 오토레이아웃 CENTER/CENTER · Padding `50 / 0 / 50 / 0` · Gap 16 (`Spacing/400`) · 배경 `Color/Gray_White`
-
-| 레이어 | 타입 | 크기 | 내용 |
+| Property | Type | Default | Options / 역할 |
 | --- | --- | --- | --- |
-| `Content` | Frame | 360 × 83 / 360 × 151 | 가로 Fill · 세로 Hug · 좌우 Padding 16 · Gap 12 |
-| └ 아이콘 / 이미지 | Instance | 52 × 52 / 120 × 120 | `Icon` BOOLEAN |
-| └ `Description` | Text | 328 × 19 (마스터의 기본 문구 기준) | 가로 Fill · 세로 Hug · 15 Regular `b300_15_regular` `Color/Gray_200` · 가운데 정렬 · `Description` BOOLEAN |
-| `Button` | Instance | 64 × 38 | [Button](syrup-button-components.md) 페이지 · `Button` BOOLEAN |
+| `Type` | VARIANT | `Content` | `Content` · `Page` — 안내 범위 선택 |
+| `Visual` | VARIANT | `Icon` | `Icon` · `Image` — 시각 요소 종류 선택 |
+| `Icon` | BOOLEAN | `true` | 아이콘 또는 서비스 이미지 표시 여부 |
+| `Description` | BOOLEAN | `true` | Content의 안내 문구 또는 Page의 보조 설명 표시 여부 |
+| `Button` | BOOLEAN | `true` | Result 내부 버튼 표시 여부 |
+| `Title` | TEXT | 제목을 입력해 주세요 | Page 제목 문구 |
+| `Description Text` | TEXT | 보조 설명을 입력해 주세요 | Page 보조 설명 문구 |
 
-두 variant의 차이는 **1단 인스턴스 하나와 그에 따른 높이뿐**이고, 2·3단은 완전히 동일합니다.
+`Title`·`Description Text`는 Page의 문구 속성이에요. Content는 기존 `Description` 레이어의 안내 문구를 수정해요. `Title=False`나 `Image=False` 같은 속성을 새로 만들지 않아요. `Visual=Image`에서도 `Icon=False`로 시각 요소를 숨겨요.
 
-### 텍스트 폭과 줄바꿈 (2026-12-08)
+### 기본 규격
 
-- `Visual=Icon`과 `Visual=Image` 모두 `Content`와 `Description`의 가로 크기는 `Fill`, 세로 크기는 `Hug`예요. `Description`은 `textAutoResize=HEIGHT`와 가운데 정렬을 사용해요.
-- `Content`는 좌우 Padding 16을 유지해요. 마스터 폭 360에서는 문구의 가용 폭이 328이며, 인스턴스 폭이 바뀌면 문구 폭도 함께 바뀌어요. 기본 문구의 19px 높이를 고정 높이로 사용하지 않아요.
-- 문구는 가용 폭에 맞춰 자동 줄바꿈하고 내용만큼 높이를 늘려요. `Description`이나 부모 `Content`를 가로 Hug로 되돌려 문구가 한 줄로 늘어나거나 지나치게 좁아지지 않게 해요.
-
-### 기존 점검의 재사용 사례
-
-| 페이지 | 경로 | Variant | 인스턴스 크기 |
+| Variant | 기본 크기 | 시각 요소 | 문구 |
 | --- | --- | --- | --- |
-| [Card](syrup-card-components.md) | `Card / Invite / Code` ▸ `Property 1=Empty` ▸ `List` | `Visual=Icon` | **276 × 126** |
+| `Type=Content, Visual=Icon` | 360 × 237 | Icon S · 52 × 52 | 안내 15 Regular / 19 |
+| `Type=Content, Visual=Image` | 360 × 305 | Image · 120 × 120 | 안내 15 Regular / 19 |
+| `Type=Page, Visual=Icon` | 360 × 191 | Icon M · 56 × 56 | 제목 25 Bold / 31 · 보조 설명 14 Regular / 18 |
+| `Type=Page, Visual=Image` | 360 × 255 | Image · 120 × 120 | 제목 25 Bold / 31 · 보조 설명 14 Regular / 18 |
 
-위 표는 2026-10-12의 재사용 점검 기록이에요. 당시 마스터는 360 × 235였으며 현재 아이콘형 마스터는 360 × 237이에요. 과거 인스턴스 크기와 높이 차이를 현재의 고정 규격으로 사용하지 않아요.
+표의 높이는 기본 한 줄 문구와 내부 버튼을 모두 표시한 마스터 기준이에요. 내용 길이, 표시 속성, 사용 영역에 따라 높이가 달라지며 고정 높이로 강제하지 않아요. Page의 내부 버튼을 숨긴 기본 높이는 Icon 137, Image 201이에요.
 
----
+### Type별 구조와 여백
 
-## 2. `.primitive / Result / Icon / Empty`
-
-**Node** `8461:12301` · Component · **52 × 52**
-
-| 항목 | 값 |
-| --- | --- |
-| 레이아웃 | 가로 오토레이아웃 **CENTER / CENTER** |
-| Padding | **0** |
-| Gap | **0** |
-| **테두리** | **`Color/Gray_700` (#D2D2D2) 1.04px** |
-| 라운드 | 원형 · 현재 실측 104 (숫자 바인딩 없음) |
-| 배경 | 없음 |
-
-| 레이어 | 타입 | 크기 | 위치 | 색상 |
-| --- | --- | --- | --- | --- |
-| `Union` | Boolean Op | 약 4.40 × 23.24 | y 14.38 | `Color/Gray_700` |
-| └ `Bar` | Vector | 약 4.25 × 17.58 | y 14.38 | `Color/Gray_700` |
-| └ `Dot` | Ellipse | 약 4.40 × 4.40 | y 33.22 | `Color/Gray_700` |
-
-현재 52 × 52의 원형 테두리 안에 같은 색 느낌표(!)가 들어 있어요. 50에서 52로 비례 확대되어 외곽선은 1.04px, 세로 막대는 약 17.58px, 점은 약 4.40px예요. 색상 바인딩과 가운데 정렬을 유지해요.
-
-이름은 `Empty`인데 그려진 기호는 느낌표입니다 → [점검 3](#3-empty라는-이름과-느낌표-아이콘).
-
-라운드는 **이 테두리를 원형으로 만드는 값**이라 반드시 필요합니다 → [점검 4](#4-원형-라운드---정정).
-
-현재 52px 규격의 Union은 x 약 23.80, y 약 14.38에 위치해요. `(52 − 4.39664) ÷ 2`, `(52 − 23.23648) ÷ 2`의 가운데 정렬과 일치해요. 아래는 50px였던 시점의 정렬 변경 기록이에요.
-
-### 정렬 방식 변경 (2026-10-12)
-
-| 항목 | 변경 전 | 변경 후 |
+| 항목 | Content | Page |
 | --- | --- | --- |
-| Padding | `14 / 23 / 14 / 23` | **0** |
-| Gap | 10 | **0** |
-| 정렬 | MIN / CENTER | **CENTER / CENTER** |
+| 용도 | 목록·조회 결과·카드 등 콘텐츠 영역 상태 | 화면 전체의 핵심 상태 |
+| 바깥 상하 패딩 | 기본 50 / 50 | 기본 0 / 0 |
+| Content 좌우 패딩 | 기본 16 / 16 | 기본 0 / 0 |
+| 시각 요소와 문구 간격 | 12 | 24 |
+| 제목과 보조 설명 간격 | 제목 없음 | 8 |
+| Content와 내부 버튼 간격 | 16 | 16 |
 
-Padding 수치로 아이콘 위치를 잡던 방식에서 **오토레이아웃 가운데 정렬**로 바뀌었습니다.
+Content의 안내는 `b300_15_regular`, Page의 제목은 `t300_25_bold`, 보조 설명은 `b400_14_regular`을 사용해요. 텍스트와 문구를 담는 프레임은 가로 Fill·세로 Hug, 가운데 정렬을 유지하고 텍스트는 `textAutoResize=HEIGHT`로 자동 줄바꿈해요. Content의 마스터 폭 360에서 문구 폭은 328이에요.
 
-| 축 | `Union` 위치 | 계산 |
+Page는 일반 화면 제목을 강조하기 위한 유형이 아니에요. 완료·거절·중단 등 핵심 상태를 전달할 때 사용하고, 자세한 사유나 추가 정보는 별도 영역에 배치할 수 있어요. 화면 전체의 주요 행동은 별도 Bottom CTA로 제공하며 같은 행동을 Result 내부와 하단에 중복하지 않아요.
+
+## 2. Result / Icon
+
+**Node** `13177:37600` · Component Set · **16 variants**
+
+| Property | Options | 역할 |
 | --- | --- | --- |
-| 가로 | x 22.89 | (50 − 4.23) ÷ 2 = 22.885 |
-| 세로 | y 13.83 | (50 − 22.34) ÷ 2 = 13.83 |
+| `Type` | `Loading` · `Check` · `Warning` · `Search` | 진행·완료·문제·결과 없음 등 안내에 맞는 기호 |
+| `Size` | `S` · `M` | S 52 × 52 · M 56 × 56 |
+| `Style` | `Filled` · `Outlined` | 채움형 · 테두리형 |
 
-결과는 이전과 **같은 자리**인데, 하드코딩된 14 / 23이 사라져 아이콘 크기가 바뀌어도 가운데가 유지됩니다. 토큰이 없던 Padding 2종도 함께 해소됐습니다 → [점검 6](#6-padding-50-미바인딩).
-
----
+Content 마스터는 S, Page 마스터는 M을 사용해요. 기호와 스타일은 하위 Result / Icon 인스턴스에서 선택해요. 이 하위 `Type`은 Result 루트의 `Type=Content / Page`와 별개예요. 아이콘의 원형 배경·테두리·정렬과 원본 인스턴스 연결을 유지해요.
 
 ## 3. `Result / Icon / Image`
 
@@ -187,118 +117,91 @@ Padding 수치로 아이콘 위치를 잡던 방식에서 **오토레이아웃 �
 
 레이어명은 전부 정리했습니다 ✅ → [점검 5](#5-레이어명-정리---완료-16건). `Now-Empty`의 숨겨진 레이어도 삭제됐습니다 → [점검 9](#9-숨겨진-레이어와-프레임-넘침--처리-완료).
 
+
 ---
 
 ## 가이드라인
 
-### 1. 현재 상태와 필요한 안내를 분명하게 전달해요
+### 1. 안내 범위에 맞는 Type을 선택해요
 
-내역이나 검색 결과가 없을 때는 무엇이 없는지 안내해요. 불러오기 실패는 빈 결과와 구분해 설명해요. 다음 행동이나 다시 확인할 시점이 있으면 문구에 함께 담아요.
+화면 전체의 핵심 상태는 Type=Page, 목록·조회 결과 등 콘텐츠 영역의 상태는 Type=Content를 사용해요.
+일반 화면 제목을 강조하려는 목적으로 Page를 사용하지 않아요.
 
-[Figma 가이드라인 1](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1794)
+[Figma 가이드라인 1](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-1036)
 
-### 2. 안내 목적에 맞는 시각 요소를 사용해요
+### 2. 제목과 보조 설명의 역할을 나눠요
 
-일반적인 빈 상태나 오류는 Visual=Icon, 서비스 맥락을 함께 보여줄 때는 Visual=Image를 사용해요. 간단한 영역 안내는 Icon=False로 문구만 표시할 수 있어요. 서비스 이미지는 내용에 맞게 선택해요.
+Page의 제목은 현재 상태를, 보조 설명은 다음 행동이나 확인에 필요한 정보를 안내해요.
+보조 설명이 필요 없으면 Description=False로 숨기고, 자세한 내용은 별도 영역에서 설명해요.
 
-`Visual`은 종류를 선택하는 VARIANT, `Icon`은 시각 요소의 표시 여부를 제어하는 BOOLEAN이에요. `Visual=Image`일 때도 `Icon=False`이면 서비스 이미지가 숨겨져요. `Image=False`라는 속성을 임의로 만들지 않아요.
+[Figma 가이드라인 2](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-1069)
 
-[Figma 가이드라인 2](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1847)
+### 3. 상태에 맞는 문구로 안내해요
 
-### 3. 바로 실행할 수 있는 동작이 있을 때 버튼을 사용해요
+표시할 내용이 없는 상태와 이용을 모두 마친 상태를 구분해 안내해요. 이용 완료를 단순한 빈 상태처럼 표현하지 않고, 다시 이용할 수 있는 시점이 있으면 함께 알려줘요.
+
+[Figma 가이드라인 3](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1794)
+
+### 4. 안내 목적에 맞는 시각 요소를 사용해요
+
+일반적인 상태 안내는 Visual=Icon, 서비스 맥락을 함께 보여줄 때는 Visual=Image를 사용해요.
+간단한 안내는 Icon=False로 문구만 표시할 수 있어요. 배경에 맞춰 읽기 쉬운 문구 색상을 사용해요.
+
+[Figma 가이드라인 4](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1847)
+
+### 5. 바로 실행할 수 있는 동작이 있을 때 버튼을 사용해요
 
 재시도처럼 사용자가 바로 실행할 동작이 있으면 Button=True로 표시해요. 단순 안내만 필요하면 Button=False로 숨기고, 버튼에는 실행할 동작을 구체적으로 적어요.
 
-[Figma 가이드라인 3](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1898)
+[Figma 가이드라인 5](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1898)
 
-### 4. 사용하는 영역에 맞춰 크기와 여백을 조정해요
+### 6. 사용하는 영역에 맞춰 크기와 여백을 조정해요
 
-Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역에 맞춰 조정해요. 상하 여백도 영역에 맞게 조정하고, 안내 문구와 버튼이 잘리지 않도록 필요한 높이를 확보해요.
+Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역에 맞춰 조정해요.
+상하 여백도 영역에 맞게 조정하고, 안내 문구와 버튼이 잘리지 않도록 필요한 높이를 확보해요. 제목과 설명은 가로 Fill·세로 Hug로 줄바꿈을 허용해요.
 
-마스터의 폭 360과 상하 패딩 50은 기본 구성이고 모든 사용처의 고정 규격이 아니에요. 안내 요소는 컴포넌트 내부에서 가운데 정렬을 유지하고, 문서 슬롯에 추가 패딩을 넣어 위치를 보정하지 않아요.
-
-[Figma 가이드라인 4](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1951)
+[Figma 가이드라인 6](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13222-598)
 
 ---
 
 ## Usage — 사용 예제
 
-[Usage 섹션](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-1793)은 같은 구성의 문구 차이 → 버튼·시각 요소 차이 → 서비스별 상태 안내 순서로 구성했어요. A·B·C는 같은 컴포넌트 구성을 사용하지만 상태와 다음 행동을 구분하기 위해 별도 예제로 유지해요. 서로 다른 Variant를 뜻하지 않아요.
+새로 추가한 Page 예제를 앞에 두고 Content·서비스 상태 예제로 이어져요. 전체 화면을 복제하지 않고 관련 Result와 필요한 CTA·배지·배경만 보여줘요. 같은 레이아웃을 사용하더라도 목적이나 사용 시점이 다른 사례는 유지해요.
 
 | 순서 / 예제 | 구성 | 설명 |
 | --- | --- | --- |
-| [A. 내역이 없는 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2004) | `Visual=Icon`, `Icon=True`, `Button=False` | 표시할 내역이 없을 때 무엇이 없는지 안내해요. 일반적인 빈 상태는 아이콘과 문구로 구성해요. |
-| [B. 검색 결과가 없는 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2031) | A와 같은 구성 | 검색 결과가 없음을 알리고 검색어를 다시 확인하도록 안내해요. 불러오기 오류와 구분해 표현해요. |
-| [C. 일시적인 오류 안내](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2137) | A와 같은 구성 | 직접 실행할 동작을 제공하지 않는 오류 안내는 Button=False로 사용해요. 잠시 후 다시 확인할 수 있도록 안내해요. |
-| [D. 재시도가 필요한 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2085) | `Visual=Icon`, `Button=True` | 불러오기 실패를 안내하고 다시 시도할 수 있는 버튼을 제공해요. Button=True로 설정하고 동작을 구체적으로 적어요. |
-| [E. 문구만 사용하는 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2058) | `Icon=False`, `Button=False` | 목록이나 카드 안의 간단한 안내는 Icon=False, Button=False로 문구만 표시할 수 있어요. |
-| [F. 서비스 콘텐츠 준비 중](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2112) | `Visual=Image`, `Service=Challenge`, `Button=False` | 서비스에 맞는 이미지와 안내 문구를 함께 사용해요. 챌린지 예제는 Visual=Image와 Service=Challenge를 사용해요. |
-| [G. 오늘의 콘텐츠를 모두 확인한 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2164) | `Visual=Image`, `Service=Now-Empty`, 어두운 배경 | 단순한 내역 없음과 구분해 콘텐츠를 모두 확인했음을 알려요. 새로운 콘텐츠를 확인할 시점을 함께 안내해요. 배경색에 맞춰 안내 문구의 색상을 조정해요. |
-| [H. 리워드 받기 완료](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2189) | `Visual=Image`, 어두운 배경 | 리워드를 받은 결과를 이미지와 문구로 알려요. 예제의 금액은 실제 지급 결과에 맞춰 표시해요. |
-| [I. 광고 재생 전 안내](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2214) | `Visual=Image`, 어두운 배경 | 광고 재생 전에 다음에 일어날 동작을 안내해요. 문구의 대기 시간은 실제 동작에 맞춰 표시해요. |
+| [A. 상태와 다음 행동 안내 · Page](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-940) | `Type=Page`, `Visual=Icon`, 내부 `Button=False` · 별도 Bottom CTA | 현재 상태를 제목으로, 필요한 정보를 보조 설명으로 안내해요. 화면의 주요 행동은 별도 CTA로 제공해요. |
+| [B. 거절·중단 안내 · Page](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-972) | `Type=Page`, `Description=False`, 내부 `Button=False` · 별도 Bottom CTA | 계속 진행할 수 없는 상태와 필요한 다음 행동을 안내해요. 자세한 사유는 별도 영역에서 설명할 수 있어요. |
+| [C. 결과 없음 · Content](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-1004) | `Type=Content`, `Visual=Icon`, `Button=False` | 표시할 내용이 없는 상태를 안내해요. 다시 확인할 방법이 있으면 문구에 함께 담아요. |
+| [D. 불러오기 실패와 재시도 · Content](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13204-1020) | `Type=Content`, `Visual=Icon`, `Button=True` | 내용을 확인하지 못한 상태를 결과 없음과 구분해요. 바로 재시도할 수 있을 때 내부 버튼을 제공해요. |
+| [E. 문구만 사용하는 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13222-546) | `Type=Content`, `Icon=False`, `Button=False` | 간단한 상태 안내는 아이콘과 버튼 없이 문구만 표시할 수 있어요. |
+| [F. 서비스 콘텐츠 준비 중](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11672-2112) | `Type=Content`, `Visual=Image`, `Service=Challenge` | 서비스의 상태나 맥락을 이미지와 문구로 함께 안내해요. |
+| [G. 오늘의 콘텐츠를 모두 확인한 경우](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13222-559) | `Type=Content`, `Visual=Image`, `Service=Now-Empty` | 이용을 마친 상태를 단순한 빈 상태와 구분하고, 다음 이용 시점을 안내해요. |
+| [H. 리워드 받기 완료](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13222-572) | `Type=Content`, `Visual=Image`, `Service=Now-Gold` · 지급 금액 배지 | 지급 완료 상태와 지급 금액을 함께 안내해요. 배지와 문구의 금액은 실제 결과와 일치시켜요. |
+| [I. 광고 재생 전 안내](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13222-585) | `Type=Content`, `Visual=Image`, `Service=Now-Gold` | 다음 동작이 시작되기 전에 무엇이 일어날지 안내해요. 문구의 대기 시간은 실제 동작과 일치시켜요. |
 
-### 문구와 상태 구분
+### 패턴 구분
 
-- A는 데이터가 없는 상태, B는 검색 결과가 없는 상태, C는 조회에 실패한 상태예요. 같은 아이콘·문구 구성을 사용해도 의미를 섞지 않아요.
-- C는 직접 실행할 동작이 없는 오류 안내, D는 재시도 동작을 제공하는 안내예요. 모든 오류에 버튼을 일괄 추가하지 않아요.
-- G는 아직 내역이 없는 상태와 달리, 오늘의 콘텐츠를 모두 확인했다는 뜻이에요. 다음에 확인할 시점을 함께 안내해요.
-- G의 배경별 문구 색상 기준은 H·I에도 적용해요. 같은 설명을 각 예제에 반복하지 않아요.
-- H는 지급 완료, I는 광고 재생 전 안내예요. 금액·대기 시간은 실제 상태에 맞게 사용하며 예제의 3금·3초를 공통 규격으로 고정하지 않아요.
-
-### 예제 문구 정리 완료
-
-2026-11-10 H의 내부 Result 문구를 “3금을 받았어요!”로 수정했어요. H는 리워드 수령 완료, I의 “3초 후 금 받는 광고가 재생됩니다”는 광고 재생 전 안내로 구분해요. H의 3금 배지와 안내 금액은 서로 일치하며, 실제 사용 시 지급 결과에 맞춰 함께 변경해요.
+- A·B는 화면의 핵심 상태를 안내하는 Page예요. A는 제목과 보조 설명, B는 제목을 중심으로 구성하고 필요한 주요 행동은 별도 CTA로 제공해요.
+- C는 확인한 결과가 없는 상태, D는 내용을 불러오지 못한 상태예요. 실패를 결과 없음으로 안내하지 않으며 바로 실행할 재시도가 있을 때 내부 버튼을 사용해요.
+- E는 간단한 문구 안내, F는 서비스 콘텐츠 준비, G는 이용 완료, H는 리워드 지급 완료, I는 다음 동작의 시작 전 안내예요. 서로 다른 Variant 추가를 뜻하지 않아요.
+- G는 아직 내역이 없는 상태와 구분하고 다음 이용 시점을 안내해요. H의 배지와 문구 금액은 실제 지급 결과에 맞춰 함께 변경하며, I의 대기 시간은 실제 동작과 일치시켜요. 예제의 3금·3초를 공통 규격으로 고정하지 않아요.
+- 어두운 배경에는 읽기 쉬운 밝은 문구를 사용해요. 배경에 따른 문구 색상 원칙은 G·H·I에 공통으로 적용해요.
 
 ## 예제 레이아웃과 AI 사용 기준
 
-- 단독 Result는 불필요한 `화면` 프레임 없이 슬롯에 직접 배치할 수 있어요. 배경이나 별도 보조 요소를 구성해야 하는 경우에만 필요한 프레임을 사용해요.
-- 슬롯의 추가 패딩은 제거하고 좌측·상단 정렬로 배치해요. Result 자체의 가운데 정렬과 내부 여백은 별개로 유지해요.
-- 가이드라인과 예제의 공통 설명은 아이콘·버튼·서비스 이미지 선택 기준이고, 상태별 예제 A~I는 별도 컴포넌트 유형을 추가하는 규칙이 아니에요.
-- 서비스 이미지는 안내 내용을 설명하는 핵심 요소이므로 단순히 예제를 간결하게 만든다는 이유로 숨기지 않아요. 문구만 필요한 경우에는 `Icon=False`로 구성해요.
-- 배경색에 맞춰 안내 문구 색상을 조정해요. 어두운 배경에는 읽을 수 있는 밝은 텍스트를 사용하고, 적용 가능한 기존 색상 토큰을 활용해요. 기본 흰 배경·기본 텍스트 색을 모든 사용처에 강제하지 않아요.
-- 현재 예제 설명은 3줄에 맞춰 줄바꿈을 조정한 문서 레이아웃이에요. 끝줄 정렬을 위한 빈 줄은 실제 서비스 문구에 포함하는 데이터가 아니에요.
-- Result 내부의 안내 문구는 상태에 필요한 내용이 잘리지 않게 구성해요. Description을 켜고, 실행 가능한 동작이 있을 때만 Button을 켜요.
-- `Content`와 `Description`은 가로 Fill·세로 Hug를 유지해요. 문구 길이에 따른 줄바꿈은 자동으로 처리하며, 문장 배치를 위해 가로 Hug나 고정 높이로 재정의하지 않아요.
-- 마스터 크기와 상하 여백을 화면 전체 규격으로 해석하지 않아요. 사용 영역과 안내 내용에 맞춰 조정하고 원본 인스턴스 연결을 유지해요.
-
----
-
-## 설계 규칙 요약
-
-### 구조
-
-| 단 | 요소 | 제어 |
-| --- | --- | --- |
-| 1 | 아이콘 52 × 52 **또는** 이미지 120 × 120 | `Visual` + `Icon` BOOLEAN |
-| 2 | 안내 문구 15 Regular | `Description` BOOLEAN |
-| 3 | 버튼 64 × 38 | `Button` BOOLEAN |
-
-세 요소를 모두 끄면 **Padding 50 + 50만 남은 빈 프레임**이 됩니다. Figma가 막지 않으므로 사용 측 주의가 필요합니다.
-
-### 토큰 적용 상태
-
-| 항목 | 상태 |
-| --- | --- |
-| 배경 | `Color/Gray_White` 바인딩 ✅ |
-| 아이콘 색 | `Color/Gray_700` 바인딩 ✅ |
-| 일러스트 색 | `Color/Third_Pastel_Yellow` 바인딩 ✅ |
-| 테두리 | `Color/Gray_700` 바인딩 ✅ |
-| 텍스트 색 | `Color/Gray_200` 바인딩 ✅ |
-| 텍스트 스타일 | `b300_15_regular` 적용 ✅ · **미적용 0건** |
-| Gap | 16(`Spacing/400`) 바인딩 ✅ |
-| 라운드 | 기본 아이콘은 원형·실측 104 (현재 숫자 바인딩 없음). 서비스 이미지는 원본 설정 유지 |
-| Padding | **50 미바인딩** — 대응 토큰 없음 (14 / 23은 해소 ✅) |
-| 원격 텍스트 스타일 | **0건** ✅ |
-| 미바인딩 색상 | **0건** ✅ |
-| 줄 구분자(U+2028/9) | **0건** ✅ |
-
-**지금까지 문서화한 33개 페이지 중 토큰 적용이 가장 깨끗합니다.** 미바인딩 색상·스타일 미적용 텍스트·원격 스타일이 모두 0건이고, 남은 것은 대응 토큰 자체가 없는 Padding 3종뿐입니다.
+- Result는 원본 컴포넌트 인스턴스로 사용해요. Type 변경 후 Title·Description·아이콘·내부 버튼 상태를 확인하고 문구 오버라이드를 유지해요.
+- 예제에는 Result와 직접 관련된 구성만 남겨요. 상단 내비게이션·조회 필터·관련 없는 정보 카드를 함께 복제하지 않아요. 필요한 CTA·지급 금액 배지·서비스 이미지는 유지해요.
+- 슬롯은 추가 패딩 없이 좌측·상단·세로 Hug로 배치해요. Result 내부의 가운데 정렬과 자체 여백은 별개로 유지해요. 배경이나 보조 요소를 묶을 때만 필요한 프레임을 사용해요.
+- 제목·설명과 부모 문구 프레임은 가로 Fill·세로 Hug를 유지해요. 긴 문구를 위해 높이가 늘어날 수 있어야 하며 가로 Hug나 고정 높이로 줄바꿈을 막지 않아요.
+- 마스터의 폭·높이·상하 패딩을 모든 사용처의 고정 규격으로 사용하지 않아요. 영역과 내용에 맞춰 조정하고 안내 문구·버튼이 잘리지 않게 해요.
+- 가이드라인은 공통 원칙을 설명하고, 예제는 실제 사용 맥락을 보여줘요. 가이드라인 3은 내용 없음과 이용 완료, 5는 실행할 동작 유무와 버튼 표시를 비교해요. 실패·재시도 비교는 가이드라인 5에서만 설명해요.
 
 ---
 
 ## 점검 필요 사항
 
-> 아래는 2026-10-12의 점검 기록이에요. 이번 갱신은 최신 가이드라인·예제 순서·문구와 사용 기준 문서화이며, 파일 전체의 토큰·스타일·인스턴스 건수는 재집계하지 않았어요. 과거 검토 제안은 확정된 사용 규칙과 구분해요.
+> 아래는 2026-10-12의 과거 점검 기록이에요. 현재의 Type=Content / Page, Result / Icon 세트와 사용 기준은 위 본문을 따라요. 과거 `.primitive / Result / Icon / Empty`의 규격·제안·인스턴스 건수를 현재 컴포넌트의 확정 규칙으로 사용하지 않아요. 파일 전체의 토큰·스타일·인스턴스 건수는 이번에 재집계하지 않았어요.
 
 ### 1. `Property 1` 2건 — ✅ 완료
 

@@ -1251,37 +1251,27 @@ Figma G:13027-208, U:13022-73
 - 안쪽 흰 점6/8/10/12, 미선택 테두리1 INSIDE. 선택 Primary_Orange, 미선택 Gray_700, 비활성 Gray_850, 점 Gray_White. opacity 예외 없음.
 - 카드 폭312·패딩20·Gap16·라운드12, 행 Gap12, 라디오–라벨 Gap10. 목록 기본 S20. 설명이 붙으면 라디오를 첫 줄 위로 정렬.
 ## Result
-Figma G:11672-1794, U:11672-1793
+Figma G:11672-1792, U:11672-1793
 ### 사용 기준
-1. 현재 상태와 필요한 안내를 분명하게 전달해요
-내역이나 검색 결과가 없을 때는 무엇이 없는지 안내. 불러오기 실패는 빈 결과와 구분해 설명해요. 다음 행동이나 다시 확인할 시점이 있으면 문구에 함께 담아요.
-2. 안내 목적에 맞는 시각 요소를 사용해요
-일반적인 빈 상태나 오류는 Visual=Icon, 서비스 맥락을 함께 보여줄 때는 Visual=Image를 사용. 간단한 영역 안내는 Icon=False로 문구만 표시할 수 있어요. 서비스 이미지는 내용에 맞게 선택.
-3. 바로 실행할 수 있는 동작이 있을 때 버튼을 사용해요
-재시도처럼 사용자가 바로 실행할 동작이 있으면 Button=True로 표시. 단순 안내만 필요하면 Button=False로 숨기고, 버튼에는 실행할 동작을 구체적으로 적어요.
-4. 사용하는 영역에 맞춰 크기와 여백을 조정해요
-Result의 폭과 높이는 전체 화면이나 목록·카드 등 사용 영역에 맞춰 조정. 상하 여백도 영역에 맞게 조정하고, 안내 문구와 버튼이 잘리지 않도록 필요한 높이를 확보.
+1. 안내 범위에 맞는 Type을 선택해요
+화면 핵심 상태는 Page, 영역 상태는 Content. 일반 제목 강조용으로 Page를 쓰지 않아요.
+2. 제목과 보조 설명의 역할을 나눠요
+Page 제목은 상태, 설명은 필요한 정보. Description=False로 보조 설명을 숨겨요.
+3. 상태에 맞는 문구로 안내해요
+내용 없음과 이용 완료를 구분하고 다음 이용 시점을 안내해요.
+4. 안내 목적에 맞는 시각 요소를 사용해요
+일반 상태는 Icon, 서비스 맥락은 Image. Icon=False는 문구만 표시. 배경에 맞는 문구 색상 사용.
+5. 바로 실행할 수 있는 동작이 있을 때 버튼을 사용해요
+재시도 동작이 있으면 Button=True, 안내만 필요하면 False. 버튼에 실행할 행동을 적어요.
+6. 사용하는 영역에 맞춰 크기와 여백을 조정해요
+영역에 맞춰 폭·여백 조정. 문구·버튼이 잘리지 않게 높이를 확보해요.
 ### 예제 유형
-- A. 내역이 없는 경우
-- B. 검색 결과가 없는 경우
-- C. 일시적인 오류 안내
-- D. 재시도가 필요한 경우
-- E. 문구만 사용하는 경우
-- F. 서비스 콘텐츠 준비 중
-- G. 오늘의 콘텐츠를 모두 확인한 경우
-- H. 리워드 받기 완료
-- I. 광고 재생 전 안내
+A·B Page 상태·거절/중단+별도CTA. C·D Content 결과없음·실패/재시도. E 문구만. F 서비스준비. G 이용완료. H 리워드완료. I 광고전안내.
 ### 규격과 속성
-- 1/아이콘 52 × 52 또는 이미지 120 × 120/Visual + Icon BOOLEAN
-- 2/안내 문구 15 Regular/Description BOOLEAN
-- 3/버튼 64 × 38/Button BOOLEAN
-- 배경/Color/Gray_White 바인딩
-- 아이콘 색/Color/Gray_700 바인딩
-- 일러스트 색/Color/Third_Pastel_Yellow 바인딩
-- 테두리/Color/Gray_700 바인딩
-- 텍스트 색/Color/Gray_200 바인딩
-- Gap/16(Spacing/400) 바인딩
-- Content·Description 가로Fill·세로Hug. 문구 AutoResize=HEIGHT·가운데 정렬. Content 좌우16, 마스터360에서 문구폭328. 자동 줄바꿈·높이 확장, 가로Hug·고정 높이 재정의 금지.
+Type=Content/Page×Visual=Icon/Image 4종. Icon·Description·Button BOOLEAN. Title·Description Text는 Page TEXT 속성. Content 안내는 Description 레이어에서 수정.
+Content:360×237/305,상하50·좌우16,문구15/19,시각요소–문구12. Page:360×191/255,상하0·좌우0,제목25Bold/31·설명14/18·사이8,시각요소–문구24. 높이는 내부Button=True·기본문구 기준.
+Icon S52/M56·Type=Loading/Check/Warning/Search·Style=Filled/Outlined 16종. Image120·Service 5종. Content S,Page M.
+문구·부모프레임 가로Fill·세로Hug·AutoResize=HEIGHT·가운데정렬. 내부버튼간격16. 주요행동은 별도Bottom CTA,동일행동 중복금지. 원본 인스턴스·토큰 유지.
 
 ## Search Field
 Figma G:11698-2545, U:11698-2544
