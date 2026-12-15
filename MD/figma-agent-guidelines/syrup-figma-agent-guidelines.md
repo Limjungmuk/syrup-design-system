@@ -621,30 +621,27 @@ Summary SG02=적립 예정·완료 요약, OPS03_01=만료 예정. My의 State B
 Figma G:11452-3525, U:11452-3240
 ### 사용 기준
 1. 선택 상태는 관련 항목과 함께 표시해요
-어떤 항목을 선택했는지 알 수 있도록 체크박스를 문구 가까이에 배치.
-카드형 항목은 체크 표시와 테두리의 선택 상태를 일치시켜요.
+문구 가까이에 배치하고 카드 테두리와 선택 상태를 일치시켜요.
 2. 완료와 비활성 상태를 구분해요
-완료한 항목은 Checked=True로, 선택하거나 실행할 수 없는 항목은 Disabled=True로 표시.
-Checked는 사용 맥락에 따라 선택 또는 완료를 뜻해요.
+Checked는 선택·완료, Disabled는 조작 불가를 뜻해요.
+3. 항목 전체를 눌러 선택할 수 있어요
+텍스트·여백을 포함한 전체 행·카드가 클릭 영역이에요. A·E는 선택·해제, C·D는 단일 선택하며 재클릭해도 유지해요. B는 동의와 전문 보기를 분리하고 전문 보기로 동의가 바뀌지 않아요. F는 정적 완료 표시예요. 비활성은 전체 조작 불가. 내부 label·input과 행 이벤트가 겹쳐 두 번 토글되지 않게 해요. 키보드 선택을 지원하고 임의의 호버·눌림·팝업은 추가하지 않아요.
 ### 적용 시 주의
-Circle과 Line을 제공해요. Line은 미선택에도 흐린 체크가 남아요. 라벨·동의 문구는 주변 구성과 함께 사용.
+Circle·Line 제공. Line 미선택에도 흐린 체크가 남아요. 표시 크기와 클릭 영역을 구분해요.
 ### 예제 유형
-- A 항목 선택:List Row/Todo/Selection × 2
-- B 약관 동의:Bottom Sheet/Body/List/List Item × 2
-- C 카드형 선택:Card/My × 2 (Selected ↔ Default)
-- D 간결한 선택 목록:Bottom Sheet/Body/Selector/Select Item × 2
-- E 할 일 상태:List Row/Todo/Task × 3
-- F 완료 표시:Badge·Check=True/Bubble·Checkbox=true
+- A List Row/Todo/Selection ×2
+- B Bottom Sheet/Body/List/List Item ×2
+- C Card/My ×2 (Selected ↔ Default)
+- D Bottom Sheet/Body/Selector/Select Item ×2
+- E List Row/Todo/Task ×3
+- F Badge·Check=True/Bubble·Checkbox=true
 ### 규격과 속성
-- 크기/XS 16·S 20·M 24·L 30 (정사각)
-- 테두리 두께/1 (전 사이즈 고정, Circle+미선택만)
-- 선택/Color/Primary_Orange
-- 미선택/Color/Gray_700
-- 비활성/Color/Gray_850 (Line+Checked=True만 opacity 30%, 의도된 예외)
-- 체크마크 (Circle)/Color/Gray_White
-- 레이아웃/오토레이아웃 없음, 고정 크기
-- 1. Checkbox—Master Component—Variant: VARIANT/Circle/Line·Circle
-- 1. Checkbox—Master Component—Size: VARIANT/XS/XS·S·M·L
+- XS16·S20·M24·L30 정사각; 오토레이아웃 없음
+- Circle 미선택 테두리1px, 미선택 Gray_700
+- 선택 Primary_Orange; Circle 체크 Gray_White
+- 비활성 Gray_850; Line+Checked만 opacity30%
+- Variant=Circle/Line; Size=XS/S/M/L
+
 ## Chip
 Figma G:11499-2170, U:11499-1889
 ### 사용 기준

@@ -4,8 +4,8 @@
 | --- | --- |
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Checkbox` 페이지 → [Checkbox 섹션 `8506:16134`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8506-16134) |
-| 섹션 구성 | `Checkbox` 1440×1258 → `Guidelines` 960×802 → `Usage` 2560×517 (가로 일렬) |
-| 기준일 | 2026-11-05 (Usage · Guidelines 신설 / 스펙 정리: 2026-10-01) |
+| 섹션 구성 | `Checkbox` 1440×1258 → `Guidelines` 960×1204 → `Usage` 2560×517 (가로 일렬) |
+| 기준일 | 2026-12-15 (전체 항목 클릭 기준·Usage 보완 / 스펙 정리: 2026-10-01) |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-bottom-sheet-components.md](syrup-bottom-sheet-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **하나 이상의 항목을 선택할 수 있는 입력 컴포넌트에요.**
@@ -211,11 +211,11 @@
 
 ## Guidelines
 
-지켜지지 않으면 결과가 깨지는 것만 올렸습니다. 각 항목은 Figma **[`Guidelines` 섹션 `11452:3525`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11452-3525)** (960 × 802) 에 한 쌍씩 들어 있습니다.
+지켜지지 않으면 결과가 깨지는 것만 올렸습니다. 각 항목은 Figma **[`Guidelines` 섹션 `11452:3525`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11452-3525)** (960 × 1204) 에 한 쌍씩 들어 있습니다.
 
 규칙 하나가 `Guidelines` 템플릿 인스턴스 [`11237:44468`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=11237-44468) (`❖System Components` 페이지) 하나입니다. 폭 760, `Title`(제목 + 설명) 아래 `Image` 프레임에 슬롯이 좌우로 들어갑니다.
 
-**두 규칙 모두 체크박스를 품는 컴포넌트를 함께 세웠습니다.** 1은 `Card / My`(360 × 84), 2는 `List Row / Todo / Task`(328 × 59)입니다.
+**기존 두 규칙은 체크박스를 품는 컴포넌트를 함께 세웠습니다.** 1은 `Card / My`(360 × 84), 2는 `List Row / Todo / Task`(328 × 59)입니다.
 
 | 형식 | 규칙 | 슬롯 라벨 | 라벨 색 |
 | --- | --- | --- | --- |
@@ -251,6 +251,19 @@ Checked는 사용 맥락에 따라 선택 또는 완료를 뜻해요.
 **세 상태가 한 줄에서 갈립니다.** 왼쪽 컷은 같은 「물 마시기」를 완료·미완료 두 줄로 세웠고, 오른쪽 컷은 같은 항목의 비활성 상태입니다. 「오전 09:40」처럼 **아직 오지 않은 시각**이 비활성의 이유입니다.
 
 **`Checked=False`와 `Disabled=True`는 다른 말입니다.** 전자는 「아직 안 했다」, 후자는 「지금은 할 수 없다」입니다. 둘 다 빈 원으로 보이지만 테두리 색이 `Color/Gray_700` ↔ `Color/Gray_850`으로 갈리고, 줄 전체의 색도 함께 흐려집니다.
+
+### 3. 항목 전체를 눌러 선택할 수 있어요
+
+[Figma 가이드라인 3](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=13646-381)
+
+체크박스가 포함된 행이나 카드는 텍스트와 여백을 포함한 전체 영역을 클릭 영역으로 사용해요. 체크박스를 직접 눌러도 같은 동작을 수행하며, 한 번의 클릭에 상태가 한 번만 변경되도록 해요. 비활성 항목은 전체 영역에서 선택할 수 없어요.
+
+- A·E는 전체 행을 눌러 선택하거나 해제해요.
+- C·D는 전체 항목을 눌러 하나만 선택하고, 선택된 항목을 다시 눌러도 선택을 유지해요.
+- B는 동의 체크박스와 약관 문구·전문 보기의 클릭 영역을 분리해요. 전문 보기를 눌러도 동의 상태는 바뀌지 않아요.
+- F는 조작할 수 없는 완료 상태 표시예요. 클릭 영역을 만들지 않아요.
+
+체크박스의 표시 크기(20px·24px 등)와 클릭 영역은 구분해요. 행·카드 전체 클릭과 내부 체크박스의 기본 이벤트가 겹쳐 두 번 토글되지 않도록 처리해요. 키보드 선택을 지원하고, 별도의 호버·눌림 효과나 팝업은 추가하지 않아요.
 
 ---
 
