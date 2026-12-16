@@ -450,38 +450,30 @@ ETMS가 표시된 상태에서도 안내 내용을 모두 읽을 수 있도록 �
 Figma G:11392-544, U:11392-545
 ### 사용 기준
 1. 화면 아래에서 띄워 배치해요
-시트는 화면에 붙이지 않고 좌우 10, 아래 32를 띄워 배치.
-네 모서리가 모두 둥근 형태라 띄워야 모서리가 온전히 보여요.
+시트는 좌우10·아래32를 띄워 네 모서리가 보이게 배치해요.
 2. 딤을 함께 사용해 뒤 화면과 구분해요
-시트를 띄울 때는 Dim으로 뒤 화면을 어둡게 해요.
-현재 조작하는 시트를 강조하고 뒤 화면과 구분.
+Dim으로 뒤 화면을 어둡게 해 현재 시트를 강조해요.
 3. 버튼이 없으면 시트 내부 하단 여백 16을 유지해요
-버튼 없이 본문으로 끝나는 시트는 마지막 항목 아래에 내부 여백 16을 둬요.
-항목이 둥근 모서리에 닿지 않도록 시트 안쪽 여백을 유지.
+버튼이 없으면 마지막 항목 아래 여백16을 두어 둥근 모서리에 닿지 않게 해요.
 4. 하나만 고르는 목록은 Selection으로 만들어요
 정렬이나 필터처럼 하나만 고르는 목록에는 Bottom Sheet/Body/Selection을 사용.
 각 행은 Bottom Sheet/Body/Selector/Select Item으로 구성하고, 선택한 항목만 Checked=True, 나머지는 Checked=False로 설정해요.
-선택 표시는 행 내부의 Checkbox (Variant=Line, Size=M, Checked=True, Disabled=False, 24×24)를 그대로 사용. 선택된 문구는 주황색으로 강조하고 오른쪽에 선형 체크를 표시. 원형 체크박스나 완료용 Badge를 별도로 덧붙이지 않아요.
-선택형 컴포넌트 참조:
-- Body 전체 이름: Bottom Sheet/Body/Selection·노드 8689:5852·컴포넌트 키 07ecdabfe99197e7decb0f49910360520f3cfadf
-- 행 전체 이름: Bottom Sheet/Body/Selector/Select Item·세트 8689:5842·선택 8689:5840/미선택 8689:5841
-- Body/Selection은 위 전체 이름의 약칭이에요. Selection과 행 경로의 Selector는 실제 이름이 다르므로 같은 이름으로 정규화하지 않아요.
-- Body의 행 개수와 문구는 내용에 맞춰 구성. ‘추천순·최신순·적립금 높은순·가격 낮은순’ 예제에서는 추천순만 선택.
-- 찾지 못했을 때 Body/List와 별도 Badge로 대체하지 말고, 전체 이름·노드·키를 기준으로 원본을 다시 확인.
+선택은 Checkbox(Line/M/Checked=True/Disabled=False,24×24)와 주황색 문구·우측 선형 체크로 표시. 원형 Checkbox·별도 완료 Badge로 대체하지 않아요.
+- Selection8689:5852·키07ecdabfe99197e7decb0f49910360520f3cfadf
+- 행 Bottom Sheet/Body/Selector/Select Item8689:5842·선택5840/미선택5841
+- Selection과 행 경로Selector는 다른 이름이므로 정규화하지 않아요.
 5. 버튼을 가로로 두 개 배치할 때는 주요 행동을 오른쪽에 둬요
-버튼을 가로로 두 개 배치할 때는 되돌리는 행동을 왼쪽에, 진행하는 주요 행동을 오른쪽에 둬요.
-주요 행동에는 채워진 버튼을 사용해 두 행동의 우선순위를 명확하게 구분.
+가로 버튼은 보조 행동을 왼쪽, 주요 행동을 오른쪽 채운 버튼으로 배치해요.
 6. 부가 설명은 보조 설명으로 나눌 수 있어요
-제목은 내용에 따라 여러 줄로 사용할 수 있어요.
-부가 설명을 별도로 안내하고 싶을 때는 제목 아래 보조 설명을 활용해요.
+제목은 여러 줄로 사용하고 부가 설명은 제목 아래 보조 설명으로 안내해요.
 ### 적용 시 주의
-상황에 맞는 Body를 선택하고 제공된 구성으로 담기 어려운 내용은 Body/Slot에 자유롭게 구성. 시트 구조와 본문 좌우24를 유지. 문서 화면360×580, Dim은 전체 영역에 절대 배치.
+달력은 Body/Calendar13427:74376(Type=Date/Range/Record,Rows=4/5/6), 그 외 전용 콘텐츠는 Body/Slot. Calendar Padding10/24/0/24·폭340·내부Fill292/Hug. 월 표시·이동은 Title. 주 수에 따라 위쪽만 변하고 하단 고정. 최대 높이 초과 시 본문 스크롤.
 ### 예제 유형
 - A 약관 목록 보여주기:Body/List·3줄
 - B 항목 하나 고르기:Bottom Sheet/Body/Selection·행 수는 내용에 맞춤
 - C 순서대로 안내하기:Body/Stepper·2단계
 - D 여러 장으로 넘겨 보기:Body/Page
-- E 전용 콘텐츠 구성하기:Body/Slot
+- E 전용 콘텐츠:달력은 Body/Calendar, 그 외 Body/Slot
 - F 제휴 로고 보여주기:Body/List의 Logo=true (116 × 116)
 - G 보조 설명 더하기:Sub title=true (39)
 - H 되돌리는 행동과 함께 두기:2 Buttons (146 + 146)
@@ -490,7 +482,7 @@ Figma G:11392-544, U:11392-545
 - 모서리/Corner radius/600 (24)—네 모서리 전체
 - 배경/Color/Gray_White
 - 좌우 여백/Spacing/600 (24)·버튼 영역만 Spacing/500 (20)
-- 타이틀/t600_21_bold/Color/Gray_100
+- 타이틀/t600_21_bold/Color/Gray_100. Arrow앞/사이12·아이콘20·묶음52(Spacing/300).
 - 보조 설명/b300_15_regular/Color/Gray_400
 - 본문 목록/b200_16_regular
 - 버튼/높이 56·Corner radius/250(10)·t800_17_bold
@@ -570,6 +562,27 @@ Figma G:11830-7493, U:11830-7494
 - 비활성 (Fill)/Color/Gray_600 배경
 - 비활성 (Weak·Outline)/배경 유지 + 라벨 Color/Gray_600
 - Checked=True·처리 후/Color/Gray_White 배경 + Color/Primary_Orange 라벨
+## Calendar
+Figma G:13402-7403, U:13402-7404
+### 사용 기준
+1. 선택과 기록을 구분해요
+월간 Type=Date/Range/Record. 날짜 하나는 Date, 기간은 Range.
+2. 날짜와 기간 선택
+Date는 하나, Range는 시작일·종료일. OutsideMonth는 다른 달이며 선택 불가와 별개.
+3. 월간·주간 구성
+주간 Calendar/Week Type=Reward(17px·합계·헤더상하0)/Calories(19px·알림·상하6). Record Layout=Week 공유, 라벨 외부. 좌스와이프 다음주·우 이전주.
+4. 보상·기록 상태
+Recorded/Disabled/Today/Reward. 없음과 실제0 구분. 셀 금액만 천·만 축약(1.2천금), 합계·문장은1,400금.
+5. 바텀시트
+Body/Calendar·월/이동Title(제목옆/버튼간12). Fill/Hug·4/5/6주 하단고정.
+### 예제 유형
+- A Date·B Range·C Reward·D Calories. C/D 주간·월간 값과 상태 일치.
+### 규격과 속성
+- Calendar13395:3519·9종·폭294. Rows4/5/6.
+- Week13524:3287·2종. Reward294×88,Calories294×102.
+- Record13393:1555·Month38원/Week36라운드16×State5종. Date/Value TEXT.
+- Body/Calendar13427:74376·폭340·Padding10/24/0/24·내부292Fill/Hug.
+
 ## Card
 Figma G:11849-7548, U:11849-7549
 ### 사용 기준

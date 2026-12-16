@@ -5,7 +5,7 @@
 | Figma File | [Syrup_Design-System](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System) |
 | Page / Section | `Bottom Sheet` 페이지 → [Bottom Sheet 섹션 `8680:16343`](https://www.figma.com/design/KiAKYEpdiOFwGzFUrqfW77/Syrup_Design-System?node-id=8680-16343) |
 | 섹션 구성 | `Bottom Sheet` 1440×5059 → `Guidelines` 960×4020 → `Usage` 3360×914 (가로 일렬) |
-| 기준일 | 2026-11-05 (Usage · Guidelines 신설 / 스펙 정리: 2026-10-01) / 2026-11-11 Selection 전체 이름·선택 표시 기준 보완 |
+| 기준일 | 2026-12-16 Title 간격 12 / 2026-12-14 Calendar 본문 추가 / 2026-11-05 (Usage · Guidelines 신설 / 스펙 정리: 2026-10-01) / 2026-11-11 Selection 전체 이름·선택 표시 기준 보완 |
 | 관련 문서 | [syrup-design-tokens.md](syrup-design-tokens.md) · [syrup-dialog-components.md](syrup-dialog-components.md) · [syrup-alert-components.md](syrup-alert-components.md) · [syrup-badge-components.md](syrup-badge-components.md) · [syrup-banner-components.md](syrup-banner-components.md) · [syrup-border-components.md](syrup-border-components.md) · [syrup-bottom-info-components.md](syrup-bottom-info-components.md) · [syrup-bottom-cta-components.md](syrup-bottom-cta-components.md) · [syrup-ad-components.md](syrup-ad-components.md) · [syrup-bubble-components.md](syrup-bubble-components.md) · [syrup-button-components.md](syrup-button-components.md) · [syrup-checkbox-components.md](syrup-checkbox-components.md) · [syrup-chip-components.md](syrup-chip-components.md) · [syrup-card-components.md](syrup-card-components.md) · [syrup-dim-components.md](syrup-dim-components.md) · [syrup-grid-list-components.md](syrup-grid-list-components.md) · [syrup-grid-scroll-components.md](syrup-grid-scroll-components.md) · [syrup-header-components.md](syrup-header-components.md) · [syrup-icon-button-components.md](syrup-icon-button-components.md) · [syrup-indicator-components.md](syrup-indicator-components.md) · [syrup-keypad-components.md](syrup-keypad-components.md) · [syrup-label-components.md](syrup-label-components.md) · [syrup-list-footer-components.md](syrup-list-footer-components.md) · [syrup-list-header-components.md](syrup-list-header-components.md) · [syrup-list-row-components.md](syrup-list-row-components.md) · [syrup-loader-components.md](syrup-loader-components.md) · [syrup-lottie-components.md](syrup-lottie-components.md) · [syrup-product-grid-components.md](syrup-product-grid-components.md) · [syrup-product-list-components.md](syrup-product-list-components.md) · [syrup-product-scroll-components.md](syrup-product-scroll-components.md) · [syrup-progress-stepper-components.md](syrup-progress-stepper-components.md) · [syrup-radio-components.md](syrup-radio-components.md) · [syrup-result-components.md](syrup-result-components.md) · [syrup-search-field-components.md](syrup-search-field-components.md) · [syrup-stepper-components.md](syrup-stepper-components.md) · [syrup-swipe-components.md](syrup-swipe-components.md) · [syrup-switch-components.md](syrup-switch-components.md) · [syrup-tab-components.md](syrup-tab-components.md) · [syrup-tab-bar-components.md](syrup-tab-bar-components.md) · [syrup-text-button-components.md](syrup-text-button-components.md) · [syrup-text-field-components.md](syrup-text-field-components.md) · [syrup-ticker-components.md](syrup-ticker-components.md) · [syrup-toast-components.md](syrup-toast-components.md) |
 
 > **화면 하단에서 위로 등장하여 추가 정보나 행동을 제공하는 모달 요소에요.**
@@ -26,6 +26,7 @@
 | `Bottom Sheet / Body / Stepper` | `8687:9149` |
 | `Bottom Sheet / Body / Page` | `8689:5598` |
 | `Bottom Sheet / Body / Slot` | `8689:5886` |
+| `Bottom Sheet / Body / Calendar` | `13427:74376` |
 | `Bottom Sheet / Image / Logo` | `8689:5183` |
 
 ## 목차
@@ -45,7 +46,7 @@
 
 ## 구성 한눈에 보기
 
-**컴포넌트 12개**로 지금까지 문서화한 것 중 가장 큽니다. 페이지는 `Master Component` → `Child Item`(Body · Upper Item · Title & Sub Title & Description · Image) 순서입니다.
+**컴포넌트 13개**로 지금까지 문서화한 것 중 가장 큽니다. 페이지는 `Master Component` → `Child Item`(Body · Upper Item · Title & Sub Title & Description · Image) 순서입니다.
 
 | # | 이름 | 타입 | Variant / Props | 크기 |
 | --- | --- | --- | --- | --- |
@@ -61,6 +62,7 @@
 | 10 | `Title` | Component | `Arrow` BOOLEAN | 340 × 60 |
 | 11 | `Sub title` | Component | — | 340 × 39 |
 | 12 | `Image / Logo` | Component Set | `Type` 2종 | 116 × 116 |
+| 13 | `Body / Calendar` | Component | 내부 Calendar Type · Rows | 340 × Hug |
 
 `.primitive /` 접두사는 표에서 생략했습니다.
 
@@ -76,7 +78,7 @@
 | --- | --- | --- | --- |
 | `Button` | VARIANT | `True` | 하단 버튼 영역 포함 여부 |
 | `Sub title` | BOOLEAN | `true` | 보조 설명 노출 |
-| `Body` | **INSTANCE_SWAP** | `Body / List` | 본문 영역을 Body 6종 중 하나로 교체 |
+| `Body` | **INSTANCE_SWAP** | `Body / List` | 본문 영역을 Body 6종(List · Selection · Stepper · Page · Slot · Calendar) 중 하나로 교체 |
 
 **`Body`가 INSTANCE_SWAP**이라는 점이 이 컴포넌트의 핵심입니다. 시트의 틀(Title · Sub title · Button Area)은 고정하고 본문만 갈아 끼우는 구조입니다.
 
@@ -112,11 +114,13 @@
 | Padding | `Spacing/600`(24) / `Spacing/400`(16) / 0 / `Spacing/600`(24) |
 | Gap | `Spacing/400` (16) |
 | 타이틀 텍스트 | `t600_21_bold` / `Color/Gray_100` |
+| 제목 ↔ Arrow | `Spacing/300` (12) · 프레임 `8687:6603` |
+| Arrow 내부 | 이전·다음 아이콘 각각 20 × 20, 사이 `Spacing/300` (12) · 묶음 52 × 20 |
 | 우측 아이콘 | `Header / Icon` 36 × 36 (내부 `Union` 16 × 16 / `Color/Gray_100`) |
 
 | Property | Type | Default | 역할 |
 | --- | --- | --- | --- |
-| `Arrow` | BOOLEAN | `true` | 타이틀 옆 40 × 20 프레임 토글 |
+| `Arrow` | BOOLEAN | `true` | 타이틀 옆 52 × 20 프레임 토글 |
 
 ### Sub title
 
@@ -172,7 +176,7 @@
 
 ## 4. Body 컴포넌트
 
-본문 컴포넌트는 전부 폭 **340** 고정입니다. `Body` INSTANCE_SWAP에 **직접 끼울 수 있는 것은 5종**이고, 나머지 2종은 그 안에서 한 줄을 이루는 하위 컴포넌트입니다.
+본문 컴포넌트는 전부 폭 **340** 고정입니다. `Body` INSTANCE_SWAP에 **직접 끼울 수 있는 것은 6종**이고, 나머지 2종은 그 안에서 한 줄을 이루는 하위 컴포넌트입니다.
 
 | 컴포넌트 | 크기 | Props | 내용 | swap |
 | --- | --- | --- | --- | --- |
@@ -181,10 +185,23 @@
 | `Body / Stepper` | 340 × 411 | — | `Stepper` 프레임 | ✅ |
 | `Body / Page` | 340 × 248 | `Slot` SLOT | 슬롯 + 페이지네이션 | ✅ |
 | `Body / Slot` | 340 × 152 | `Selection` SLOT | 자유 영역 | ✅ |
+| `Body / Calendar` | 340 × Hug | 내부 Calendar Type · Rows | 월간 날짜·기간 선택 / 기록 | ✅ |
 | `Body / List / List Item` | 340 × 40 | `Option` · `Checkbox` BOOLEAN(둘 다 `true`) | 체크박스 + 텍스트 + Arrow | — |
 | `Body / Selector / Select Item` | 340 × 40 | `Checked` VARIANT(`True`/`False`) | 선택 옵션 행 | — |
 
-다섯 가지를 각각 어떤 자리에 쓰는지는 [Usage A~E](#본문-채우기--a--b--c--d--e)에 컷으로 정리했습니다.
+각 본문을 어떤 자리에 쓰는지는 [Usage A~E](#본문-채우기--a--b--c--d--e)에 컷으로 정리했습니다.
+
+### Calendar 상세
+
+**Node** `13427:74376` · `Bottom Sheet / Body / Calendar` · [Calendar 문서](syrup-calendar-components.md)
+
+- Body INSTANCE_SWAP에 직접 선택하는 전용 캘린더 본문이에요. 달력을 Body / Slot 안에 새로 그리지 않아요.
+- 폭 340 · 높이 Hug · Padding 10 / 24 / 0 / 24. 내부 Calendar는 너비 Fill(기본 292), 높이 Hug예요.
+- 내부 Calendar의 Type=Date / Range / Record와 Rows=4 / 5 / 6을 선택해요.
+- 월 표시·이전/다음 달 버튼은 시트 Title, 닫기는 기존 시트 헤더를 사용해요.
+- 4·5·6주에 따라 시트 위쪽 경계가 움직이고 하단 위치는 유지돼요. 최대 높이 초과 시 본문만 스크롤해요.
+- 버튼이 없으면 시트 내부 하단 여백 16을 유지해요.
+- Calendar 외의 전용 콘텐츠는 기존 Body / Slot을 사용해요.
 
 ### List Item 상세
 
@@ -306,13 +323,11 @@ Bottom Sheet는 **틀을 고정하고 본문만 갈아 끼우는 구조**입니�
 | **B** | 항목 하나 고르기 | 정렬이나 필터처럼 여러 항목 중 하나만 고를 때 사용해요. 고른 항목만 주황색 글씨와 체크 표시로 나타내요. | `Body / Selection` · 6줄 | 326 |
 | **C** | 순서대로 안내하기 | 여러 단계를 거쳐야 하는 이용 방법을 설명할 때 사용해요. 번호와 썸네일을 함께 두어 순서를 따라가게 해요. | `Body / Stepper` · 2단계 | **472** |
 | **D** | 여러 장으로 넘겨 보기 | 이미지와 설명을 여러 장으로 나누어 보여줄 때 사용해요. 아래 인디케이터로 전체 장수와 현재 위치를 알려줘요. | `Body / Page` | 416 |
-| **E** | 전용 콘텐츠 구성하기 | 내용에 맞는 Body 컴포넌트를 선택하고, 제공된 형태로 담기 어려운 달력 등은 Body / Slot으로 자유롭게 구성해요. 시트의 기본 구조와 좌우 여백 24는 유지해요. | `Body / Slot` | 335 |
+| **E** | 전용 콘텐츠 구성하기 | 월간 달력은 Bottom Sheet / Body / Calendar를 사용해요. 월 표시와 이전·다음 달 버튼은 Title을 사용하고, 그 밖의 전용 콘텐츠는 Body / Slot에 구성해요. | `Body / Calendar` (달력) / `Body / Slot` (그 외) | Hug |
 
-**C와 E는 제품 화면을 그대로 세웠습니다.** C의 썸네일은 실제 쇼핑몰 카드와 「금 모으는 쇼핑」 탭이고(화면 프레임 이름도 `SG01-1`), E는 「금 받는 식단 기록」의 달력입니다. 단계 수도 제품에 맞춰 **2단계**로 줄였습니다.
+C는 실제 쇼핑 콘텐츠를 단계별로 안내하는 예제예요. E의 월간 달력은 현재 `Bottom Sheet / Body / Calendar`를 사용하고, 월 표시와 이전·다음 달 버튼은 시트 `Title`을 사용해요.
 
-**E가 `Arrow`를 쓰는 유일한 컷입니다.** 달력의 「2025년 7월」 옆에 붙은 **‹ ›** 가 `Title`의 `Arrow` BOOLEAN입니다 — 월을 앞뒤로 넘기는 표시입니다 → [점검 7](#7--title의-arrow가-무엇인지-확인됨-2026-11-05)
-
-**E는 「무엇이든 들어갈 수 있는 자리」입니다.** `Body / Slot`은 292 폭의 빈 슬롯 하나뿐이라, 다른 네 가지로 담기지 않는 화면은 전부 여기로 옵니다. 제품에서 가장 많이 쓰이는 `Body`도 이것입니다 (18건 중 7건).
+Calendar 외의 전용 콘텐츠는 `Body / Slot`의 빈 슬롯에 구성해요. 아래 제품 사용 횟수는 2026-11-05의 과거 실측이며 현재의 Calendar 사용 기준과 구분해요.
 
 ### 머리말 구성 — F · G
 
@@ -590,7 +605,7 @@ Last=True, Property 2=Grid List, Property 3=Todo, Property 4=List Item, Property
 | 제품 사용 | 0 / 18 | **1 / 18** — `AC01_캘린더` (금 받는 식단 기록) |
 | 쓰임 | 알 수 없음 | **달력의 월 이동 화살표** |
 
-켜면 타이틀 글씨 바로 뒤에 `Arrow` 프레임(40 × 20)이 붙고, 그 안에 `Variant=Left` · `Variant=Right` 아이콘(20 × 20)이 한 쌍 들어갑니다. 달력 시트의 「2025년 7월」 옆 **‹ ›** 가 바로 이것입니다 → [Usage E](#본문-채우기--a--b--c--d--e)
+켜면 타이틀 글씨 바로 뒤에 `Arrow` 프레임(52 × 20)이 붙고, 그 안에 `Variant=Left` · `Variant=Right` 아이콘(20 × 20)이 한 쌍 들어갑니다. 달력 시트의 「2025년 7월」 옆 **‹ ›** 가 바로 이것입니다 → [Usage E](#본문-채우기--a--b--c--d--e)
 
 **0건이라고 적은 것은 제 오류입니다.** 수집 예제 7컷에 모두 `Arrow=false`인 것을 보고 제품 전체로 넓혔는데, 제품 전수를 다시 세어 보니 1건이 쓰고 있었습니다.
 
