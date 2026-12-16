@@ -574,7 +574,7 @@ Date는 하나, Range는 시작일·종료일. OutsideMonth는 다른 달이며 
 4. 보상·기록 상태
 Recorded/Disabled/Today/Reward. 없음과 실제0 구분. 셀 금액만 천·만 축약(1.2천금), 합계·문장은1,400금.
 5. 바텀시트
-Body/Calendar·Title제목옆/버튼간12·Fill/Hug·4/5/6주 하단고정. 식단월간:이번달상한·우측비활성.
+Body/Calendar·Title제목옆/버튼간12·Fill/Hug·4/5/6주 하단고정. 식단:이번주/달상한·월우측비활성.
 ### 예제 유형
 - A Date·B Range·C Reward·D Calories. 주/월간 값·상태 일치.
 ### 규격과 속성
