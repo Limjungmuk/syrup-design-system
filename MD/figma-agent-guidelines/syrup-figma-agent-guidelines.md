@@ -566,7 +566,7 @@ Figma G:11830-7493, U:11830-7494
 Figma G:13402-7403, U:13402-7404
 ### 사용 기준
 1. 선택과 기록을 구분해요
-월간 Type=Date/Range/Record. 날짜 하나는 Date, 기간은 Range.
+월간 Date=날짜·Range=기간·Record=기록.
 2. 날짜와 기간 선택
 Date는 하나, Range는 시작일·종료일. OutsideMonth는 다른 달이며 선택 불가와 별개.
 3. 월간·주간 구성
@@ -574,9 +574,9 @@ Date는 하나, Range는 시작일·종료일. OutsideMonth는 다른 달이며 
 4. 보상·기록 상태
 Recorded/Disabled/Today/Reward. 없음과 실제0 구분. 셀 금액만 천·만 축약(1.2천금), 합계·문장은1,400금.
 5. 바텀시트
-Body/Calendar·월/이동Title(제목옆/버튼간12). Fill/Hug·4/5/6주 하단고정.
+Body/Calendar·Title제목옆/버튼간12·Fill/Hug·4/5/6주 하단고정. 식단월간:이번달상한·우측비활성.
 ### 예제 유형
-- A Date·B Range·C Reward·D Calories. C/D 주간·월간 값과 상태 일치.
+- A Date·B Range·C Reward·D Calories. 주/월간 값·상태 일치.
 ### 규격과 속성
 - Calendar13395:3519·9종·폭294. Rows4/5/6.
 - Week13524:3287·2종. Reward294×88,Calories294×102.
